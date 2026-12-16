@@ -1,0 +1,52 @@
+# blog-labs
+
+[서동이의 개발일기](https://dongseodong.tistory.com/) 블로그 글을 쓰면서 직접 돌린 실험 코드를 모아 둔 저장소입니다.
+
+글에서는 결과와 해석을 설명하고, 여기에는 그 숫자를 만든 코드와 원자료를 둡니다. 글을 읽다가 "정말 그렇게 나올까?" 싶을 때 그대로 돌려 보실 수 있습니다. 폴더 하나가 글 하나이고, 폴더마다 README에 무엇을 실험했는지, 어떻게 실행하는지, 어떤 결과가 나왔는지 적어 두었습니다.
+
+## 실험 목록
+
+### AI
+
+| 글 | 폴더 | 무엇을 실험했나 | 실행 환경 |
+| --- | --- | --- | --- |
+| [LLM 뚜껑 열기 ④ - 같은 AI인데 왜 답변이 다를까?](https://dongseodong.tistory.com/118) | [ai/llm-04-prompting](ai/llm-04-prompting) | Temperature, 예시 개수(ICL), 아첨, 프롬프트 형식 | Ollama |
+| [AI에게 일 잘 시키는 프롬프트 쓰는 법](https://dongseodong.tistory.com/120) | [ai/prompt-engineering](ai/prompt-engineering) | 4칸 프롬프트, 역할 vs 기준, JSON 스키마, 의견 위치, 긴 자료 속 질문 위치 | Ollama |
+| [LLM 뚜껑 열기 ⑤ - 왜 모르는 것도 아는 척할까?](https://dongseodong.tistory.com/122) | [ai/llm-05-hallucination](ai/llm-05-hallucination) | 없는 책의 작가 묻기, 말로 한 확신 vs 토큰 확률, 답의 일관성 | Ollama |
+| [LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131) | [ai/llm-06-memory](ai/llm-06-memory) | 무상태, 컨텍스트 창 넘침, 요약 메모 | Ollama |
+| [Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124) | [ai/vision-01-pixels](ai/vision-01-pixels) | 사진 = 숫자 배열, 텐서 변환, 1픽셀 이동의 숫자 차이 | CPU |
+| [Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129) | [ai/vision-02-cnn](ai/vision-02-cnn) | 소벨 필터 직접 계산, VGG16 이동·뒤집기, MNIST 작은 CNN | CPU |
+| [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
+| [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
+| [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
+
+### Computer Science
+
+| 글 | 폴더 | 무엇을 실험했나 | 실행 환경 |
+| --- | --- | --- | --- |
+| [영지식 증명이란? 비밀을 숨긴 채 증명하는 원리](https://dongseodong.tistory.com/119) | [cs/zero-knowledge-proof](cs/zero-knowledge-proof) | 슈노르 프로토콜, 시뮬레이터, 피아트-샤미르 | 표준 라이브러리 |
+| [양자내성암호(PQC)란? 격자 암호 원리와 NIST 전환 일정](https://dongseodong.tistory.com/123) | [cs/post-quantum-crypto](cs/post-quantum-crypto) | LWE 장난감 암호, ML-KEM-768·ML-DSA-65 | CPU |
+
+## 실행 환경
+
+- **Python 3.10 이상.** 폴더마다 필요한 패키지를 README에 적어 두었습니다.
+- **Ollama 실험**(LLM 시리즈, 프롬프트)은 [Ollama](https://ollama.com)를 설치하고 아래 두 모델을 받은 뒤 실행합니다. 파이썬 표준 라이브러리만 씁니다. 저는 집에 있는 맥 미니에서 돌렸습니다.
+
+  ```bash
+  ollama pull qwen2.5:7b
+  ollama pull llama3.2:3b
+  ```
+
+- **CPU 실험**은 GPU 없이 노트북에서 돌아갑니다. 큰 모델 가중치(VGG16, ViT)는 처음 실행할 때 내려받습니다.
+
+## 읽을 때 주의
+
+- 여기 실험은 원리를 눈으로 확인하기 위한 작은 실험이지, 모델의 실력을 비교하는 벤치마크가 아닙니다. 문항 수가 수십 개 수준이고, 작은 오픈웨이트 모델만 썼습니다.
+- LLM 실험은 temperature 0과 시드를 고정했지만, Ollama 버전이나 하드웨어가 다르면 숫자가 조금 달라질 수 있습니다. 글의 숫자는 각 폴더 README에 적은 날짜에 돌린 결과입니다.
+- 채점을 손으로 고친 경우(번호 없이 문장으로 답한 경우 등)는 해당 README에 적어 두었습니다.
+
+새 글에서 실험을 하면 폴더를 계속 추가합니다.
+
+## 라이선스
+
+코드는 [MIT](LICENSE)입니다. 실험에 쓴 사진은 scikit-image의 CC0 예제 사진이고, 모델 가중치와 textGrain은 각 원 저작자의 라이선스를 따릅니다.
