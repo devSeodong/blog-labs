@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+# 실행하면 생기는 파일
+log*.txt
+chelsea.png
+coffee.png
+*.npz
+imagenet_class_index.json
+ai/text-watermark/textgrain/
