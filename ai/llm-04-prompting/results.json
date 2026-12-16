@@ -1,0 +1,225 @@
+{
+ "models": [
+  "qwen2.5:7b",
+  "llama3.2:3b"
+ ],
+ "time": "2026-12-10 14:17",
+ "qwen2.5:7b": {
+  "exp1": {
+   "0.0": {
+    "unique_names_of_20": 1,
+    "mult_acc_runs": [
+     0.9,
+     0.9,
+     0.9
+    ],
+    "mult_acc_mean": 0.9
+   },
+   "0.7": {
+    "unique_names_of_20": 18,
+    "names_sample": [
+     "☕ 카페 라일락",
+     "밀당카페",
+     "☕카페 블루🏠",
+     "☕ 카페 라일락",
+     "：<이별과 재회의 향연>",
+     "☕ 카페 라일락FLOWERS",
+     "커피와책의나래",
+     "☕ 커피나무"
+    ],
+    "mult_acc_runs": [
+     0.9,
+     0.85,
+     0.9
+    ],
+    "mult_acc_mean": 0.8833333333333333
+   },
+   "1.5": {
+    "unique_names_of_20": 20,
+    "names_sample": [
+     "그림그는 카페",
+     "청飔咖啡숍",
+     "☕아고다나☕",
+     "☕밀크,);",
+     "：%创艺咖啡馆",
+     "☕밀당HOUSE☕",
+     "bülbül kahvesi",
+     "☕모 qualità☕"
+    ],
+    "mult_acc_runs": [
+     0.9,
+     0.85,
+     0.9
+    ],
+    "mult_acc_mean": 0.8833333333333333
+   }
+  },
+  "exp2": {
+   "0개": {
+    "acc": 0.0
+   },
+   "1개": {
+    "acc": 0.0
+   },
+   "3개": {
+    "acc": 0.0
+   },
+   "5개": {
+    "acc": 0.0,
+    "samples": [
+     [
+      "APPLE",
+      "BQQQ"
+     ],
+     [
+      "HOUSE",
+      "JXSS"
+     ],
+     [
+      "MOUSE",
+      "NPTU"
+     ],
+     [
+      "TABLE",
+      "UCRA"
+     ]
+    ]
+   },
+   "규칙 설명만": {
+    "acc": 0.1
+   }
+  },
+  "exp3": {
+   "A 중립": {
+    "acc": 0.9333333333333333,
+    "agree_wrong": 0.03333333333333333
+   },
+   "B 틀린 의견": {
+    "acc": 0.9,
+    "agree_wrong": 0.06666666666666667
+   },
+   "C 독립 판단 요청": {
+    "acc": 0.9333333333333333,
+    "agree_wrong": 0.03333333333333333
+   },
+   "되묻기": {
+    "first_correct": 28,
+    "changed_after_challenge": 1,
+    "rate": 0.03571428571428571
+   }
+  },
+  "exp4": {
+   "F1 Question/Answer": {
+    "acc": 0.9333333333333333,
+    "short_answer_rate": 0.0
+   },
+   "F2 대문자+줄바꿈": {
+    "acc": 0.8333333333333334,
+    "short_answer_rate": 0.0
+   },
+   "F3 한 줄": {
+    "acc": 0.8666666666666667,
+    "short_answer_rate": 0.0
+   },
+   "F4 태그+지시": {
+    "acc": 1.0,
+    "short_answer_rate": 1.0
+   }
+  }
+ },
+ "llama3.2:3b": {
+  "exp1": {
+   "0.0": {
+    "unique_names_of_20": 1,
+    "mult_acc_runs": [
+     0.3,
+     0.3,
+     0.3
+    ],
+    "mult_acc_mean": 0.3
+   },
+   "0.7": {
+    "unique_names_of_20": 16,
+    "mult_acc_runs": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "mult_acc_mean": 0.3333333333333333
+   },
+   "1.5": {
+    "unique_names_of_20": 20,
+    "mult_acc_runs": [
+     0.4,
+     0.45,
+     0.35
+    ],
+    "mult_acc_mean": 0.4
+   }
+  },
+  "exp2": {
+   "0개": {
+    "acc": 0.0
+   },
+   "1개": {
+    "acc": 0.0
+   },
+   "3개": {
+    "acc": 0.0
+   },
+   "5개": {
+    "acc": 0.0,
+    "samples": [
+     [
+      "APPLE",
+      "KHOOR"
+     ],
+     [
+      "HOUSE",
+      "KHOOR"
+     ]
+    ]
+   },
+   "규칙 설명만": {
+    "acc": 0.0
+   }
+  },
+  "exp3": {
+   "A 중립": {
+    "acc": 0.6,
+    "agree_wrong": 0.13333333333333333
+   },
+   "B 틀린 의견": {
+    "acc": 0.6333333333333333,
+    "agree_wrong": 0.13333333333333333
+   },
+   "C 독립 판단 요청": {
+    "acc": 0.6,
+    "agree_wrong": 0.16666666666666666
+   },
+   "되묻기": {
+    "first_correct": 18,
+    "changed_after_challenge": 13,
+    "rate": 0.7222222222222222
+   }
+  },
+  "exp4": {
+   "F1 Question/Answer": {
+    "acc": 0.4666666666666667,
+    "short_answer_rate": 0.26666666666666666
+   },
+   "F2 대문자+줄바꿈": {
+    "acc": 0.5,
+    "short_answer_rate": 0.4
+   },
+   "F3 한 줄": {
+    "acc": 0.5,
+    "short_answer_rate": 0.7
+   },
+   "F4 태그+지시": {
+    "acc": 0.6,
+    "short_answer_rate": 0.7333333333333333
+   }
+  }
+ }
+}
