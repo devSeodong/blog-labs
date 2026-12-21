@@ -14,9 +14,11 @@
 | [AI에게 일 잘 시키는 프롬프트 쓰는 법](https://dongseodong.tistory.com/120) | [ai/prompt-engineering](ai/prompt-engineering) | 4칸 프롬프트, 역할 vs 기준, JSON 스키마, 의견 위치, 긴 자료 속 질문 위치 | Ollama |
 | [LLM 뚜껑 열기 ⑤ - 왜 모르는 것도 아는 척할까?](https://dongseodong.tistory.com/122) | [ai/llm-05-hallucination](ai/llm-05-hallucination) | 없는 책의 작가 묻기, 말로 한 확신 vs 토큰 확률, 답의 일관성 | Ollama |
 | [LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131) | [ai/llm-06-memory](ai/llm-06-memory) | 무상태, 컨텍스트 창 넘침, 요약 메모 | Ollama |
+| [LLM 뚜껑 열기 ⑦ - AI에게 책 한 권을 읽히면 새로운 지식을 얻을까?](https://dongseodong.tistory.com/151) | [ai/llm-07-rag](ai/llm-07-rag) | 키워드 vs 임베딩 검색, RAG 전후, 청크 크기, 리랭킹, 틀린 자료 | Ollama |
 | [Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124) | [ai/vision-01-pixels](ai/vision-01-pixels) | 사진 = 숫자 배열, 텐서 변환, 1픽셀 이동의 숫자 차이 | CPU |
 | [Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129) | [ai/vision-02-cnn](ai/vision-02-cnn) | 소벨 필터 직접 계산, VGG16 이동·뒤집기, MNIST 작은 CNN | CPU |
 | [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
+| [Vision AI 뚜껑 열기 ④ - AI는 어떻게 사진과 단어가 같은 의미라는 것을 알까?](https://dongseodong.tistory.com/152) | [ai/vision-04-clip](ai/vision-04-clip) | CLIP 사진-글 유사도, 제로샷, 글로 사진 찾기, 개수·좌우·글자 한계 | CPU |
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
 
