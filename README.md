@@ -22,6 +22,7 @@
 | [AI 모델 성능 지표 정리 - 정확도 90%인데 쓸모없는 모델이 있습니다](https://dongseodong.tistory.com/158) | [ai/model-metrics](ai/model-metrics) | 정확도의 함정, ROC-AUC, 과적합, 데이터 누수, 과신과 보정, 검색 지표, 문항 수와 신뢰구간 | CPU |
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
+| AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다 (발행 예정) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 
 ### Computer Science
 
