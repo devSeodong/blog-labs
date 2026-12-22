@@ -1,0 +1,14 @@
+$ python host.py "연필 재고랑 내일 일정 알려 줘." server.py
+도구: ['get_stock', 'get_schedule']
+호출: get_stock {"item": "연필"}
+결과: 연필 재고 340개
+호출: get_schedule {"date": "2026-12-23"}
+결과: 2026-12-23 일정: 14시 거래처 회의
+답변: 연필의 현재 재고는 340개입니다. 그리고 내일(2026년 12월 23일)的日程是14点的客户会议。
+$ python host.py "연필 재고랑 오늘 부산 날씨 알려 줘." server.py weather_server.py
+도구: ['get_stock', 'get_schedule', 'get_weather']
+호출: get_stock {"item": "연필"}
+결과: 연필 재고 340개
+호출: get_weather {"city": "부산"}
+결과: 흐림, 6도
+답변: 연필의 현재 재고는 340개이고, 오늘 부산의 날씨는 흐리며 기온이 6도입니다.
