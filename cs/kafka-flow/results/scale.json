@@ -1,7 +1,7 @@
 {
  "kafka": {
   "1": {
-   "sec": 6.57,
+   "sec": 6.82,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -9,7 +9,7 @@
    }
   },
   "2": {
-   "sec": 4.33,
+   "sec": 4.38,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -18,7 +18,7 @@
    }
   },
   "3": {
-   "sec": 2.18,
+   "sec": 2.17,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -28,19 +28,19 @@
    }
   },
   "6": {
-   "sec": 2.16,
+   "sec": 2.23,
    "done": 120,
    "ok": true,
    "per_worker": {
     "C1": 40,
     "C2": 40,
-    "C3": 40
+    "C4": 40
    }
   }
  },
  "share": {
   "1": {
-   "sec": 7.19,
+   "sec": 7.09,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -48,7 +48,7 @@
    }
   },
   "2": {
-   "sec": 4.62,
+   "sec": 4.72,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -57,7 +57,7 @@
    }
   },
   "3": {
-   "sec": 2.35,
+   "sec": 2.41,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -67,7 +67,7 @@
    }
   },
   "6": {
-   "sec": 1.18,
+   "sec": 1.26,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -82,7 +82,7 @@
  },
  "rabbit": {
   "1": {
-   "sec": 6.16,
+   "sec": 6.18,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -90,7 +90,7 @@
    }
   },
   "2": {
-   "sec": 3.08,
+   "sec": 3.09,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -99,7 +99,7 @@
    }
   },
   "3": {
-   "sec": 2.07,
+   "sec": 2.06,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -124,7 +124,7 @@
  },
  "stream": {
   "1": {
-   "sec": 6.1,
+   "sec": 6.13,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -132,7 +132,7 @@
    }
   },
   "2": {
-   "sec": 3.07,
+   "sec": 3.06,
    "done": 120,
    "ok": true,
    "per_worker": {
@@ -141,7 +141,7 @@
    }
   },
   "3": {
-   "sec": 2.05,
+   "sec": 2.04,
    "done": 120,
    "ok": true,
    "per_worker": {

@@ -18,7 +18,7 @@ class Stage {
   // 값이 갑자기 튀지 않고 목표까지 따라가게 합니다
   ease(key, to) {
     const now = this.smooth.has(key) ? this.smooth.get(key) : to;
-    const v = Math.abs(to - now) < 0.4 ? to : now + (to - now) * 0.16;
+    const v = Math.abs(to - now) < 0.4 ? to : now + (to - now) * 0.26;
     this.smooth.set(key, v);
     return v;
   }
@@ -52,7 +52,7 @@ class Stage {
   tall(W) {
     const n = 2, cw = (W - 20 - (n - 1) * 8) / n, y0 = 434;
     return {
-      wide: false, W, H: y0 + 4 * 62, prod: { x: W / 2 - 62, y: 8, w: 124, h: 40 },
+      wide: false, W, H: y0 + Math.max(2, Math.ceil(this.sim.members.length / n)) * 62 + 4, prod: { x: W / 2 - 62, y: 8, w: 124, h: 40 },
       mid: { x: 10, y: 84, w: W - 20 },
       cons: i => ({ x: 10 + (i % n) * (cw + 8), y: y0 + Math.floor(i / n) * 62, w: cw, h: 54 }),
     };
@@ -150,8 +150,11 @@ class Stage {
     const box = g.wide ? { ...g, mid: { x: x + 128, w: w - 128 } } : g;
     const teams = Object.keys(s.queues), top = g.wide ? 195 - (teams.length - 1) * 60 : y + 92;
     teams.forEach((t, i) => {
-      const qy = top + i * (g.wide ? 122 : 92), waiting = s.queues[t].filter(q => !q.to).length;
+      const qy = top + i * (g.wide ? 122 : 92);
       this.put(`<path d="M${cx + (g.wide ? 50 : 0)} ${cy + (g.wide ? 0 : 34)}L${g.wide ? box.mid.x : x + w / 2} ${qy + (g.wide ? 37 : 0)}" class="wire"/>`);
+    });
+    teams.forEach((t, i) => {
+      const qy = top + i * (g.wide ? 122 : 92), waiting = s.queues[t].filter(q => !q.to).length;
       this.strip(box, qy, t === 'pay' ? '결제팀 큐' : '분석팀 큐', `대기 ${waiting}`, s.queues[t].map(q => ({
         m: q.m, key: `q:${t}:${q.m.id}`, op: q.to ? 0.45 : 1, ring: q.again ? '#e03131' : '',
         tag: q.again ? '재전달' : q.to ? '처리 중' : '', tagCls: q.again ? 'red' : '',
@@ -175,7 +178,7 @@ class Stage {
     const py = y + 88, stuck = s.stuck();
     this.rect(g.mid.x, py, g.mid.w, 58, `rx="10" class="${stuck ? 'dead' : 'copy'}"`);
     this.text(g.mid.x + 10, py + 22, '대기 목록 (PEL)', 'b ' + (stuck ? 'red' : ''));
-    this.text(g.mid.x + 10, py + 42, stuck ? `주인을 잃은 메시지 ${stuck}개` : `완료 표시를 기다리는 메시지 ${s.pending.size}개`, 'sub ' + (stuck ? 'red' : ''));
+    this.text(g.mid.x + 10, py + 42, stuck ? `주인 없는 메시지 ${stuck}개` : `완료 표시를 기다리는 메시지 ${s.pending.size}개`, 'sub ' + (stuck ? 'red' : ''));
     if (stuck) {
       const bx = g.mid.x + g.mid.w - 122;
       this.put('<g class="hit" data-act="claim">'); this.rect(bx, py + 13, 112, 32, 'rx="8" fill="#1b1f27"');

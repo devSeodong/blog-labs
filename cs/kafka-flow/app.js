@@ -41,12 +41,12 @@ const SCENARIOS = {
   crash: {
     label: '컨슈머 장애', view: 'all', n: 3, run: () => { many(7); later(3300, () => each(s => s.kill('C3'))); },
     title: 'C3이 일하는 도중에 강제로 종료됩니다', text: '처리하던 메시지가 언제 다른 컨슈머로 넘어가는지 보시면 됩니다. Redis Streams는 대기 목록에 남으므로 XAUTOCLAIM 버튼을 눌러 직접 넘겨야 합니다.',
-    real: '실험(기본 설정)에서 다시 시작되기까지: RabbitMQ 0.13초, 카프카 46.3초, Redis Streams는 자동으로 넘어가지 않음',
+    real: '실험(기본 설정)에서 다시 시작되기까지: RabbitMQ 0.15초, 카프카 46.3초, Redis Streams는 자동으로 넘어가지 않음',
   },
   broker: {
     label: '브로커 장애', view: 'kafka', n: 3, run: () => { many(12, 1100); later(4200, () => each(s => s.killBroker(3))); later(12500, () => each(s => s.reviveBroker(3))); },
     title: 'kafka3을 멈췄다가 되살립니다', text: 'kafka3이 리더이던 파티션은 새 리더가 뽑힐 때까지 멈추고, 프로듀서가 메시지를 들고 기다립니다. 복사본이 있으므로 저장된 메시지는 그대로입니다.',
-    real: '실험에서 쓰기가 멈춘 시간: 강제 종료 9.0초, 정상 종료 0.1초. 두 경우 모두 1,000개가 빠짐없이 남음',
+    real: '실험에서 쓰기가 멈춘 시간: 강제 종료 10.0초, 정상 종료 0.2초. 두 경우 모두 1,000개가 빠짐없이 남음',
   },
 };
 
