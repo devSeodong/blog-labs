@@ -1,5 +1,6 @@
-"""results.json에 저장된 실행 기록을 읽기 좋게 보여 줍니다. 모델을 다시 부르지 않습니다.
-실행: python show.py 곱셈 | 불필요 | 한문장 | 안내문"""
+"""글에 실은 실행 화면 4개를 보여 줍니다.
+실행: python show.py 곱셈 | 불필요 | 한문장 | 안내문          저장된 results.json을 출력
+      python show.py 곱셈 --live                              Ollama로 다시 실행하고, 저장된 기록과 비교"""
 import json, re, sys
 
 R = json.load(open("results.json", encoding="utf-8"))
@@ -9,7 +10,7 @@ NAME = {QWEN: "Qwen ", LLAMA: "Llama"}
 def paint(line):
     """터미널에서 볼 때만 색을 입힙니다. 파일로 저장하면 색 없이 나옵니다."""
     if not sys.stdout.isatty(): return line
-    if line.startswith(("질문:", "[", "추가한", "도구를 부른")): line = f"\033[1m{line}\033[0m"
+    if line.startswith(("질문:", "[", "추가한", "도구를 부른", "저장된")): line = f"\033[1m{line}\033[0m"
     for word, color in (("도구 호출", 33), ("바로 답함", 32), ("혼자 답하기", 31), ("도구 결과", 36), ("최종 답", 32)):
         line = re.sub(rf"^(\s+(?:Qwen|Llama)?\s*)({word})", rf"\1\033[1;{color}m\2\033[0m", line)
     return re.sub("(You may call|please respond with a JSON for a function call)", "\033[30;43m\\1\033[0m", line)
@@ -58,5 +59,31 @@ def template():
     for m, key in ((QWEN, "You may call"), (LLAMA, "Given the following functions")):
         out(f"[{NAME[m].strip()}]\n" + next(s for s in R["E2"][m]["template"].split("\n") if key in s) + "\n")
 
+def rerun(kind):
+    """필요한 부분만 모델을 다시 불러 R을 새 결과로 바꾸고, 저장된 기록과 비교한 문장을 돌려줍니다."""
+    import experiments as X
+    X.T.QUESTIONS = [q for q in X.T.QUESTIONS if q[1] is None]
+    same = []
+    def compare(old, new):
+        old = {x["q"]: x for x in old}
+        same.extend(json.dumps([x["calls"], x["content"]]) == json.dumps([old[x["q"]]["calls"], old[x["q"]]["content"]]) for x in new)
+    for m in (QWEN, LLAMA):
+        if kind == "불필요":
+            new = X.pick(m, X.T.SPEC); compare(R["E3"][m]["좋은 이름+설명"], new); R["E3"][m]["좋은 이름+설명"] = new
+        elif kind == "한문장" and m == LLAMA:
+            new = X.e8(m); compare(R["E8"][m], new); R["E8"][m] = new
+        elif kind == "안내문":
+            new = X.post("/api/show", {"model": m})["template"]; same.append(new == R["E2"][m]["template"]); R["E2"][m]["template"] = new
+        elif kind == "곱셈":
+            x = next(x for x in R["E1"][m] if (x["a"], x["b"]) == (298, 822)); ask = [x["conv"][0]]
+            solo = X.chat(m, ask)[0]["content"]; conv = X.loop(m, ask, [X.T.SPEC[0]], X.T.FUNCS)[0]
+            same += [solo == x["solo"], conv[-1]["content"] == x["conv"][-1]["content"]]
+            x.update(solo=solo, conv=conv)
+    json.dump(R, open(f"live-{kind}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    return f"저장된 기록과 글자까지 같은 결과: {sum(same)}/{len(same)}"
+
 if __name__ == "__main__":
-    {"곱셈": multiply, "불필요": no_need, "한문장": one_sentence, "안내문": template}[sys.argv[1]]()
+    kind = sys.argv[1]
+    note = rerun(kind) if "--live" in sys.argv else ""
+    {"곱셈": multiply, "불필요": no_need, "한문장": one_sentence, "안내문": template}[kind]()
+    if note: out(note)

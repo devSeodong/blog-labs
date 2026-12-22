@@ -8,3 +8,4 @@ coffee.png
 *.npz
 imagenet_class_index.json
 ai/text-watermark/textgrain/
+live-*.json

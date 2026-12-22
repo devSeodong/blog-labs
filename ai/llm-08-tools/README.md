@@ -23,7 +23,7 @@
 | `server.py`, `weather_server.py` | MCP 서버 2개 |
 | `host.py` | 서버의 도구를 모델에 연결하는 작은 MCP 호스트 |
 | `tee.py` | 호스트와 서버 사이의 JSON을 `wire.jsonl`에 적는 중계기 |
-| `show.py` | 저장된 `results.json`에서 글에 실은 실행 화면 4개를 다시 출력(모델을 부르지 않음) |
+| `show.py` | 저장된 `results.json`에서 글에 실은 실행 화면 4개를 다시 출력(`--live`를 붙이면 모델을 다시 부르고 저장된 기록과 비교) |
 | `results.json`, `host.txt`, `wire.jsonl` | 실행 결과 원본 |
 
 ## 준비와 실행
@@ -34,6 +34,7 @@ ollama pull llama3.2:3b
 python experiments.py          # 전체 약 10분 → results.json
 python experiments.py E3 E4    # 일부만
 python show.py 불필요           # 실행 기록 보기: 곱셈, 불필요, 한문장, 안내문
+python show.py 불필요 --live    # 모델을 다시 불러 확인
 ```
 
 E1~E8은 표준 라이브러리만 씁니다. MCP 예제는 패키지가 하나 필요합니다.
