@@ -1,0 +1,55 @@
+{
+ "params": 619776,
+ "mb": 2.479104,
+ "chars": 1115394,
+ "vocab": 65,
+ "torch": "2.16.0+cu132",
+ "python": "3.13.18",
+ "log": [
+  {
+   "step": 0,
+   "val_loss": 4.193,
+   "real_word": 0.0,
+   "n_words": 341,
+   "copied20": 0.0,
+   "sample": "fC$VJfKgmvYBFIgpdqXTxn iTXdZpW;sBEEDeW$pKVHxlVx!dtPDHom;EDLdo!Qlji e?VkmMtHQoREUzW?I-xn.;OJQT!IF:'qYldjaKvpDlt?pwwfRsFwPG-sdHig.lMKPvqGRw;riap ,woRR$dTmItvGgkFn?bKbV3nWt;&EWpf!JB.r;lfWVr!rCMx&iGe;:g?djHuP,wBD-vYFirqc\nBMUyAPrid?dhJVIQWxjl:.;h?dmKS'gXIVG xdJO-GthMRq!p.cI3&-dpcRttddIJUEooRltgTHhUa:eKNQx3dVi!XcCTCJ..M$BcGVzqWYxzhqsnUWu,Jaw$RfsTCOB?YdF!dxILFnNP-I.bj'gZBpF'eFWiRy!vkmlUwU:Opp?:fB&R?UV-DcUl.iH,. lIx:duppnVaO!qi:oZ$GrtL&qlH;BdI\nfDFu,KiW.iPq,tLV tGOfCAK-ZDCp$SCULacB :OeowBfwKhmUN&mrNSRiIG",
+   "sec": 5.9
+  },
+  {
+   "step": 100,
+   "val_loss": 2.56,
+   "real_word": 0.045,
+   "n_words": 336,
+   "copied20": 0.0,
+   "sample": "ACRIJES:\nThi I\nBhalath inong case, te milside t ste anthatodors\nTitemeke thar bo Wu menengond! ouranld athe le? whers wames iig.\nMAnsthetorano s o t d merice hat abelnit mane plorr lerarersoreireanged se blcunenour ce t y se d theerorise t; atheyogane  theso the,\nat.\nI lit chthad t poo lt e heate thandourece or thee wore cithes whouse t fin s id, ce f snothe.\n\n'ge pane al y! amlld atppforae pralocollit, mersod, pnowe bitoucirthe le;\nHI\nInou, icancont lethas I leronlutheace ale wafe he letrangis ",
+   "sec": 23.4
+  },
+  {
+   "step": 300,
+   "val_loss": 2.182,
+   "real_word": 0.134,
+   "n_words": 424,
+   "copied20": 0.0,
+   "sample": "ACRING thelike puce thour thavast, thee asive thous ant;\nI do slliter fue toourst.\n\n\nLLUKINGTIIO:\nWheneath the prades wames is told strewn and swor nosmaive,\nFn babentith ster! Bar;\nHoures Mimises groyser, hand thimce the sord?\n\nHeade so thit my thand sourso the wat.\nIPll prothady can:\nThon heate thatiour cloor.\n\nCe words so praws thawn fin said, cut mensts pbucken cees,\nAy thell therpoond thone cold to my sodsepnown bitouns the leatd thouur in.\nPont weaink ISe win his as make whee haste ther pr",
+   "sec": 56.7
+  },
+  {
+   "step": 1000,
+   "val_loss": 1.682,
+   "real_word": 0.729,
+   "n_words": 413,
+   "copied20": 0.008,
+   "sample": "As I'll me in the battle on heart, I heaven lovest, and still!\n\nCitime me too be the time of an to clusate thee!\n\nCLARENCE:\nHis is not at rink stret dambring his abound\nThat fear relenty by inties and sea, here.\n\nCOMINIUS:\nWhat, thou make and my time, fortune, heaven,\nPlay and against and from he mine of me.\n\nJOHN OF GAUNT:\nWhy, so, and finds is the worn the believe\n'twas yound you trie: and by of love, my sount,\nThat, to-mirt, seen distrucess and he wearts,\nWe will then in men and his emine in ",
+   "sec": 150.7
+  },
+  {
+   "step": 3000,
+   "val_loss": 1.536,
+   "real_word": 0.902,
+   "n_words": 418,
+   "copied20": 0.01,
+   "sample": "And whither from the noise of a man\nThe colder pots of my Lucentio confused\nIn step my enter and all death thee where was so,\nThe sentence and stort damn'd to the belly\nTo servant them recour in a ground blood\nAnd murderers, here indeed the world grow for so thee;\nAnd that countent and light kind torment the charity,\nAnd call'd whose words and discovered the bury breeding\nyou more and for your election, and yet proper,\nTo-morrow the day of joint contraction,\nWere now you must for while strange n",
+   "sec": 395.4
+  }
+ ]
+}
