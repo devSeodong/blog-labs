@@ -1,0 +1,18 @@
+{
+ "kafka": {
+  "first": 100,
+  "late": 100
+ },
+ "rabbit": {
+  "first": 100,
+  "late": 0
+ },
+ "stream": {
+  "first": 100,
+  "late": 100
+ },
+ "pubsub": {
+  "first": 100,
+  "late": 0
+ }
+}
