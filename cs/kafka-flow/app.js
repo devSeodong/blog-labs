@@ -10,7 +10,7 @@ let mode = KINDS.includes(query.get('view')) || query.get('view') === 'all' ? qu
 let consumers = 3, useKey = true, speed = 1, paused = false, auto = false;
 let stages = [], clock = 0, plan = [], nextAuto = 0, order = 0, msgId = 0, seed = 7, scenario = null;
 
-const FREE = '아래 버튼으로 직접 보내고 멈춰 보세요';
+const FREE = '버튼으로 직접 보내고 멈춰 보세요';
 const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const sims = () => stages.map(s => s.sim);
 const each = fn => sims().forEach(fn);
@@ -94,15 +94,13 @@ function labels() {
     b.setAttribute('aria-pressed', b.dataset.k === scenario);
     if (b.dataset.k === scenario) $('scen').scrollLeft = b.offsetLeft - 16;
   });
-  $('cn').textContent = consumers;
-  $('minus').disabled = consumers <= 1;
+  $('cn').textContent = $('cons').value = consumers;
   $('kill').disabled = !sims().some(s => s.members.some(c => c.name === 'C1' && c.alive));
-  $('plus').disabled = consumers >= 6;
   $('auto').setAttribute('aria-pressed', auto);
   $('key').setAttribute('aria-pressed', useKey);
   $('key').hidden = mode !== 'kafka' && mode !== 'all';
   $('pause').setAttribute('aria-pressed', paused);
-  $('pause').textContent = paused ? '계속하기' : '일시정지';
+  $('pause').textContent = paused ? '계속' : '일시정지';
 }
 
 function sendOrder() {
@@ -131,13 +129,16 @@ for (const [k, name] of [['kafka', '카프카'], ['rabbit', 'RabbitMQ'], ['strea
   b.dataset.k = k; $('tabs').append(b);
 }
 for (const [k, s] of Object.entries(SCENARIOS)) {
-  const b = Object.assign(document.createElement('button'), { innerHTML: `<small>${s.label}</small>${s.ask}`, onclick: () => startScenario(k) });
+  const b = Object.assign(document.createElement('button'), { textContent: s.ask, onclick: () => startScenario(k) });
   b.dataset.k = k; $('scen').append(b);
 }
 $('send').onclick = sendOrder;
 $('auto').onclick = () => { auto = !auto; nextAuto = clock; labels(); };
-$('plus').onclick = () => { if (consumers < 6) { consumers++; each(s => s.join('pay')); labels(); } };
-$('minus').onclick = () => { if (consumers > 1) { consumers--; each(s => s.leave()); labels(); } };
+$('cons').oninput = e => {
+  for (; consumers < +e.target.value; consumers++) each(s => s.join('pay'));
+  for (; consumers > +e.target.value; consumers--) each(s => s.leave());
+  labels();
+};
 $('kill').onclick = () => each(s => s.kill('C1'));
 $('ana').onclick = joinAnalytics;
 $('key').onclick = () => { useKey = !useKey; each(s => { s.useKey = useKey; }); labels(); };
