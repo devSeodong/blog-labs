@@ -30,7 +30,7 @@ const SCENARIOS = {
     real: '실험(컨슈머 6개, 주문 20건)에서 순서가 뒤집힌 주문: 카프카 0건, RabbitMQ 14건, Redis Streams 14건',
   },
   scale: {
-    label: '컨슈머 늘리기', ask: '늘리면 빨라질까?', metric: 'done', view: 'all', n: 6, run: () => many(12, 250),
+    label: '컨슈머 늘리기', ask: '늘리면 빨라질까?', metric: 'done', view: 'all', n: 6, run: () => many(12),
     title: '파티션 3개에 컨슈머 6개를 붙입니다', text: '카프카는 파티션 하나를 그룹 안의 컨슈머 하나만 맡으므로 셋은 할 일이 없습니다. RabbitMQ와 Redis Streams는 여섯이 모두 일합니다.',
     real: '실험(50ms짜리 120개)에서 컨슈머 3개 → 6개: 카프카 2.2초 → 2.2초, RabbitMQ 2.1초 → 1.0초, Redis Streams 2.0초 → 1.0초',
   },

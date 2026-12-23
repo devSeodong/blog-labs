@@ -11,7 +11,8 @@
 :root{color-scheme:light;--ink:#15181f;--sub:#626a7a;--line:#e4e7ee;--mist:#f4f5f9;--accent:#3f6df6;--red:#d93636;--gold:#a86a00}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+@font-face{font-family:"Flow Sans KR";src:url(flow-sans-kr.woff2) format("woff2");font-weight:45 920;font-display:swap}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 "Flow Sans KR",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
 button,select{font:inherit;font-size:15px;font-weight:600;color:inherit;cursor:pointer;background:none;border:0}
 button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 [hidden]{display:none!important}
@@ -63,7 +64,6 @@ svg text{font-family:inherit;font-size:14px;fill:var(--ink)}
 svg .b{font-size:15px;font-weight:700}svg .name{font-size:13.5px;font-weight:600}svg .sub{font-size:13.5px;fill:var(--sub)}svg .tiny{font-size:12px;fill:var(--sub)}svg .now{font-size:14px;font-weight:700}
 svg .id{font-size:13px;font-weight:700;text-anchor:middle;letter-spacing:-.02em;fill:#fff}
 svg .mid{text-anchor:middle}svg .end{text-anchor:end}svg .red{fill:var(--red)}svg .gold{fill:var(--gold)}svg .ink{fill:var(--ink);font-weight:600}svg .faint{fill:var(--sub)}
-svg .halo{paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
 svg .ribbon{fill:none;stroke:#e9ecf4;opacity:.75}svg .cut{stroke:#f4c4c4;stroke-dasharray:3 5}
 svg .arrow{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 svg .bar1{fill:var(--ink)}
@@ -73,7 +73,7 @@ svg .pill{fill:#fff;stroke:#d5d9e2}svg .node{fill:#fff;stroke:var(--ink);stroke-
 svg .dead{fill:#fff3f3;stroke:#eba5a5;stroke-dasharray:4 4}
 svg .channel{fill:#fff;stroke:#9aa2b3;stroke-width:1.6;stroke-dasharray:5 5}
 svg .pay{stroke:var(--ink);stroke-width:2}svg .ana{stroke:#e09a00;stroke-width:2.5}svg .pay.fill{fill:var(--ink);stroke:none}svg .ana.fill{fill:#e09a00;stroke:none}
-svg .lift{filter:drop-shadow(0 3px 5px #15181f33)}
+svg .dot{filter:drop-shadow(0 2px 3px #15181f2e)}
 svg .hit{cursor:pointer}svg .hit:hover>rect:first-child{stroke:var(--ink)}
 article{max-width:760px;margin:72px auto 0;padding:0 20px 96px}
 article h2{font-size:24px;line-height:1.35;margin:56px 0 10px;letter-spacing:-.02em;font-weight:700}
@@ -121,7 +121,7 @@ body.embed header,body.embed article{display:none}
 <div id="score"></div>
 <div id="stages"></div>
 <div id="guide" hidden></div>
-<p class="legend">메시지의 색은 주문 번호를 뜻하고, 주문마다 접수, 결제, 배송 메시지를 하나씩 보냅니다. 컨슈머나 카프카 브로커를 누르면 그 서버가 멈춥니다.</p>
+<p class="legend">메시지의 색은 주문 번호를 뜻하고, 주문마다 접수, 결제, 배송 메시지를 하나씩 보냅니다. 움직이는 동그라미의 숫자는 주문 번호입니다. 컨슈머나 카프카 브로커를 누르면 그 서버가 멈춥니다.</p>
 </main>
 <article>
 <h2>메시지 시스템이 하는 일</h2>
