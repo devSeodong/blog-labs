@@ -1,5 +1,7 @@
 # 카프카는 메시지를 어떻게 흘려보낼까: RabbitMQ, Redis와 비교 실험
 
+블로그 글: [카프카(Kafka)란? RabbitMQ·Redis와 직접 비교](https://dongseodong.tistory.com/162)
+
 화면으로 보기: [메시지 흐름 관찰기](https://devseodong.github.io/blog-labs/cs/kafka-flow/)
 
 같은 주문 메시지를 카프카, RabbitMQ, Redis Streams, Redis Pub/Sub에 보내고 무엇이 달라지는지 잰 실험입니다. 측정에서 확인한 규칙은 브라우저에서 눌러 볼 수 있는 화면으로도 만들었습니다.
