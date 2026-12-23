@@ -9,7 +9,7 @@ from transformers import AutoModelForImageTextToText, AutoProcessor
 NAME, OUT = "Qwen/Qwen2-VL-2B-Instruct", "resolution.json"
 dev = "mps" if torch.backends.mps.is_available() else "cpu"
 proc = AutoProcessor.from_pretrained(NAME, min_pixels=28 * 28 * 4, max_pixels=28 * 28 * 4096)
-model = AutoModelForImageTextToText.from_pretrained(NAME, dtype=torch.float16 if dev == "mps" else torch.float32).to(dev).eval()
+model = AutoModelForImageTextToText.from_pretrained(NAME, dtype=torch.bfloat16 if dev == "mps" else torch.float32).to(dev).eval()
 META = json.load(open("images.json")); R = json.load(open(OUT)) if os.path.exists(OUT) else {}
 def ask(im, q):
     t = proc.apply_chat_template([{"role": "user", "content": [{"type": "image"}, {"type": "text", "text": q}]}], tokenize=False, add_generation_prompt=True)

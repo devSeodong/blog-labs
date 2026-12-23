@@ -10,7 +10,7 @@ from transformers import AutoModelForImageTextToText, AutoProcessor
 NAME = "Qwen/Qwen2-VL-2B-Instruct"
 dev = "mps" if torch.backends.mps.is_available() else "cpu"
 proc = AutoProcessor.from_pretrained(NAME)
-model = AutoModelForImageTextToText.from_pretrained(NAME, dtype=torch.float16 if dev == "mps" else torch.float32, attn_implementation="eager").to(dev).eval()
+model = AutoModelForImageTextToText.from_pretrained(NAME, dtype=torch.bfloat16 if dev == "mps" else torch.float32, attn_implementation="eager").to(dev).eval()
 tok = proc.tokenizer; core = model.model; lm = core.language_model; IMG = model.config.image_token_id
 E = model.get_input_embeddings().weight.detach().float().cpu()          # 단어장: (단어 수, 1536)
 R = {"model": NAME, "vocab": list(E.shape), "vision_params": sum(p.numel() for p in core.visual.parameters()), "merger_params": sum(p.numel() for p in core.visual.merger.parameters()), "lm_params": sum(p.numel() for p in lm.parameters())}
