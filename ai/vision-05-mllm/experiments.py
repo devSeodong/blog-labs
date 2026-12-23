@@ -64,6 +64,18 @@ if not done("D"):
     S = {k: {c: [sum(r[c]["ok"] for r in rows if r["kind"] == k), sum(r["kind"] == k for r in rows)] for c in ("direct", "short", "long")} for k in ("도형", "선반", "사진")}
     save("D", {"summary": S, "captions": caps, "rows": rows})
 
+# D2: D의 긴 설명이 길이 한도(500토큰)에서 잘려, 한도를 2000으로 늘려 설명문을 다시 만들고 다시 채점
+if not done("D2"):
+    rows, caps = [], {}
+    for kind, f, qs in dsets():
+        im = Image.open(f"images/{f}"); im = resize(im, 1024) if im.width > 1024 else im
+        c, _, sec0 = ask("이 그림을 보지 못하는 사람에게 설명하듯 자세히 설명해 주세요.", [im], 2000); caps[f] = {"long": c, "sec": sec0}
+        for q, a, t in qs:
+            s, tk, sec = ask(f"다음은 어떤 그림을 설명한 글입니다.\n\"\"\"{c}\"\"\"\n이 그림에 대한 질문에 답하세요. {q}", [], 30)
+            rows.append({"kind": kind, "file": f, "q": q, "a": a, "t": t, "ans": s, "ok": (pick(s) == str(a)) if t == "pick" else ok(s, a, t), "tok": tk, "sec": sec})
+        print(f, len(c), sum(r["ok"] for r in rows), len(rows), flush=True)
+    save("D2", {"summary": {k: [sum(r["ok"] for r in rows if r["kind"] == k), sum(r["kind"] == k for r in rows)] for k in ("도형", "선반", "사진")}, "captions": caps, "rows": rows})
+
 # R: 해상도를 줄이면 / 줄였다가 다시 키우면
 def price_run(maker, tag):
     rows = []
