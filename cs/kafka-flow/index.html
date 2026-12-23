@@ -8,94 +8,120 @@
 <meta property="og:title" content="메시지 흐름 관찰기 - 카프카, RabbitMQ, Redis 비교">
 <meta property="og:description" content="메시지를 보내고, 컨슈머와 브로커를 죽여 보면서 네 가지 메시지 시스템의 차이를 봅니다.">
 <style>
-:root{color-scheme:light;--ink:#1b1f27;--sub:#5b6474;--line:#d9dee6;--blue:#2357d9;--red:#c92a2a}
-*{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
-header{max-width:1280px;margin:0 auto;padding:26px 20px 8px}
-h1{font-size:26px;line-height:1.35;margin:0 0 4px;letter-spacing:-.02em}
-header p{margin:0;color:var(--sub)}
-main{max-width:1280px;margin:0 auto;padding:0 20px}
-button,select{font:inherit;font-size:14px;color:var(--ink)}
-select{min-height:38px;border:1.5px solid #c3cad5;border-radius:8px;background:#fff;padding:0 8px;font-weight:600}
-button{min-height:38px;padding:6px 13px;border:1.5px solid #c3cad5;border-radius:8px;background:#fff;cursor:pointer;font-weight:600}
-button:hover{border-color:var(--ink)}
-button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #8fb0ff;outline-offset:2px}
-button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-button.go{background:var(--blue);border-color:var(--blue);color:#fff}
-button:disabled{opacity:.4;cursor:default}
-.tabs{display:flex;gap:6px;overflow-x:auto;padding:14px 2px 10px;scrollbar-width:none}
-.tabs button{flex:none}
-.scen{display:flex;gap:6px;overflow-x:auto;padding:0 2px 12px;align-items:center;scrollbar-width:none}
-.scen>span{flex:none;font-size:14px;color:var(--sub);margin-right:4px}
-.scen button{flex:none;border-style:dashed}
-.scen button[aria-pressed=true]{border-style:solid;background:#eaf0ff;color:#163c9e;border-color:var(--blue)}
-.bar{position:sticky;top:0;z-index:2;background:#fff;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.grp{display:flex;align-items:center;gap:6px;font-size:14px}
-.grp button{min-width:38px}
-.num{min-width:18px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
-#guide{margin:14px 0 0;padding:12px 16px;border-left:4px solid var(--blue);background:#f4f7ff;border-radius:0 8px 8px 0}
-#guide b{display:block}
-#guide .real{margin-top:6px;color:#163c9e;font-size:15px}
-#stages{display:grid;gap:18px;padding:16px 0 6px}
-#stages.many{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.st h2{font-size:17px;margin:0;line-height:1.4}
-.st>p{margin:0 0 8px;font-size:14px;color:var(--sub)}
+:root{color-scheme:light;--night:#14172b;--panel:#1e2341;--lane:#272d50;--edge:#454e80;--pale:#b9c1df;--sun:#ffd84a;--ink:#14172b;--sub:#565e80;--line:#dfe2ee;--red:#ff7b7b}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.75 Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
+button,select{font:inherit;font-size:15px;font-weight:700;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+.night{background:var(--night);color:#fff;padding:0 max(16px,calc((100vw - 1400px)/2))}
+@media(min-width:1000px){.night{padding-left:max(32px,calc((100vw - 1400px)/2));padding-right:max(32px,calc((100vw - 1400px)/2))}}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:4px 32px;padding:22px 0 16px}
+h1{font-size:clamp(28px,3vw,36px);line-height:1.15;margin:0;letter-spacing:-.03em;font-weight:800}
+header p{margin:0;color:var(--pale)}
+.scen{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;position:relative}
+.scen button{text-align:left;border:0;border-radius:14px;background:var(--panel);color:#fff;padding:10px 15px 11px;font-size:17px;line-height:1.35}
+.scen small{display:block;font-size:13px;font-weight:500;color:var(--pale);margin-bottom:1px}
+.scen button:hover{background:var(--lane)}
+.scen button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+.scen button[aria-pressed=true] small{color:#5b4a00}
+.say2{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;padding:18px 0 12px}
+#ask{font-size:clamp(21px,2.2vw,28px);line-height:1.3;font-weight:800;letter-spacing:-.02em;margin:0}
+.tabs{position:relative;display:flex;gap:2px;background:var(--panel);border-radius:12px;padding:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.tabs button{flex:none;border:0;background:none;color:var(--pale);min-height:40px;padding:0 14px;border-radius:9px}
+.tabs button:hover{color:#fff}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink)}
+#score{display:none}
+#stages{display:grid;gap:14px}
+#stages.many{grid-template-columns:repeat(4,minmax(0,1fr))}
+.st{background:var(--panel);border-radius:20px;padding:20px 22px 16px;color:#fff}
+.many .st{padding:16px 14px 14px}
+.many .count b{font-size:24px}.many .top{gap:8px;margin-bottom:12px}
+@media(min-width:1241px){.many .top p{display:none}.many .st h2{font-size:20px}.many .count{gap:14px;flex-wrap:nowrap}}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px 24px;margin-bottom:18px}
+.many .top{flex-direction:column}
+.st h2{font-size:22px;line-height:1.25;margin:0;letter-spacing:-.01em}
+.st .top p{margin:2px 0 0;font-size:15px;line-height:1.5;color:var(--pale)}
+.count{display:flex;gap:6px 22px;flex-wrap:wrap}
+.count span{font-size:13px;line-height:1.3;color:var(--pale)}
+.count b{display:block;font-size:28px;line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.count b.bad,#score b.bad{color:var(--red)}
 .st svg{display:block;width:100%;touch-action:manipulation}
-.count{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px;color:var(--sub);border-top:1px solid var(--line);padding-top:8px;margin-top:8px}
-.count b{color:var(--ink);font-variant-numeric:tabular-nums}
-.count b.bad{color:var(--red)}
-.say{list-style:none;margin:6px 0 0;padding:0;font-size:14px;line-height:1.6;min-height:46px}
-.say li:nth-child(n+2){color:#8a93a1}
-.legend{font-size:14px;color:var(--sub);margin:4px 0 0}
-svg text{font-family:inherit;font-size:13px;fill:var(--ink)}
-svg .b{font-weight:700}svg .sub{font-size:12px;fill:var(--sub)}svg .tiny{font-size:11px;fill:var(--sub)}
-svg .id{font-size:12px;font-weight:700;text-anchor:middle}svg .id[fill="#fff"],svg .id[fill="#ffffff"]{fill:#fff}
-svg .mid{text-anchor:middle}svg .end{text-anchor:end}svg .red{fill:var(--red)}svg .lead{fill:var(--blue);font-weight:700}
-svg .box{fill:#fff;stroke:#aab3c0;stroke-width:1.5}svg .idle{fill:#f3f5f8;stroke:#c9d0da;stroke-dasharray:4 4}
-svg .ana{fill:#fff5f8;stroke:#c2255c;stroke-width:1.5}svg .broker{fill:#eef3ff;stroke:#9db7f5;stroke-width:1.5}
-svg .dead{fill:#fff1f1;stroke:#e99;stroke-width:1.5;stroke-dasharray:4 4}
-svg .lane{fill:#f4f6fa;stroke:#d5dbe5}svg .copy{fill:#fafbfd;stroke:#dfe4ec}svg .channel{fill:#f4f6fa;stroke:#b9c2d0;stroke-width:1.5;stroke-dasharray:8 6}
-svg .wire{fill:none;stroke:#cfd6e1;stroke-width:2}svg .cut{stroke:#e99;stroke-dasharray:4 5}
-svg .hit{cursor:pointer}svg .hit:hover>rect:first-child{stroke:var(--ink)}
-article{max-width:760px;margin:0 auto;padding:46px 20px 80px}
-article h2{font-size:22px;line-height:1.4;margin:44px 0 10px;letter-spacing:-.01em}
+.say{margin:14px 0 0;padding:12px 16px;border-radius:12px;background:var(--night);font-size:17px;line-height:1.5;min-height:50px}
+.many .say{font-size:15px;min-height:92px;padding:11px 13px}
+.bar{position:sticky;bottom:0;z-index:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;background:var(--night)}
+.bar button,.bar select{min-height:44px;border:0;border-radius:11px;background:var(--lane);color:#fff;padding:0 15px}
+.bar button:hover{background:#363e6d}
+.bar button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.bar button.go{background:var(--sun);color:var(--ink)}
+.bar button.kill{background:#54283a;color:#ffc4c4}
+.bar button:disabled{opacity:.4;cursor:default}
+.grp{display:flex;align-items:center;gap:4px;background:var(--lane);border-radius:11px;padding-left:15px;font-size:15px;font-weight:700}
+.grp button{min-width:44px;padding:0;font-size:20px;background:none}
+.num{min-width:16px;text-align:center;font-variant-numeric:tabular-nums;color:var(--sun);font-size:18px}
+.gap{flex:1}
+#guide{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px 40px;padding:20px 0 6px}
+#guide p{margin:0;color:#e3e7f6}
+#guide .real{color:#fff}
+#guide .real b{display:block;color:var(--sun)}
+.legend{font-size:15px;color:var(--pale);margin:0;padding:12px 0 34px}
+svg text{font-family:inherit;font-size:14px;fill:#fff}
+svg .b{font-size:15px;font-weight:700}svg .sub{font-size:13.5px;fill:var(--pale)}svg .tiny{font-size:12.5px;fill:var(--pale)}svg .now{font-size:14.5px;font-weight:700}
+svg .id{font-size:13px;font-weight:800;text-anchor:middle;letter-spacing:-.03em}svg .id.big{font-size:15px}
+svg .mid{text-anchor:middle}svg .end{text-anchor:end}svg .red{fill:#ffb0b0}svg .lead{fill:var(--sun);font-weight:700}
+svg .box{fill:var(--lane);stroke:var(--edge);stroke-width:1.5}svg .idle{fill:none;stroke:var(--edge);stroke-width:1.5;stroke-dasharray:5 5}
+svg .ana{fill:#3d3a3c;stroke:var(--sun);stroke-width:1.5}svg .broker{fill:#34408a;stroke:#6476d8;stroke-width:1.5}
+svg .dead{fill:#4a2136;stroke:var(--red);stroke-width:1.5;stroke-dasharray:5 4}
+svg .lane{fill:var(--night);stroke:var(--edge)}svg .copy{fill:var(--night);stroke:#333a62}svg .channel{fill:var(--night);stroke:var(--edge);stroke-width:2;stroke-dasharray:9 7}
+svg .wire{fill:none;stroke:var(--edge);stroke-width:2.5}svg .cut{stroke:var(--red);stroke-dasharray:4 6}
+svg .hit{cursor:pointer}svg .hit:hover>rect:first-child{stroke:#fff}
+article{max-width:800px;margin:0 auto;padding:60px 20px 90px}
+article h2{font-size:26px;line-height:1.35;margin:56px 0 12px;letter-spacing:-.02em;font-weight:800}
 article h2:first-child{margin-top:0}
-article a{color:var(--blue)}
-.tw{overflow-x:auto;margin:14px 0}
-table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
-th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{border-bottom:2px solid var(--ink)}
-code{background:#eef1f5;padding:1px 5px;border-radius:4px;font-size:.9em}
-pre{background:#0f1b33;color:#e6edf7;padding:14px 16px;border-radius:10px;overflow-x:auto;font-size:14px;line-height:1.6}pre code{background:none;padding:0}
+article a{color:#2c46c8;font-weight:600}
+.tw{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;min-width:620px}
+th,td{text-align:left;padding:12px 12px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
+tr:first-child th{border-bottom:2px solid var(--ink)}
+code{background:#eceef7;padding:2px 6px;border-radius:5px;font-size:.88em}
+pre{background:var(--night);color:#f0f2fb;padding:18px 20px;border-radius:14px;overflow-x:auto;font-size:15px;line-height:1.65}pre code{background:none;padding:0;font-size:inherit}
 body.embed header,body.embed article{display:none}
-@media(max-width:1000px){#stages.many{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding-left:20px;padding-right:20px}}
-@media(max-width:699px){#stages.many{margin:0 -14px;padding-left:14px;padding-right:14px}}
-@media(max-width:1000px){#stages.many .st{flex:0 0 min(84vw,350px);scroll-snap-align:center}}
-@media(max-width:699px){main{display:flex;flex-direction:column}.legend{order:3}#guide{order:2;margin-top:4px}.bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:8px 14px}.bar>*{flex:none}.tabs,.scen{margin:0 -14px;padding-left:14px;padding-right:14px}.tabs{padding-bottom:6px}.scen{padding-bottom:8px}#stages{padding-top:10px}h1{font-size:22px}header{padding:18px 16px 4px}main{padding:0 14px}.bar{gap:8px}button{padding:6px 11px}article{padding:36px 16px 60px}}
+body.embed .night{padding-top:16px}
+@media(max-width:1240px){.scen{display:flex;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*max(16px,(100vw - 1400px)/2));padding:0 16px}.scen button{flex:0 0 168px}
+#stages.many{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -16px;padding:0 16px;position:relative}.many .st{flex:0 0 min(86vw,360px);scroll-snap-align:center}
+#score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}#score p{grid-column:1/-1;margin:0;font-size:15px;color:var(--pale)}
+#score button{border:0;border-radius:12px;background:var(--panel);color:var(--pale);padding:8px 2px;font-size:13px;font-weight:500;line-height:1.35}#score b{display:block;font-size:24px;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}}
+@media(max-width:699px){header{padding:24px 0 16px}header p{font-size:16px;line-height:1.55}.say2{padding:20px 0 12px}.many .count{display:none}.tabs{margin:0 -16px;border-radius:0;padding:4px 14px;order:-1;width:calc(100% + 32px)}
+.st{padding:16px 12px 12px}.one .top{flex-direction:column;margin-bottom:14px}.say,.many .say{font-size:16px;min-height:72px}.many .say{min-height:94px}
+.bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.bar>*{flex:none}.gap{display:none}
+#guide{grid-template-columns:minmax(0,1fr);padding-top:14px}article{padding:44px 16px 64px}article h2{font-size:23px;margin-top:44px}}
 </style>
 </head>
 <body>
+<main class="night">
 <header>
 <h1>메시지 흐름 관찰기</h1>
-<p>같은 주문 메시지를 카프카, RabbitMQ, Redis에 보내고 무엇이 달라지는지 봅니다.</p>
+<p>같은 주문을 카프카, RabbitMQ, Redis에 보내고 무엇이 달라지는지 봅니다.</p>
 </header>
-<main>
-<div class="tabs" id="tabs" role="group" aria-label="볼 시스템"></div>
-<div class="scen" id="scen" role="group" aria-label="따라 해 보기"><span>따라 해 보기</span></div>
-<div class="bar">
-  <button class="go" id="send">주문 1건 보내기</button>
-  <button id="auto" aria-pressed="false">자동으로 보내기</button>
+<div class="scen" id="scen" role="group" aria-label="장면 고르기"></div>
+<div class="say2"><p id="ask"></p><div class="tabs" id="tabs" role="group" aria-label="볼 시스템"></div></div>
+<div id="score"></div>
+<div id="stages"></div>
+<div class="bar" role="group" aria-label="직접 조작하기">
+  <button class="go" id="send">주문 보내기</button>
+  <button id="pause" aria-pressed="false">일시정지</button>
+  <button id="reset">처음부터</button>
   <div class="grp">컨슈머 <button id="minus" aria-label="컨슈머 줄이기">−</button><span class="num" id="cn">3</span><button id="plus" aria-label="컨슈머 늘리기">+</button></div>
-  <button id="kill">C1 강제 종료</button>
+  <button class="kill" id="kill">C1 강제 종료</button>
   <button id="ana">분석팀 접속</button>
+  <span class="gap"></span>
+  <button id="auto" aria-pressed="false">자동으로 보내기</button>
   <button id="key" aria-pressed="true">주문 번호를 키로 사용</button>
-  <div class="grp"><button id="pause" aria-pressed="false">일시정지</button>
   <select id="speed" aria-label="재생 속도"><option value="0.5">0.5배속</option><option value="1" selected>1배속</option><option value="2">2배속</option><option value="4">4배속</option></select>
-  <button id="reset">처음부터</button></div>
 </div>
 <div id="guide" hidden></div>
-<div id="stages"></div>
-<p class="legend">상자의 색과 앞 숫자는 주문 번호, 뒤 숫자는 단계입니다 (1 접수, 2 결제, 3 배송). 컨슈머 상자를 누르면 그 컨슈머가, 카프카 브로커 상자를 누르면 그 브로커가 멈춥니다.</p>
+<p class="legend">메시지의 색은 주문 번호를 뜻하고, 주문마다 접수, 결제, 배송 메시지를 하나씩 보냅니다. 컨슈머나 카프카 브로커 상자를 누르면 그 서버가 멈춥니다.</p>
 </main>
 <article>
 <h2>메시지 시스템이 하는 일</h2>
@@ -103,7 +129,7 @@ body.embed header,body.embed article{display:none}
 
 <h2>카프카는 파티션에 이어 적습니다</h2>
 <p>카프카의 토픽은 여러 개의 파티션으로 나뉩니다. 파티션은 뒤에 이어 적기만 하는 기록장이고, 적힌 순서대로 0, 1, 2번이라는 번호(오프셋)가 붙습니다. 메시지에 키를 주면 키의 해시값으로 파티션을 고르므로, 키가 같은 메시지는 같은 파티션에 모입니다. 그래서 주문 번호를 키로 쓰면 접수, 결제, 배송의 순서가 지켜집니다.</p>
-<p>검은 삼각형은 결제팀이 어디까지 처리했는지 나타냅니다. 처리한 메시지도 지워지지 않고 흐리게 남습니다. 분석팀을 접속시키면 빨간 삼각형이 따로 생겨 0번부터 다시 읽습니다.</p>
+<p>흰 삼각형은 결제팀이 어디까지 처리했는지 나타냅니다. 처리한 메시지도 지워지지 않고 흐리게 남습니다. 분석팀을 접속시키면 노란 삼각형이 따로 생겨 0번부터 다시 읽습니다.</p>
 
 <h2>복제본은 리더의 기록을 따라 적습니다</h2>
 <p>파티션마다 리더 브로커가 하나 있고, 프로듀서는 리더에게만 씁니다. 나머지 브로커는 리더의 기록을 복사합니다. 점선 상자는 아직 모두 복사되지 않은 메시지이고, 복사가 끝나야 컨슈머가 읽을 수 있습니다. 브로커 하나를 눌러 멈추면 복사본을 가진 다른 브로커가 리더를 이어받습니다.</p>
