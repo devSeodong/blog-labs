@@ -2,7 +2,7 @@
 import collections, json
 R = json.load(open("results.json", encoding="utf-8"))
 # 글자 그대로는 다르지만 뜻이 맞는 답("배송 완료" → "배송 상태가 완료")은 손으로 맞음 처리했습니다
-HAND = [["반복이라고 알려 줌", 1130], ["반복이면 도구를 뺌", 1448]]
+HAND = [["llama3.2:3b", "반복이라고 알려 줌", 1130], ["llama3.2:3b", "반복이면 도구를 뺌", 1448]]
 for k in ("A1", "A2"):
     for m, by in R.get(k, {}).items():
         for mode, rows in by.items():
@@ -11,7 +11,7 @@ for k in ("A1", "A2"):
                   f"| 평균 물은 횟수 {sum(x['asks'] for x in rows)/len(rows):.1f}, 읽은 토큰 {sum(x['in'] for x in rows)/len(rows):.0f}, {sum(x['sec'] for x in rows)/len(rows):.1f}초",
                   dict(collections.Counter(x["why"] for x in rows if not x["ok"])), "한도", sum(x["end"] != "스스로 끝냄" for x in rows))
 for m, by in R.get("A3", {}).items():
-    for how, rows in by.items(): print("A3", m, how, "답까지", sum(x["ok"] or [how, x["no"]] in HAND for x in rows), "결과 받음", sum(x["got"] for x in rows), "한도", sum(x["end"] != "스스로 끝냄" for x in rows))
+    for how, rows in by.items(): print("A3", m, how, "답까지", sum(x["ok"] or [m, how, x["no"]] in HAND for x in rows), "결과 받음", sum(x["got"] for x in rows), "한도", sum(x["end"] != "스스로 끝냄" for x in rows))
 for m, by in R.get("A4", {}).items():
     for b, rows in by.items():
         f = [x for x in rows if not x["first_ok"]]; o = [x for x in rows if x["first_ok"]]
