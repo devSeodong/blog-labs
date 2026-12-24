@@ -10,6 +10,7 @@
 | `experiments.py` | T 토큰 수, D·D2 직접 보기 vs 설명문, R 해상도, K 자르기, P 두 장 비교, C CLIP 시험 다시 풀기, F 사진에 없는 것 묻기 → `results.json` |
 | `inside.py` | I1 토큰 모양, I2 가장 가까운 단어, I3 층별 로짓 렌즈, I4 토큰 바꿔치기, I5 질문별 어텐션 → `inside.json` |
 | `resolution.py` | 토큰 수가 그림 크기를 따라가는 조건에서 해상도와 자르기 다시 시험 → `resolution.json` |
+| `show.py` | 글에 실은 실행 화면 2개를 그 자리에서 다시 돌려 출력 (`자르기`, `설명문`) |
 
 ## 준비와 실행
 
