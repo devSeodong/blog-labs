@@ -1,6 +1,6 @@
 # 파라미터 60만 개짜리 언어모델은 무엇을 쓸 수 있을까
 
-원 글: OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (발행 예정)
+원 글: [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164)
 
 OpenAI의 [EIM1 예비 사고 보고서](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)에는 에이전트들이 자신들의 시로 파라미터 60만 개짜리 언어모델을 학습시켜 "딸"이라고 불렀다는 내용이 있습니다. 이 크기가 어느 정도인지 보려고 비슷한 크기의 모델을 직접 학습시켰습니다.
 
