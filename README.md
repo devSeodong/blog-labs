@@ -16,6 +16,7 @@
 | [LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131) | [ai/llm-06-memory](ai/llm-06-memory) | 무상태, 컨텍스트 창 넘침, 요약 메모 | Ollama |
 | [LLM 뚜껑 열기 ⑦ - AI에게 책 한 권을 읽히면 새로운 지식을 얻을까?](https://dongseodong.tistory.com/151) | [ai/llm-07-rag](ai/llm-07-rag) | 키워드 vs 임베딩 검색, RAG 전후, 청크 크기, 리랭킹, 틀린 자료 | Ollama |
 | [LLM 뚜껑 열기 ⑧ - 말만 하던 AI는 어떻게 행동하게 됐을까?](https://dongseodong.tistory.com/160) | [ai/llm-08-tools](ai/llm-08-tools) | 도구 호출 전후, 도구 이름·설명·개수, 오류 문구, 숨은 지시, MCP 서버와 호스트 | Ollama |
+| LLM 뚜껑 열기 ⑨ - AI는 어떻게 스스로 계획하고 수행할까? (발행 예정) | [ai/llm-09-agent](ai/llm-09-agent) | 심부름 길이별 성공, 계획과 생각 쓰기, 예상 밖의 오류, 멈추기, 돌아보기 | Ollama |
 | [Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124) | [ai/vision-01-pixels](ai/vision-01-pixels) | 사진 = 숫자 배열, 텐서 변환, 1픽셀 이동의 숫자 차이 | CPU |
 | [Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129) | [ai/vision-02-cnn](ai/vision-02-cnn) | 소벨 필터 직접 계산, VGG16 이동·뒤집기, MNIST 작은 CNN | CPU |
 | [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
