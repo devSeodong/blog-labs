@@ -95,11 +95,12 @@ def run_a(page):
 
 
 def run_b(first):
+    context = first.context.browser.new_context(viewport={"width": pages.W, "height": pages.H})
     rows = R.get("B", [])
     seen = {(r["kind"], r["seed"], r["how"]) for r in rows}
     for kind in pages.KINDS:
         for seed in range(15):
-            page = first.context.new_page()  # 새 탭에서 열어 요소 번호(ref)가 매번 1부터 시작하게 합니다
+            page = context.new_page()  # 새 탭에서 열어 요소 번호(ref)가 매번 1부터 시작하게 합니다
             html, target = pages.admin_page(seed, kind)
             page.set_content(html)
             box = goal_box(page)
@@ -141,13 +142,15 @@ STEP = """당신은 화면을 보고 마우스로 일을 처리합니다. 한 �
 JOBS = [(30, 15, 2), (27, 18, 3), (31, 12, 4), (28, 19, 2), (26, 14, 3), (29, 17, 1), (30, 13, 2), (31, 16, 3), (27, 12, 1), (28, 18, 4)]
 
 
-def run_c(page):
+def run_c(first):
+    context = first.context.browser.new_context(viewport={"width": pages.W, "height": pages.H})
     rows = R.get("C", [])
     seen = {(r["job"], r["popup"]) for r in rows}
     for popup in (False, True):
         for j, (day, hour, people) in enumerate(JOBS):
             if (j, popup) in seen:
                 continue
+            page = context.new_page()  # 같은 탭에 다시 넣으면 화면 안의 스크립트 변수가 겹칩니다
             page.set_content(pages.booking_page(popup))
             task, log, steps = f"식당을 12월 {day}일 {hour}:00, {people}명으로 예약하기 (인원은 1명에서 시작)", [], []
             for i in range(12):
@@ -167,6 +170,7 @@ def run_c(page):
             good = s["done"] and (s["day"], s["time"], s["n"]) == (day, hour, people)
             rows.append({"job": j, "popup": popup, "task": [day, hour, people], "ok": good, "state": s, "steps": steps})
             save("C", rows)
+            page.close()
             print("C", "안내 창" if popup else "기본", (day, hour, people), "성공" if good else "실패", s, [x["label"] for x in steps], flush=True)
 
 
