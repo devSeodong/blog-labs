@@ -179,4 +179,4 @@ if __name__ == "__main__":
     print("환경:", saved["env"])
     for key in want:
         saved[key] = look_inside() if key == "inside" else run(key, **CASES[key])
-        path.write_text(json.dumps(saved, ensure_ascii=False, indent=1))
+        path.write_text(json.dumps(saved, ensure_ascii=False))
