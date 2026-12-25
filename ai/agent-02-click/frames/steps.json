@@ -1,0 +1,58 @@
+{
+ "task": [
+  30,
+  15,
+  2
+ ],
+ "popup": false,
+ "ok": true,
+ "steps": [
+  {
+   "label": "30",
+   "answer": "{\"label\": \"30\", \"point_2d\": [618, 217]}",
+   "point": [
+    791.04,
+    173.6
+   ],
+   "sec": 2.48,
+   "frame": 0
+  },
+  {
+   "label": "15:00",
+   "answer": "{\"label\": \"15:00\", \"point_2d\": [658, 360]}",
+   "point": [
+    842.24,
+    288.0
+   ],
+   "sec": 3.31,
+   "frame": 7
+  },
+  {
+   "label": "+",
+   "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+   "point": [
+    473.6,
+    456.0
+   ],
+   "sec": 3.15,
+   "frame": 14
+  },
+  {
+   "label": "예약하기",
+   "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+   "point": [
+    638.72,
+    696.8
+   ],
+   "sec": 2.56,
+   "frame": 21
+  },
+  {
+   "label": "끝",
+   "answer": "{\"label\": \"끝\"}",
+   "point": null,
+   "sec": 2.26,
+   "frame": 28
+  }
+ ]
+}

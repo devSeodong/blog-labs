@@ -1,0 +1,76 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: 예약 관리
+    - button [ref=e3] [cursor=pointer]
+    - button [ref=e6] [cursor=pointer]
+    - button [ref=e11] [cursor=pointer]
+    - button [ref=e14] [cursor=pointer]
+    - button [ref=e17] [cursor=pointer]
+  - generic [ref=e21]:
+    - button "새 예약" [ref=e22] [cursor=pointer]
+    - button "통계" [ref=e23] [cursor=pointer]
+    - button "내보내기" [ref=e24] [cursor=pointer]
+    - button "가져오기" [ref=e25] [cursor=pointer]
+  - table [ref=e26]:
+    - rowgroup [ref=e27]:
+      - row [ref=e28]:
+        - columnheader "이름" [ref=e29]
+        - columnheader "날짜" [ref=e30]
+        - columnheader "인원" [ref=e31]
+        - columnheader "관리" [ref=e32]
+      - row [ref=e33]:
+        - cell "한소라" [ref=e34]
+        - cell "12월 27일 10:00" [ref=e35]
+        - cell "5명" [ref=e36]
+        - cell [ref=e37]:
+          - button "수정" [ref=e38] [cursor=pointer]
+          - button "삭제" [ref=e39] [cursor=pointer]
+      - row [ref=e40]:
+        - cell "오태윤" [ref=e41]
+        - cell "12월 31일 19:00" [ref=e42]
+        - cell "6명" [ref=e43]
+        - cell [ref=e44]:
+          - button "수정" [ref=e45] [cursor=pointer]
+          - button "삭제" [ref=e46] [cursor=pointer]
+      - row [ref=e47]:
+        - cell "정민재" [ref=e48]
+        - cell "12월 29일 13:00" [ref=e49]
+        - cell "1명" [ref=e50]
+        - cell [ref=e51]:
+          - button "수정" [ref=e52] [cursor=pointer]
+          - button "삭제" [ref=e53] [cursor=pointer]
+      - row [ref=e54]:
+        - cell "이서준" [ref=e55]
+        - cell "12월 31일 10:00" [ref=e56]
+        - cell "2명" [ref=e57]
+        - cell [ref=e58]:
+          - button "수정" [ref=e59] [cursor=pointer]
+          - button "삭제" [ref=e60] [cursor=pointer]
+      - row [ref=e61]:
+        - cell "박지우" [ref=e62]
+        - cell "12월 31일 17:00" [ref=e63]
+        - cell "6명" [ref=e64]
+        - cell [ref=e65]:
+          - button "수정" [ref=e66] [cursor=pointer]
+          - button "삭제" [ref=e67] [cursor=pointer]
+      - row [ref=e68]:
+        - cell "최유나" [ref=e69]
+        - cell "12월 26일 19:00" [ref=e70]
+        - cell "6명" [ref=e71]
+        - cell [ref=e72]:
+          - button "수정" [ref=e73] [cursor=pointer]
+          - button "삭제" [ref=e74] [cursor=pointer]
+      - row [ref=e75]:
+        - cell "김하늘" [ref=e76]
+        - cell "12월 27일 18:00" [ref=e77]
+        - cell "1명" [ref=e78]
+        - cell [ref=e79]:
+          - button "수정" [ref=e80] [cursor=pointer]
+          - button "삭제" [ref=e81] [cursor=pointer]
+      - row [ref=e82]:
+        - cell "윤가온" [ref=e83]
+        - cell "12월 28일 17:00" [ref=e84]
+        - cell "4명" [ref=e85]
+        - cell [ref=e86]:
+          - button "수정" [ref=e87] [cursor=pointer]
+          - button "삭제" [ref=e88] [cursor=pointer]

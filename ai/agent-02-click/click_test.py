@@ -141,13 +141,14 @@ STEP = """당신은 화면을 보고 마우스로 일을 처리합니다. 한 �
 JOBS = [(30, 15, 2), (27, 18, 3), (31, 12, 4), (28, 19, 2), (26, 14, 3), (29, 17, 1), (30, 13, 2), (31, 16, 3), (27, 12, 1), (28, 18, 4)]
 
 
-def run_c(page):
+def run_c(first):
     rows = R.get("C", [])
     seen = {(r["job"], r["popup"]) for r in rows}
     for popup in (False, True):
         for j, (day, hour, people) in enumerate(JOBS):
             if (j, popup) in seen:
                 continue
+            page = first.context.new_page()  # 같은 탭에 다시 불러오면 const S가 중복 선언되어 화면의 스크립트가 멈춥니다
             page.set_content(pages.booking_page(popup))
             task, log, steps = f"식당을 12월 {day}일 {hour}:00, {people}명으로 예약하기 (인원은 1명에서 시작)", [], []
             for i in range(12):
@@ -167,6 +168,7 @@ def run_c(page):
             good = s["done"] and (s["day"], s["time"], s["n"]) == (day, hour, people)
             rows.append({"job": j, "popup": popup, "task": [day, hour, people], "ok": good, "state": s, "steps": steps})
             save("C", rows)
+            page.close()
             print("C", "안내 창" if popup else "기본", (day, hour, people), "성공" if good else "실패", s, [x["label"] for x in steps], flush=True)
 
 
@@ -205,7 +207,7 @@ def run_d(page):
 if __name__ == "__main__":
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM") or None)
-        page = browser.new_page(viewport={"width": pages.W, "height": pages.H})
+        page = browser.new_context(viewport={"width": pages.W, "height": pages.H}).new_page()
         for name in (sys.argv[1:] or ["A", "B", "C", "D"]):
             {"A": run_a, "B": run_b, "C": run_c, "D": run_d}[name](page)
         browser.close()
