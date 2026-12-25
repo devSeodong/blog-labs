@@ -48,14 +48,18 @@ def word_problems(n=40):
         out.append({"id": k, "kind": kind, "q": q, "ans": ans})
     return out
 
-ITEMS = ["연필", "공책", "지우개", "가위", "풀"]
-def ledgers(n=20, lines=60, workers=10):
-    """판매 기록에서 상품 하나의 판매량 합계 구하기. 줄마다 따로 읽어도 되는 일입니다."""
+STORES = ["강남", "신촌", "부산", "대전", "광주", "전주", "춘천", "울산", "제주", "청주"]
+def reports(n=12):
+    """매장 10곳의 보고에서 매장마다 환불 건수를 구하기. 매장끼리는 서로 상관이 없어서 나눠 읽어도 됩니다."""
     out = []
     for k in range(n):
-        r = random.Random(3000 + k); rows = [(i // 6 + 1, r.choice(ITEMS), r.randint(1, 9)) for i in range(lines)]; item = ITEMS[k % 5]
-        out.append({"id": k, "item": item, "rows": [f"4월 {d}일 {i} {c}개" for d, i, c in rows], "ans": sum(c for _, i, c in rows if i == item),
-                    "part": [sum(c for _, i, c in rows[j:j + lines // workers] if i == item) for j in range(0, lines, lines // workers)]})
+        r = random.Random(3000 + k); order = STORES[:]; r.shuffle(order); texts, ans = [], {}
+        for s in order:
+            a, b, c, d, e, f = r.randint(3, 18), r.randint(3, 18), r.randint(1, 3), r.randint(2, 19), r.randint(20, 90), r.randint(3, 25)
+            said = [f"손님은 모두 {e}명 왔습니다.", f"오전에 환불이 {a}건 들어왔고 교환은 {d}건이었습니다.", f"오후에는 환불이 {b}건 더 있었습니다.", f"지난주 환불은 {f}건이었습니다."]
+            tail = f"오후 환불 가운데 {c}건은 손님이 마음을 바꿔서 취소했습니다."
+            texts.append(f"[{s} 매장] " + " ".join(said[:3] + ([tail] if c < 3 else []) + said[3:])); ans[s] = a + b - (c if c < 3 else 0)
+        out.append({"id": k, "stores": order, "texts": texts, "ans": ans})
     return out
 
 NAMES = ["민수", "지영", "현우", "수진", "태호"]
