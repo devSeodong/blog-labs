@@ -14,3 +14,5 @@ live-*.json
 cat.npy
 *.pt
 ai/generative-01-diffusion/out/
+doodle_images.npz
+others.npz
