@@ -48,12 +48,12 @@ def word_problems(n=40):
         out.append({"id": k, "kind": kind, "q": q, "ans": ans})
     return out
 
-STORES = ["강남", "신촌", "부산", "대전", "광주", "전주", "춘천", "울산", "제주", "청주"]
-def reports(n=12):
-    """매장 10곳의 보고에서 매장마다 환불 건수를 구하기. 매장끼리는 서로 상관이 없어서 나눠 읽어도 됩니다."""
+STORES = "강남 신촌 부산 대전 광주 전주 춘천 울산 제주 청주 인천 수원 용인 안양 포항 경주 창원 진주 목포 여수 순천 군산 익산 천안 아산 충주 제천 원주 강릉 속초 김해 거제 통영 구미 안동 상주 김천 나주 파주 이천".split()
+def reports():
+    """매장 보고에서 매장마다 환불 건수를 구하기. 매장끼리는 서로 상관이 없어서 나눠 읽어도 됩니다. 매장 10곳짜리 8묶음, 40곳짜리 4묶음"""
     out = []
-    for k in range(n):
-        r = random.Random(3000 + k); order = STORES[:]; r.shuffle(order); texts, ans = [], {}
+    for k in range(12):
+        r = random.Random(3000 + k); order = STORES[:]; r.shuffle(order); order = order[:10 if k < 8 else 40]; texts, ans = [], {}
         for s in order:
             a, b, c, d, e, f = r.randint(3, 18), r.randint(3, 18), r.randint(1, 3), r.randint(2, 19), r.randint(20, 90), r.randint(3, 25)
             said = [f"손님은 모두 {e}명 왔습니다.", f"오전에 환불이 {a}건 들어왔고 교환은 {d}건이었습니다.", f"오후에는 환불이 {b}건 더 있었습니다.", f"지난주 환불은 {f}건이었습니다."]

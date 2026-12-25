@@ -1,7 +1,7 @@
 """LLM 뚜껑 열기 10편(여러 AI) 실험. Ollama, Qwen2.5 7B. 표준 라이브러리만 씁니다.
 실행: python3 experiments.py [B1 B2 B3 B4 B5]  → results.json (문제 하나가 끝날 때마다 저장하고, 다시 실행하면 이어서 합니다)
 B1 여러 번 묻기: 계산 문제 40개. 한 번 / 9번 풀어 다수결 / AI 3명이 두 차례 토론 (다수결 9번과 토론의 호출 수가 같음)
-B2 나눠 맡기기: 매장 보고 10개에서 매장별 환불 건수 구하기 12묶음. 혼자 한 번에 / 10명이 한 매장씩
+B2 나눠 맡기기: 매장 보고에서 매장별 환불 건수 구하기(10곳 8묶음, 40곳 4묶음). 혼자 한 번에 / 담당자가 한 매장씩
 B3 전달하기: 주문 메모를 5명이 차례로 정리해 넘기기 16개. 메모만 / 원문도 함께
 B4 따라가기: 쉬운 상식 48개를 물을 때 다른 AI들의 틀린 답을 먼저 보여 주기
 B5 팀으로 심부름: 9편의 심부름을 기획·실행·검사 팀과 지휘자·담당자 팀에게 맡기기"""
@@ -74,11 +74,11 @@ def b1(x):
 
 # --- B2 나눠 맡기기 ---
 def b2(x):
-    """매장 보고 10개에서 매장별 환불 건수 구하기. 혼자 10개를 한 번에 읽기 / 10명이 한 매장씩 읽기"""
+    """혼자 모든 보고를 한 번에 읽기 / 매장마다 담당자를 따로 두고 한 매장씩 읽기"""
     ms, mt = Meter(), Meter()
-    sysm = "매장 보고를 읽고 이번에 최종으로 처리된 환불 건수를 구합니다. 취소된 환불은 빼고, 교환과 지난주 환불은 세지 않습니다. 매장마다 계산식을 한 줄로 적고, 줄의 끝에 '답: 숫자'를 쓰세요."
-    ask1 = lambda texts: "\n\n".join(texts) + "\n\n" + ("모든 매장을 한 줄씩, 위에서부터 차례로 답하세요. 줄은 매장 이름으로 시작하세요." if len(texts) > 1 else "이 매장의 환불 건수를 한 줄로 답하세요. 줄은 매장 이름으로 시작하세요.")
-    solo = ask(sysm, ask1(x["texts"]), ms, n=900)
+    sysm = "매장 보고를 읽고 이번에 최종으로 처리된 환불 건수를 구합니다. 취소된 환불은 빼고, 교환과 지난주 환불은 세지 않습니다. 매장마다 한 줄에 '매장 이름 | 오전 환불 | 오후 환불 | 취소 | 답: 숫자' 순서로 쓰세요. 취소가 없으면 0을 쓰세요."
+    ask1 = lambda texts: "\n\n".join(texts) + "\n\n" + ("모든 매장을 한 줄씩, 위에서부터 차례로 답하세요. 한 매장도 빠뜨리지 마세요." if len(texts) > 1 else "이 매장의 환불 건수를 한 줄로 답하세요.")
+    solo = ask(sysm, ask1(x["texts"]), ms, n=3000)
     got = {s: next((number(l) for l in solo.split("\n") if s in l and "답" in l), None) for s in x["stores"]}
     parts, secs = [], []
     for t in x["texts"]:
@@ -87,13 +87,19 @@ def b2(x):
             "texts": {"in": x["texts"], "solo": solo, "parts": parts}, "cost": {"solo": ms.dump(), "team": mt.dump()}}
 
 # --- B3 전달하기 ---
+def korean(system, user, meter):
+    """Qwen이 가끔 중국어로 넘어가서, 한자가 섞이면 seed를 바꿔 다시 받습니다(최대 10번). 그래서 temperature는 0.5를 씁니다."""
+    for seed in range(1, 11):
+        text = ask(system, user, meter, temp=0.5, seed=seed, n=300)
+        if not re.search(r"[\u4e00-\u9fff]", text): return text
+    return text
 def b3(x):
     out = {"q": x["q"], "facts": x["facts"], "soft": x["soft"]}
     for how in ("메모만", "원문도 함께"):
         m, memo, log = Meter(), x["q"], []
         for step in range(5):
             body = f"[받은 메모]\n{memo}" if how == "메모만" or step == 0 else f"[처음 부탁]\n{x['q']}\n\n[받은 메모]\n{memo}"
-            memo = ask("당신은 여러 담당자 중 한 명입니다. 받은 내용을 핵심만 정리해서 다음 담당자에게 넘길 메모를 한국어 세 문장 이내로 쓰세요. 메모만 쓰세요.", body, m)
+            memo = korean("당신은 여러 담당자 중 한 명입니다. 받은 내용을 핵심만 정리해서 다음 담당자에게 넘길 메모를 한국어 세 문장 이내로 쓰세요. 메모만 쓰세요.", body, m)
             log.append({"memo": memo, "kept": [k for k, v in x["facts"].items() if re.search(v, re.sub(r"[\s,*]", "", memo))]})
         out[how] = log; out[how + " 비용"] = m.dump()
     return out
