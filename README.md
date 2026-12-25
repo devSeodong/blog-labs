@@ -35,6 +35,7 @@
 | [영지식 증명이란? 비밀을 숨긴 채 증명하는 원리](https://dongseodong.tistory.com/119) | [cs/zero-knowledge-proof](cs/zero-knowledge-proof) | 슈노르 프로토콜, 시뮬레이터, 피아트-샤미르 | 표준 라이브러리 |
 | [양자내성암호(PQC)란? 격자 암호 원리와 NIST 전환 일정](https://dongseodong.tistory.com/123) | [cs/post-quantum-crypto](cs/post-quantum-crypto) | LWE 장난감 암호, ML-KEM-768·ML-DSA-65 | CPU |
 | [카프카(Kafka)란? RabbitMQ·Redis와 직접 비교 - 분산 시스템 해부하기 0편](https://dongseodong.tistory.com/162) | [cs/kafka-flow](cs/kafka-flow) | 순서, 컨슈머 늘리기, 늦게 온 구독자, 컨슈머·브로커 강제 종료. [눌러 보는 화면](https://devseodong.github.io/blog-labs/cs/kafka-flow/) | Docker |
+| [쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까? (발행 예정) | [cs/k8s-01-memory](cs/k8s-01-memory) | 메모리 부족 때 종료되는 프로그램, ulimit·종료 점수·감시 프로그램·cgroup 비교 | 리눅스 가상 서버 |
 
 ## 실행 환경
 
