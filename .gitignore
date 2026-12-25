@@ -9,3 +9,4 @@ coffee.png
 imagenet_class_index.json
 ai/text-watermark/textgrain/
 live-*.json
+ai/steering-02/vec.pt

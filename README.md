@@ -24,6 +24,7 @@
 | [AI 모델 성능 지표 정리 - 정확도 90%인데 쓸모없는 모델이 있습니다](https://dongseodong.tistory.com/158) | [ai/model-metrics](ai/model-metrics) | 정확도의 함정, ROC-AUC, 과적합, 데이터 누수, 과신과 보정, 검색 지표, 문항 수와 신뢰구간 | CPU |
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
+| AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까? (발행 예정) | [ai/steering-02](ai/steering-02) | 활성화 스티어링으로 김치찌개·아첨 방향 더하기, 무작위 방향 비교, 말투까지 바뀌는 부작용 | CPU, Transformers |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
 | [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
