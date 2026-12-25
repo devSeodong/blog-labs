@@ -26,7 +26,7 @@
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
-| 에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (발행 예정) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
+| [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
 
 ### Computer Science
 
