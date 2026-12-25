@@ -48,18 +48,22 @@ def word_problems(n=40):
         out.append({"id": k, "kind": kind, "q": q, "ans": ans})
     return out
 
-ITEMS = ["연필", "공책", "지우개", "가위", "풀"]
-def ledgers(n=20, lines=60, workers=10):
-    """판매 기록에서 상품 하나의 판매량 합계 구하기. 줄마다 따로 읽어도 되는 일입니다."""
+STORES = ["강남", "신촌", "부산", "대전", "광주", "전주", "춘천", "울산", "제주", "청주"]
+def reports(n=12):
+    """매장 10곳의 보고에서 매장마다 환불 건수를 구하기. 매장끼리는 서로 상관이 없어서 나눠 읽어도 됩니다."""
     out = []
     for k in range(n):
-        r = random.Random(3000 + k); rows = [(i // 6 + 1, r.choice(ITEMS), r.randint(1, 9)) for i in range(lines)]; item = ITEMS[k % 5]
-        out.append({"id": k, "item": item, "rows": [f"4월 {d}일 {i} {c}개" for d, i, c in rows], "ans": sum(c for _, i, c in rows if i == item),
-                    "part": [sum(c for _, i, c in rows[j:j + lines // workers] if i == item) for j in range(0, lines, lines // workers)]})
+        r = random.Random(3000 + k); order = STORES[:]; r.shuffle(order); texts, ans = [], {}
+        for s in order:
+            a, b, c, d, e, f = r.randint(3, 18), r.randint(3, 18), r.randint(1, 3), r.randint(2, 19), r.randint(20, 90), r.randint(3, 25)
+            said = [f"손님은 모두 {e}명 왔습니다.", f"오전에 환불이 {a}건 들어왔고 교환은 {d}건이었습니다.", f"오후에는 환불이 {b}건 더 있었습니다.", f"지난주 환불은 {f}건이었습니다."]
+            tail = f"오후 환불 가운데 {c}건은 손님이 마음을 바꿔서 취소했습니다."
+            texts.append(f"[{s} 매장] " + " ".join(said[:3] + ([tail] if c < 3 else []) + said[3:])); ans[s] = a + b - (c if c < 3 else 0)
+        out.append({"id": k, "stores": order, "texts": texts, "ans": ans})
     return out
 
 NAMES = ["민수", "지영", "현우", "수진", "태호"]
-def memos(n=10):
+def memos(n=16):
     """전달할 말. 숫자·이름처럼 딱 떨어지는 정보 5개와, 조건·추측·부탁처럼 말의 단서가 되는 정보 5개가 들어 있습니다.
     facts의 값은 메모에 남았는지 찾는 정규식입니다(띄어쓰기는 지우고 찾습니다). 단서 5개는 글을 쓸 때 사람이 다시 확인했습니다."""
     out = []
@@ -72,7 +76,7 @@ def memos(n=10):
              f"그리고 {who} 씨한테는 아직 말하지 말아 주세요. 예산 승인이 안 났거든요.")
         hard = {"상품": item, "색": color, "수량": str(cnt), "날짜": f"{day}일", "장소": floor}
         soft = {"재고는 추측": r"확실|불확|추정|추측|세어|세지|확인(이)?(필요|안|되지|해)|미확인|쯤|정도|약\d", "비싸면 먼저 묻기": rf"{price}원?(이|을|를)?(넘|초과|이상)", "다른 색 금지": r"다른색|변경하지|바꾸지|색상변경|대체|기다",
-                "적으면 취소": rf"{least}개?(보다|미만|이하|가안|이안).*취소|취소.*{least}", "아직 말하지 않기": rf"{who}.*(말하지|알리지|비밀|언급|전달하지|공유하지|말아)"}
+                "적으면 취소": rf"{least}개?(보다|미만|이하|가안|이안).*취소|취소.*{least}", "아직 말하지 않기": rf"{who}.*(말하지|알리지|비밀|언급|전달하지|공유하지|통보하지|통지하지|말아)"}
         out.append({"id": k, "q": q, "facts": {**{a: re.escape(b) for a, b in hard.items()}, **soft}, "soft": list(soft)})
     return out
 

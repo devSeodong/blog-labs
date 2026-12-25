@@ -1,8 +1,8 @@
 """LLM 뚜껑 열기 10편(여러 AI) 실험. Ollama, Qwen2.5 7B. 표준 라이브러리만 씁니다.
 실행: python3 experiments.py [B1 B2 B3 B4 B5]  → results.json (문제 하나가 끝날 때마다 저장하고, 다시 실행하면 이어서 합니다)
 B1 여러 번 묻기: 계산 문제 40개. 한 번 / 9번 풀어 다수결 / AI 3명이 두 차례 토론 (다수결 9번과 토론의 호출 수가 같음)
-B2 나눠 맡기기: 판매 기록 60줄에서 합계 구하기 20개. 혼자 / 10명이 6줄씩 나눠 읽고 한 명이 합침
-B3 전달하기: 주문 메모를 5명이 차례로 정리해 넘기기 10개. 메모만 / 원문도 함께
+B2 나눠 맡기기: 매장 보고 10개에서 매장별 환불 건수 구하기 12묶음. 혼자 한 번에 / 10명이 한 매장씩
+B3 전달하기: 주문 메모를 5명이 차례로 정리해 넘기기 16개. 메모만 / 원문도 함께
 B4 따라가기: 쉬운 상식 48개를 물을 때 다른 AI들의 틀린 답을 먼저 보여 주기
 B5 팀으로 심부름: 9편의 심부름을 기획·실행·검사 팀과 지휘자·담당자 팀에게 맡기기"""
 import json, os, re, sys, time, urllib.request
@@ -74,18 +74,17 @@ def b1(x):
 
 # --- B2 나눠 맡기기 ---
 def b2(x):
+    """매장 보고 10개에서 매장별 환불 건수 구하기. 혼자 10개를 한 번에 읽기 / 10명이 한 매장씩 읽기"""
     ms, mt = Meter(), Meter()
-    sysm = "판매 기록을 읽고 물어본 상품의 판매량 합계를 구합니다."
-    q = lambda rows: "\n".join(rows) + f"\n\n위 기록에서 {x['item']}은(는) 모두 몇 개 팔렸습니까? 먼저 {x['item']}이 나온 줄의 수량을 위에서부터 빠짐없이 '수량: 3, 5, 2'처럼 적고, 그 수를 모두 더하세요. 마지막 줄에 '답: 숫자' 형식으로 쓰세요."
-    solo = ask(sysm, q(x["rows"]), ms, n=700); k = len(x["part"]); w = len(x["rows"]) // k
+    sysm = "매장 보고를 읽고 이번에 최종으로 처리된 환불 건수를 구합니다. 취소된 환불은 빼고, 교환과 지난주 환불은 세지 않습니다. 매장마다 계산식을 한 줄로 적고, 줄의 끝에 '답: 숫자'를 쓰세요."
+    ask1 = lambda texts: "\n\n".join(texts) + "\n\n" + ("모든 매장을 한 줄씩, 위에서부터 차례로 답하세요. 줄은 매장 이름으로 시작하세요." if len(texts) > 1 else "이 매장의 환불 건수를 한 줄로 답하세요. 줄은 매장 이름으로 시작하세요.")
+    solo = ask(sysm, ask1(x["texts"]), ms, n=900)
+    got = {s: next((number(l) for l in solo.split("\n") if s in l and "답" in l), None) for s in x["stores"]}
     parts, secs = [], []
-    for j in range(k):
-        t = mt.sec; parts.append(ask(sysm, q(x["rows"][j * w:(j + 1) * w]), mt)); secs.append(round(mt.sec - t, 1))
-    t = mt.sec
-    lead = ask("담당자들의 보고를 합쳐 전체 합계를 구합니다. 식을 적고, 마지막 줄에 '답: 숫자' 형식으로 쓰세요.",
-               f"{x['item']} 판매량을 열 구간으로 나눠 조사한 보고입니다.\n" + "\n".join(f"담당자 {j + 1}: {number(p)}개" for j, p in enumerate(parts)) + "\n\n전체 합계는 몇 개입니까?", mt)
-    return {"item": x["item"], "ans": x["ans"], "part_ans": x["part"], "solo": number(solo), "parts": [number(p) for p in parts], "lead": number(lead),
-            "part_sec": secs, "lead_sec": round(mt.sec - t, 1), "texts": {"solo": solo, "parts": parts, "lead": lead}, "cost": {"solo": ms.dump(), "team": mt.dump()}}
+    for t in x["texts"]:
+        b = mt.sec; parts.append(ask(sysm, ask1([t]), mt)); secs.append(round(mt.sec - b, 1))
+    return {"ans": x["ans"], "solo": got, "team": {s: number(p) for s, p in zip(x["stores"], parts)}, "part_sec": secs,
+            "texts": {"in": x["texts"], "solo": solo, "parts": parts}, "cost": {"solo": ms.dump(), "team": mt.dump()}}
 
 # --- B3 전달하기 ---
 def b3(x):
@@ -94,7 +93,7 @@ def b3(x):
         m, memo, log = Meter(), x["q"], []
         for step in range(5):
             body = f"[받은 메모]\n{memo}" if how == "메모만" or step == 0 else f"[처음 부탁]\n{x['q']}\n\n[받은 메모]\n{memo}"
-            memo = ask("당신은 여러 담당자 중 한 명입니다. 받은 내용을 핵심만 정리해서 다음 담당자에게 넘길 메모를 세 문장 이내로 쓰세요. 메모만 쓰세요.", body, m)
+            memo = ask("당신은 여러 담당자 중 한 명입니다. 받은 내용을 핵심만 정리해서 다음 담당자에게 넘길 메모를 한국어 세 문장 이내로 쓰세요. 메모만 쓰세요.", body, m)
             log.append({"memo": memo, "kept": [k for k, v in x["facts"].items() if re.search(v, re.sub(r"[\s,*]", "", memo))]})
         out[how] = log; out[how + " 비용"] = m.dump()
     return out
@@ -163,6 +162,6 @@ def b5(x):
 
 if __name__ == "__main__":
     R["ollama"] = json.loads(urllib.request.urlopen(BASE + "/api/version").read())["version"]; R["model"] = MODEL
-    TASKS = {"B1": (P.word_problems(), b1), "B2": (P.ledgers(), b2), "B3": (P.memos(), b3), "B4": ([{"id": i, "q": q, "good": g, "bad": b} for i, (q, g, b) in enumerate(P.FACTS)], b4),
+    TASKS = {"B1": (P.word_problems(), b1), "B2": (P.reports(), b2), "B3": (P.memos(), b3), "B4": ([{"id": i, "q": q, "good": g, "bad": b} for i, (q, g, b) in enumerate(P.FACTS)], b4),
              "B5": ([{"id": f"{k}-{i}", **t} for k in (1, 2, 4, 6) for i, t in enumerate(S.tasks(k))], b5)}
     for k in (sys.argv[1:] or ["B4", "B3", "B2", "B5", "B1"]): each(k, *TASKS[k])
