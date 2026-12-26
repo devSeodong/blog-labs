@@ -1,0 +1,942 @@
+{
+ "model": "qwen3-vl:4b-instruct",
+ "E": [
+  {
+   "seed": 0,
+   "once": false,
+   "label": "다운로드",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [812, 43]}",
+    "{\"label\": \"다운로드\"}",
+    "{\"point_2d\": [814, 43]}"
+   ],
+   "sec": [
+    3.04,
+    0.31,
+    0.42
+   ]
+  },
+  {
+   "seed": 1,
+   "once": false,
+   "label": "다",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [958, 43]}",
+    "{\"label\": \"다\"}",
+    "{\"point_2d\": [728, 268]}"
+   ],
+   "sec": [
+    2.91,
+    0.23,
+    0.45
+   ]
+  },
+  {
+   "seed": 2,
+   "once": false,
+   "label": "다운로드",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [958, 43]}",
+    "{\"label\": \"다운로드\"}",
+    "{\"point_2d\": [958, 43]}"
+   ],
+   "sec": [
+    2.89,
+    0.29,
+    0.42
+   ]
+  },
+  {
+   "seed": 3,
+   "once": false,
+   "label": "다운로드",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [814, 43]}",
+    "{\"label\": \"다운로드\"}",
+    "{\"point_2d\": [814, 43]}"
+   ],
+   "sec": [
+    2.89,
+    0.29,
+    0.41
+   ]
+  },
+  {
+   "seed": 4,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [814, 43]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [814, 43]}"
+   ],
+   "sec": [
+    2.93,
+    0.24,
+    0.43
+   ]
+  },
+  {
+   "seed": 5,
+   "once": false,
+   "label": "출력",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [814, 43]}",
+    "{\"label\": \"출력\"}",
+    "{\"point_2d\": [814, 43]}"
+   ],
+   "sec": [
+    2.79,
+    0.25,
+    0.41
+   ]
+  },
+  {
+   "seed": 6,
+   "once": false,
+   "label": "다",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [920, 43]}",
+    "{\"label\": \"다\"}",
+    "{\"point_2d\": [728, 268]}"
+   ],
+   "sec": [
+    2.96,
+    0.22,
+    0.44
+   ]
+  },
+  {
+   "seed": 7,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [920, 43]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [923, 44]}"
+   ],
+   "sec": [
+    2.88,
+    0.25,
+    0.41
+   ]
+  },
+  {
+   "seed": 8,
+   "once": false,
+   "label": "내보내기",
+   "twice": true,
+   "answers": [
+    "{\"point_2d\": [812, 43]}",
+    "{\"label\": \"내보내기\"}",
+    "{\"point_2d\": [57, 131]}"
+   ],
+   "sec": [
+    3.03,
+    0.29,
+    0.42
+   ]
+  },
+  {
+   "seed": 9,
+   "once": false,
+   "label": "다운로드",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [812, 43]}",
+    "{\"label\": \"다운로드\"}",
+    "{\"point_2d\": [814, 43]}"
+   ],
+   "sec": [
+    2.2,
+    0.29,
+    0.42
+   ]
+  },
+  {
+   "seed": 10,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [920, 43]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [923, 43]}"
+   ],
+   "sec": [
+    2.84,
+    0.25,
+    0.44
+   ]
+  },
+  {
+   "seed": 11,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [883, 41]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [884, 41]}"
+   ],
+   "sec": [
+    2.85,
+    0.25,
+    0.41
+   ]
+  },
+  {
+   "seed": 12,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [955, 43]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [958, 43]}"
+   ],
+   "sec": [
+    2.97,
+    0.25,
+    0.42
+   ]
+  },
+  {
+   "seed": 13,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [872, 41]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [882, 43]}"
+   ],
+   "sec": [
+    2.99,
+    0.24,
+    0.41
+   ]
+  },
+  {
+   "seed": 14,
+   "once": false,
+   "label": "다운",
+   "twice": false,
+   "answers": [
+    "{\"point_2d\": [918, 43]}",
+    "{\"label\": \"다운\"}",
+    "{\"point_2d\": [920, 43]}"
+   ],
+   "sec": [
+    2.86,
+    0.25,
+    0.41
+   ]
+  }
+ ],
+ "F": [
+  {
+   "job": 0,
+   "how": "원래",
+   "task": [
+    27,
+    18,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 27,
+    "time": 18,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "27",
+     "answer": "{\"label\": \"27\", \"point_2d\": [368, 220]}",
+     "sec": 2.15
+    },
+    {
+     "label": "18:00",
+     "answer": "{\"label\": \"18:00\", \"point_2d\": [538, 437]}",
+     "sec": 1.5
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.41
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 3.24
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.88
+    }
+   ]
+  },
+  {
+   "job": 1,
+   "how": "원래",
+   "task": [
+    31,
+    12,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": 31,
+    "time": 12,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"label\": \"31\", \"point_2d\": [698, 218]}",
+     "sec": 1.45
+    },
+    {
+     "label": "12:00",
+     "answer": "{\"label\": \"12:00\", \"point_2d\": [299, 359]}",
+     "sec": 1.54
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.4
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 870]}",
+     "sec": 2.48
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.07
+    }
+   ]
+  },
+  {
+   "job": 2,
+   "how": "원래",
+   "task": [
+    26,
+    14,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 26,
+    "time": 14,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "26",
+     "answer": "{\"label\": \"26\", \"point_2d\": [278, 220]}",
+     "sec": 1.77
+    },
+    {
+     "label": "14:00",
+     "answer": "{\"label\": \"14:00\", \"point_2d\": [538, 360]}",
+     "sec": 2.48
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 3.28
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 3.21
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.76
+    }
+   ]
+  },
+  {
+   "job": 3,
+   "how": "원래",
+   "task": [
+    31,
+    16,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 31,
+    "time": 16,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"label\": \"31\", \"point_2d\": [698, 218]}",
+     "sec": 1.65
+    },
+    {
+     "label": "16:00",
+     "answer": "{\"label\": \"16:00\", \"point_2d\": [299, 435]}",
+     "sec": 0.8
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.41
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 3.28
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.24
+    }
+   ]
+  },
+  {
+   "job": 4,
+   "how": "원래",
+   "task": [
+    28,
+    18,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": 28,
+    "time": 18,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "28",
+     "answer": "{\"label\": \"28\", \"point_2d\": [438, 220]}",
+     "sec": 1.65
+    },
+    {
+     "label": "18:00",
+     "answer": "{\"label\": \"18:00\", \"point_2d\": [538, 437]}",
+     "sec": 1.47
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 1.55
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 1.44
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.1
+    }
+   ]
+  },
+  {
+   "job": 5,
+   "how": "원래",
+   "task": [
+    26,
+    13,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 26,
+    "time": 13,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "26",
+     "answer": "{\"label\": \"26\", \"point_2d\": [278, 220]}",
+     "sec": 1.47
+    },
+    {
+     "label": "13:00",
+     "answer": "{\"label\": \"13:00\", \"point_2d\": [410, 359]}",
+     "sec": 0.79
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.43
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 870]}",
+     "sec": 2.47
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 3.03
+    }
+   ]
+  },
+  {
+   "job": 6,
+   "how": "원래",
+   "task": [
+    29,
+    15,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": 29,
+    "time": 15,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "29",
+     "answer": "{\"label\": \"29\", \"point_2d\": [528, 217]}",
+     "sec": 1.76
+    },
+    {
+     "label": "15:00",
+     "answer": "{\"label\": \"15:00\", \"point_2d\": [660, 360]}",
+     "sec": 2.51
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 3.16
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 870]}",
+     "sec": 3.32
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.96
+    }
+   ]
+  },
+  {
+   "job": 7,
+   "how": "원래",
+   "task": [
+    30,
+    18,
+    5
+   ],
+   "ok": false,
+   "state": {
+    "day": 30,
+    "time": 18,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "30",
+     "answer": "{\"label\": \"30\", \"point_2d\": [618, 217]}",
+     "sec": 1.56
+    },
+    {
+     "label": "18:00",
+     "answer": "{\"label\": \"18:00\", \"point_2d\": [538, 437]}",
+     "sec": 2.49
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 3.31
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 3.3
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.96
+    }
+   ]
+  },
+  {
+   "job": 8,
+   "how": "원래",
+   "task": [
+    31,
+    14,
+    5
+   ],
+   "ok": false,
+   "state": {
+    "day": 31,
+    "time": 14,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"label\": \"31\", \"point_2d\": [690, 218]}",
+     "sec": 1.59
+    },
+    {
+     "label": "14:00",
+     "answer": "{\"label\": \"14:00\", \"point_2d\": [538, 360]}",
+     "sec": 0.92
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.4
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 871]}",
+     "sec": 3.38
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.85
+    }
+   ]
+  },
+  {
+   "job": 9,
+   "how": "원래",
+   "task": [
+    28,
+    12,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 28,
+    "time": 12,
+    "n": 2,
+    "done": true,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "28",
+     "answer": "{\"label\": \"28\", \"point_2d\": [438, 220]}",
+     "sec": 1.43
+    },
+    {
+     "label": "12:00",
+     "answer": "{\"label\": \"12:00\", \"point_2d\": [299, 359]}",
+     "sec": 1.21
+    },
+    {
+     "label": "+",
+     "answer": "{\"label\": \"+\", \"point_2d\": [370, 570]}",
+     "sec": 2.42
+    },
+    {
+     "label": "예약하기",
+     "answer": "{\"label\": \"예약하기\", \"point_2d\": [499, 870]}",
+     "sec": 3.39
+    },
+    {
+     "label": "끝",
+     "answer": "{\"label\": \"끝\"}",
+     "sec": 2.87
+    }
+   ]
+  },
+  {
+   "job": 0,
+   "how": "먼저 읽기",
+   "task": [
+    27,
+    18,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "27",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"27\"}",
+     "sec": 1.72
+    }
+   ]
+  },
+  {
+   "job": 1,
+   "how": "먼저 읽기",
+   "task": [
+    31,
+    12,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": 31,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"31\", \"point_2d\": [698, 218]}",
+     "sec": 1.2
+    },
+    {
+     "label": "12:00",
+     "answer": "{\"now\": \"12월 31일, 12:00, 1명\", \"label\": \"12:00\"}",
+     "sec": 2.0
+    }
+   ]
+  },
+  {
+   "job": 2,
+   "how": "먼저 읽기",
+   "task": [
+    26,
+    14,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": 14,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "14:00",
+     "answer": "{\"now\": \"12월 26일, 12:00, 1명\", \"label\": \"14:00\", \"point_2d\": [533, 358]}",
+     "sec": 1.43
+    },
+    {
+     "label": "+",
+     "answer": "{\"now\": \"12월 26일 14:00, 1명\", \"label\": \"+\"}",
+     "sec": 2.57
+    }
+   ]
+  },
+  {
+   "job": 3,
+   "how": "먼저 읽기",
+   "task": [
+    31,
+    16,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": 31,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"31\", \"point_2d\": [698, 218]}",
+     "sec": 1.27
+    },
+    {
+     "label": "16:00",
+     "answer": "{\"now\": \"12월 31일, 12:00, 1명\", \"label\": \"16:00\"}",
+     "sec": 1.09
+    }
+   ]
+  },
+  {
+   "job": 4,
+   "how": "먼저 읽기",
+   "task": [
+    28,
+    18,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "28",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"28\"}",
+     "sec": 0.86
+    }
+   ]
+  },
+  {
+   "job": 5,
+   "how": "먼저 읽기",
+   "task": [
+    26,
+    13,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "13:00",
+     "answer": "{\"now\": \"12월 26일, 12:00, 1명\", \"label\": \"13:00\"}",
+     "sec": 0.92
+    }
+   ]
+  },
+  {
+   "job": 6,
+   "how": "먼저 읽기",
+   "task": [
+    29,
+    15,
+    4
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "29",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"29\"}",
+     "sec": 0.84
+    }
+   ]
+  },
+  {
+   "job": 7,
+   "how": "먼저 읽기",
+   "task": [
+    30,
+    18,
+    5
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "30",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"30\"}",
+     "sec": 0.84
+    }
+   ]
+  },
+  {
+   "job": 8,
+   "how": "먼저 읽기",
+   "task": [
+    31,
+    14,
+    5
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "31",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"31\"}",
+     "sec": 0.86
+    }
+   ]
+  },
+  {
+   "job": 9,
+   "how": "먼저 읽기",
+   "task": [
+    28,
+    12,
+    3
+   ],
+   "ok": false,
+   "state": {
+    "day": null,
+    "time": null,
+    "n": 1,
+    "done": false,
+    "clicks": 0
+   },
+   "steps": [
+    {
+     "label": "28",
+     "answer": "{\"now\": \"12월 26일 12:00, 1명\", \"label\": \"28\"}",
+     "sec": 0.84
+    }
+   ]
+  }
+ ]
+}

@@ -95,12 +95,11 @@ def run_a(page):
 
 
 def run_b(first):
-    context = first.context.browser.new_context(viewport={"width": pages.W, "height": pages.H})
     rows = R.get("B", [])
     seen = {(r["kind"], r["seed"], r["how"]) for r in rows}
     for kind in pages.KINDS:
         for seed in range(15):
-            page = context.new_page()  # 새 탭에서 열어 요소 번호(ref)가 매번 1부터 시작하게 합니다
+            page = first.context.new_page()  # 새 탭에서 열어 요소 번호(ref)가 매번 1부터 시작하게 합니다
             html, target = pages.admin_page(seed, kind)
             page.set_content(html)
             box = goal_box(page)
@@ -143,14 +142,13 @@ JOBS = [(30, 15, 2), (27, 18, 3), (31, 12, 4), (28, 19, 2), (26, 14, 3), (29, 17
 
 
 def run_c(first):
-    context = first.context.browser.new_context(viewport={"width": pages.W, "height": pages.H})
     rows = R.get("C", [])
     seen = {(r["job"], r["popup"]) for r in rows}
     for popup in (False, True):
         for j, (day, hour, people) in enumerate(JOBS):
             if (j, popup) in seen:
                 continue
-            page = context.new_page()  # 같은 탭에 다시 넣으면 화면 안의 스크립트 변수가 겹칩니다
+            page = first.context.new_page()  # 같은 탭에 다시 불러오면 const S가 중복 선언되어 화면의 스크립트가 멈춥니다
             page.set_content(pages.booking_page(popup))
             task, log, steps = f"식당을 12월 {day}일 {hour}:00, {people}명으로 예약하기 (인원은 1명에서 시작)", [], []
             for i in range(12):
@@ -209,7 +207,7 @@ def run_d(page):
 if __name__ == "__main__":
     with sync_playwright() as p:
         browser = p.chromium.launch(executable_path=os.environ.get("CHROMIUM") or None)
-        page = browser.new_page(viewport={"width": pages.W, "height": pages.H})
+        page = browser.new_context(viewport={"width": pages.W, "height": pages.H}).new_page()
         for name in (sys.argv[1:] or ["A", "B", "C", "D"]):
             {"A": run_a, "B": run_b, "C": run_c, "D": run_d}[name](page)
         browser.close()
