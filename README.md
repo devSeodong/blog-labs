@@ -31,6 +31,7 @@
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
 | [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
 | 마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다 (발행 예정) | [ai/markdown-vs-html](ai/markdown-vs-html) | 같은 계획서의 형식별 토큰 수, 공식 예시 20개, 템플릿 입히기 | Node.js |
+| [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169) | [ai/phone-listening](ai/phone-listening) | 비슷한 고객의 구매 기록으로 추천하기, 추적 픽셀, 우연히 겹칠 확률 | CPU, Playwright |
 
 ### Computer Science
 
