@@ -1,0 +1,1 @@
+{"cond": "mlpN_100", "seed": 1, "size": 5575, "acc": 0.6553, "train_acc": 0.988, "curve": [[0, 0.0714]]}
