@@ -1,0 +1,1 @@
+{"cond": "mlp_shuffle", "seed": 2, "size": 5575, "acc": 0.7929, "train_acc": 0.8051333333333334, "curve": [[0, 0.1153]]}
