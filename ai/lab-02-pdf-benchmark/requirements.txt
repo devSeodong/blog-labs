@@ -1,0 +1,9 @@
+pypdf
+pdfplumber
+pymupdf4llm
+pypdfium2
+pytesseract
+opencv-python-headless
+numpy
+pillow
+reportlab

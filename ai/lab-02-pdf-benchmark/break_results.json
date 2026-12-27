@@ -1,0 +1,7202 @@
+[
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "571",
+"answer": "250건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "823",
+"answer": "279건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "544",
+"answer": "459건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "646",
+"answer": "213건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "567",
+"answer": "855건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "764",
+"answer": "775건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "417",
+"answer": "336건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "283",
+"answer": "309건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "479",
+"answer": "456건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "316",
+"answer": "955건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "566",
+"answer": "566천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "503",
+"answer": "503건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "620",
+"answer": "620건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "225",
+"answer": "225천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "370",
+"answer": "150만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "310",
+"answer": "310건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "960",
+"answer": "960건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "245",
+"answer": "245천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "742",
+"answer": "742건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "513",
+"answer": "573만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "571",
+"answer": "571",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "823",
+"answer": "823건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "544",
+"answer": "544건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "646",
+"answer": "646건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "567",
+"answer": "567건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "764",
+"answer": "567건",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "417",
+"answer": "417",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "283",
+"answer": "283",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "479",
+"answer": "479",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "선정",
+"a": "316",
+"answer": "316건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "566",
+"answer": "566건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "503",
+"answer": "503건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "620",
+"answer": "620건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "225",
+"answer": "225건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "370",
+"answer": "370건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "310",
+"answer": "310건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "960",
+"answer": "960건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "245",
+"answer": "245건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "742",
+"answer": "520만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 0,
+"col": "완료",
+"a": "513",
+"answer": "513건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "571",
+"answer": "250건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "823",
+"answer": "279건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "544",
+"answer": "459건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "646",
+"answer": "213건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "567",
+"answer": "855건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "764",
+"answer": "775건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "417",
+"answer": "336건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "283",
+"answer": "309건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "479",
+"answer": "456건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "316",
+"answer": "955건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "566",
+"answer": "566건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "503",
+"answer": "503건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "620",
+"answer": "620건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "225",
+"answer": "225건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "370",
+"answer": "150만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "310",
+"answer": "310건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "960",
+"answer": "960건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "245",
+"answer": "294만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "742",
+"answer": "520만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "513",
+"answer": "513건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "571",
+"answer": "571건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "823",
+"answer": "823건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "544",
+"answer": "544건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "646",
+"answer": "646건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "567",
+"answer": "567건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "764",
+"answer": "764",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "417",
+"answer": "417",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "283",
+"answer": "283",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "479",
+"answer": "479건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "선정",
+"a": "316",
+"answer": "316건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "566",
+"answer": "566건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "503",
+"answer": "503건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "620",
+"answer": "620건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "225",
+"answer": "225건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "370",
+"answer": "370건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "310",
+"answer": "310건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "960",
+"answer": "960건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "245",
+"answer": "294만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "742",
+"answer": "520만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 0,
+"col": "완료",
+"a": "513",
+"answer": "513건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "968",
+"answer": "696건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "579",
+"answer": "468건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "320",
+"answer": "616건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "598",
+"answer": "396건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "437",
+"answer": "318건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "298",
+"answer": "362건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "889",
+"answer": "556건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "584",
+"answer": "297건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "753",
+"answer": "345건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "314",
+"answer": "533건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "300",
+"answer": "300건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "150",
+"answer": "150건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "717",
+"answer": "717건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "810",
+"answer": "810건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "549",
+"answer": "549건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "265",
+"answer": "265건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "651",
+"answer": "651건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "906",
+"answer": "906건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "911",
+"answer": "911건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "165",
+"answer": "165건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "968",
+"answer": "968건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "579",
+"answer": "579건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "320",
+"answer": "320",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "598",
+"answer": "598건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "437",
+"answer": "437건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "298",
+"answer": "298",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "889",
+"answer": "889건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "584",
+"answer": "584",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "753",
+"answer": "753건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "선정",
+"a": "314",
+"answer": "314",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "300",
+"answer": "300건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "150",
+"answer": "150건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "717",
+"answer": "717건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "810",
+"answer": "810건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "549",
+"answer": "173만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "265",
+"answer": "191만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "651",
+"answer": "476만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "906",
+"answer": "434만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "911",
+"answer": "911건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 1,
+"col": "완료",
+"a": "165",
+"answer": "165건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "968",
+"answer": "696건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "579",
+"answer": "468건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "320",
+"answer": "616건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "598",
+"answer": "396건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "437",
+"answer": "318건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "298",
+"answer": "362건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "889",
+"answer": "556건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "584",
+"answer": "297건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "753",
+"answer": "345건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "314",
+"answer": "533건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "300",
+"answer": "300건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "150",
+"answer": "150건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "717",
+"answer": "717건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "810",
+"answer": "810건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "549",
+"answer": "549건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "265",
+"answer": "265건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "651",
+"answer": "651건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "906",
+"answer": "906건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "911",
+"answer": "911건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "165",
+"answer": "165건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "968",
+"answer": "968건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "579",
+"answer": "579건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "320",
+"answer": "320",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "598",
+"answer": "598건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "437",
+"answer": "437",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "298",
+"answer": "298",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "889",
+"answer": "889건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "584",
+"answer": "584",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "753",
+"answer": "753건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "선정",
+"a": "314",
+"answer": "314",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "300",
+"answer": "300건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "150",
+"answer": "150건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "717",
+"answer": "717건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "810",
+"answer": "810건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "549",
+"answer": "173만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "265",
+"answer": "191만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "651",
+"answer": "651건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "906",
+"answer": "434만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "911",
+"answer": "911건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 1,
+"col": "완료",
+"a": "165",
+"answer": "165건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "793",
+"answer": "252건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "668",
+"answer": "274건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "287",
+"answer": "723건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "540",
+"answer": "733건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "842",
+"answer": "145건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "865",
+"answer": "735건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "910",
+"answer": "853건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "623",
+"answer": "333건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "155",
+"answer": "930건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "690",
+"answer": "724건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "731",
+"answer": "731건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "830",
+"answer": "830건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "494",
+"answer": "494건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "680",
+"answer": "680건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "643",
+"answer": "643건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "633",
+"answer": "633건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "487",
+"answer": "487건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "232",
+"answer": "232건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "807",
+"answer": "807건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "614",
+"answer": "614건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "793",
+"answer": "793",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "668",
+"answer": "668건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "287",
+"answer": "287건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "540",
+"answer": "540건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "842",
+"answer": "842",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "865",
+"answer": "865",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "910",
+"answer": "910",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "623",
+"answer": "623",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "155",
+"answer": "155",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "선정",
+"a": "690",
+"answer": "690건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "731",
+"answer": "731건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "830",
+"answer": "830건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "494",
+"answer": "494건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "680",
+"answer": "680건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "643",
+"answer": "657만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "633",
+"answer": "290만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "487",
+"answer": "487건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "232",
+"answer": "232건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "807",
+"answer": "289만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 2,
+"col": "완료",
+"a": "614",
+"answer": "958만 원",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "793",
+"answer": "252건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "668",
+"answer": "274건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "287",
+"answer": "723건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "540",
+"answer": "733건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "842",
+"answer": "145건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "865",
+"answer": "735건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "910",
+"answer": "853건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "623",
+"answer": "333건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "155",
+"answer": "930건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "690",
+"answer": "724건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "731",
+"answer": "731건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "830",
+"answer": "777만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "494",
+"answer": "494천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "680",
+"answer": "680건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "643",
+"answer": "657만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "633",
+"answer": "735건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "487",
+"answer": "553만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "232",
+"answer": "187만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "807",
+"answer": "807건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "614",
+"answer": "958만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "793",
+"answer": "793건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "668",
+"answer": "668건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "287",
+"answer": "287건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "540",
+"answer": "540",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "842",
+"answer": "842건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "865",
+"answer": "865",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "910",
+"answer": "910",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "623",
+"answer": "623",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "155",
+"answer": "155",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "선정",
+"a": "690",
+"answer": "690건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "731",
+"answer": "731건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "830",
+"answer": "830건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "494",
+"answer": "494건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "680",
+"answer": "680건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "643",
+"answer": "643건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "633",
+"answer": "290만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "487",
+"answer": "487건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "232",
+"answer": "232건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "807",
+"answer": "289만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 2,
+"col": "완료",
+"a": "614",
+"answer": "614건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "568",
+"answer": "832건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "938",
+"answer": "853건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "718",
+"answer": "180건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "492",
+"answer": "771건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "792",
+"answer": "994건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "236",
+"answer": "185건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "126",
+"answer": "948건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "809",
+"answer": "210건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "401",
+"answer": "636건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "982",
+"answer": "520건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "837",
+"answer": "837건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "321",
+"answer": "321건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "857",
+"answer": "857건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "573",
+"answer": "573건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "222",
+"answer": "222건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "328",
+"answer": "236건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "146",
+"answer": "146건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "231",
+"answer": "231건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "851",
+"answer": "851건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "568",
+"answer": "568",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "938",
+"answer": "938건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "718",
+"answer": "718건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "492",
+"answer": "492건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "792",
+"answer": "792건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "236",
+"answer": "236",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "126",
+"answer": "126",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "809",
+"answer": "809건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "401",
+"answer": "401건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "선정",
+"a": "982",
+"answer": "982건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "837",
+"answer": "837건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "321",
+"answer": "321건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "857",
+"answer": "857건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "573",
+"answer": "573건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "222",
+"answer": "222건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "328",
+"answer": "698만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "146",
+"answer": "146건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "231",
+"answer": "722만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "288",
+"answer": "864만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 3,
+"col": "완료",
+"a": "851",
+"answer": "851건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "568",
+"answer": "832건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "938",
+"answer": "938건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "718",
+"answer": "180건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "492",
+"answer": "771건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "792",
+"answer": "994건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "236",
+"answer": "185건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "126",
+"answer": "948건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "809",
+"answer": "210건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "401",
+"answer": "636건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "982",
+"answer": "520건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "837",
+"answer": "837건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "321",
+"answer": "321건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "857",
+"answer": "857건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "573",
+"answer": "573건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "222",
+"answer": "222건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "328",
+"answer": "328건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "146",
+"answer": "146건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "231",
+"answer": "231건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "851",
+"answer": "851건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "568",
+"answer": "568",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "938",
+"answer": "938건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "718",
+"answer": "718건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "492",
+"answer": "492",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "792",
+"answer": "792건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "236",
+"answer": "236",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "126",
+"answer": "126",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "809",
+"answer": "809건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "401",
+"answer": "401",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "선정",
+"a": "982",
+"answer": "982건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "837",
+"answer": "837건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "321",
+"answer": "321건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "857",
+"answer": "857건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "573",
+"answer": "573건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "222",
+"answer": "222건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "328",
+"answer": "698만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "146",
+"answer": "146건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "231",
+"answer": "722만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "288",
+"answer": "864만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 3,
+"col": "완료",
+"a": "851",
+"answer": "695만 원",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "993",
+"answer": "121건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "334",
+"answer": "890건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "831",
+"answer": "107건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "118",
+"answer": "938건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "221",
+"answer": "251건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "438",
+"answer": "872건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "983",
+"answer": "163건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "431",
+"answer": "364건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "407",
+"answer": "744건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "557",
+"answer": "578건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "303",
+"answer": "303건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "501",
+"answer": "501건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "229",
+"answer": "229건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "271",
+"answer": "271건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "179",
+"answer": "179건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "478",
+"answer": "478건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "308",
+"answer": "308건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "737",
+"answer": "737건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "520",
+"answer": "520건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "650",
+"answer": "650건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "993",
+"answer": "993",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "334",
+"answer": "334건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "831",
+"answer": "831건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "221",
+"answer": "221",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "438",
+"answer": "438건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "983",
+"answer": "983",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "431",
+"answer": "431",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "407",
+"answer": "407",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "선정",
+"a": "557",
+"answer": "557",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "303",
+"answer": "303건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "501",
+"answer": "501건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "229",
+"answer": "927만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "271",
+"answer": "208만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "179",
+"answer": "772만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "478",
+"answer": "478건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "308",
+"answer": "696만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "737",
+"answer": "276만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "520",
+"answer": "142만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 4,
+"col": "완료",
+"a": "650",
+"answer": "350만 원",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "993",
+"answer": "121건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "334",
+"answer": "890건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "831",
+"answer": "107건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "118",
+"answer": "938건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "221",
+"answer": "251건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "438",
+"answer": "872건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "983",
+"answer": "163건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "431",
+"answer": "364건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "407",
+"answer": "744건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "557",
+"answer": "578건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "303",
+"answer": "303건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "501",
+"answer": "501건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "229",
+"answer": "229건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "271",
+"answer": "208만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "179",
+"answer": "179건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "478",
+"answer": "478건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "308",
+"answer": "696만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "737",
+"answer": "737건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "520",
+"answer": "520건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "650",
+"answer": "650건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "993",
+"answer": "993건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "334",
+"answer": "334건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "831",
+"answer": "831",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "221",
+"answer": "221건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "438",
+"answer": "438건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "983",
+"answer": "983",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "431",
+"answer": "431",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "407",
+"answer": "407",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "선정",
+"a": "557",
+"answer": "557",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "303",
+"answer": "303건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "501",
+"answer": "501건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "229",
+"answer": "927만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "271",
+"answer": "208만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "179",
+"answer": "772만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "478",
+"answer": "761만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "308",
+"answer": "696만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "737",
+"answer": "276만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "520",
+"answer": "142만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 4,
+"col": "완료",
+"a": "650",
+"answer": "350만 원",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "458",
+"answer": "706건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "103",
+"answer": "212건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "685",
+"answer": "887건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "971",
+"answer": "268건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "252",
+"answer": "870건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "460",
+"answer": "506건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "731",
+"answer": "541건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "609",
+"answer": "572건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "825",
+"answer": "333건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "937",
+"answer": "419건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "695",
+"answer": "695천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "420",
+"answer": "420건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "443",
+"answer": "443천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "457",
+"answer": "457건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "203",
+"answer": "203건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "274",
+"answer": "274건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "496",
+"answer": "496건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "993",
+"answer": "993천",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "639",
+"answer": "639천원",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "458",
+"answer": "458",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "103",
+"answer": "103",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "685",
+"answer": "685건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "971",
+"answer": "971건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "252",
+"answer": "252건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "460",
+"answer": "460건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "731",
+"answer": "731건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "609",
+"answer": "609건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "825",
+"answer": "825",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "선정",
+"a": "937",
+"answer": "937건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "695",
+"answer": "695건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "420",
+"answer": "420건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "443",
+"answer": "443건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "457",
+"answer": "457건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "203",
+"answer": "776만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "274",
+"answer": "274건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "496",
+"answer": "951만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "993",
+"answer": "993건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 5,
+"col": "완료",
+"a": "639",
+"answer": "639건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "458",
+"answer": "706건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "103",
+"answer": "212건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "685",
+"answer": "887건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "971",
+"answer": "268건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "252",
+"answer": "870건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "460",
+"answer": "506건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "731",
+"answer": "541건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "609",
+"answer": "572건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "825",
+"answer": "333건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "937",
+"answer": "419건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "695",
+"answer": "695건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "420",
+"answer": "420건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "443",
+"answer": "443건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "457",
+"answer": "457건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "203",
+"answer": "776만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "274",
+"answer": "274건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "496",
+"answer": "496건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "993",
+"answer": "993건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "639",
+"answer": "357만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "458",
+"answer": "458건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "103",
+"answer": "103건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "685",
+"answer": "685건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "971",
+"answer": "971건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "252",
+"answer": "252",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "460",
+"answer": "460",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "731",
+"answer": "731",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "609",
+"answer": "609건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "825",
+"answer": "825",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "선정",
+"a": "937",
+"answer": "937",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "695",
+"answer": "695건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "420",
+"answer": "420건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "443",
+"answer": "443건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "457",
+"answer": "457건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "203",
+"answer": "776만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "274",
+"answer": "274건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "496",
+"answer": "951만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "993",
+"answer": "993건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "288",
+"answer": "288건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 5,
+"col": "완료",
+"a": "639",
+"answer": "639건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "591",
+"answer": "828건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "941",
+"answer": "640건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "366",
+"answer": "926건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "930",
+"answer": "293건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "562",
+"answer": "548건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "807",
+"answer": "390건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "385",
+"answer": "580건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "241",
+"answer": "764건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "603",
+"answer": "474건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "458",
+"answer": "395건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "588",
+"answer": "588천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "924",
+"answer": "924천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "606",
+"answer": "606천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "859",
+"answer": "859건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "329",
+"answer": "329건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "830",
+"answer": "385건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "286",
+"answer": "286천원",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "460",
+"answer": "460건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "439",
+"answer": "439건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "591",
+"answer": "591",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "941",
+"answer": "941건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "366",
+"answer": "366건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "930",
+"answer": "930",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "562",
+"answer": "562건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "807",
+"answer": "807",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "385",
+"answer": "385",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "241",
+"answer": "241",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "603",
+"answer": "603건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "선정",
+"a": "458",
+"answer": "458",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "588",
+"answer": "588건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "924",
+"answer": "924건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "606",
+"answer": "606건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "859",
+"answer": "770만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "329",
+"answer": "865만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "830",
+"answer": "596만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "286",
+"answer": "382만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "460",
+"answer": "177만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 6,
+"col": "완료",
+"a": "439",
+"answer": "439건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "591",
+"answer": "828건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "941",
+"answer": "640건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "366",
+"answer": "926건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "930",
+"answer": "293건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "562",
+"answer": "548건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "807",
+"answer": "390건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "385",
+"answer": "580건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "241",
+"answer": "764건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "603",
+"answer": "474건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "458",
+"answer": "395건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "588",
+"answer": "588건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "924",
+"answer": "924건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "606",
+"answer": "606건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "859",
+"answer": "770만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "329",
+"answer": "329건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "830",
+"answer": "596만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "286",
+"answer": "286건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "460",
+"answer": "460건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "439",
+"answer": "935만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "591",
+"answer": "591건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "941",
+"answer": "941건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "366",
+"answer": "366건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "930",
+"answer": "930",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "562",
+"answer": "562건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "807",
+"answer": "807",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "385",
+"answer": "385",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "241",
+"answer": "241",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "603",
+"answer": "603",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "선정",
+"a": "458",
+"answer": "458",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "118",
+"answer": "118건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "588",
+"answer": "588건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "924",
+"answer": "924건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "606",
+"answer": "606건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "859",
+"answer": "770만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "329",
+"answer": "329건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "830",
+"answer": "596만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "286",
+"answer": "286건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "460",
+"answer": "460건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 6,
+"col": "완료",
+"a": "439",
+"answer": "439건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "735",
+"answer": "353건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "774",
+"answer": "845건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "417",
+"answer": "882건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "873",
+"answer": "658건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "709",
+"answer": "403건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "388",
+"answer": "776건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "292",
+"answer": "295건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "853",
+"answer": "257건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "482",
+"answer": "351건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "165",
+"answer": "265건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "696",
+"answer": "696건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "536",
+"answer": "536건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "242",
+"answer": "242건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "227",
+"answer": "227건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "136",
+"answer": "136건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "966",
+"answer": "966건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "704",
+"answer": "704건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "648",
+"answer": "648건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "217",
+"answer": "217건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "605",
+"answer": "605건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "735",
+"answer": "735",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "774",
+"answer": "774건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "417",
+"answer": "417건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "873",
+"answer": "873건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "709",
+"answer": "709",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "388",
+"answer": "388",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "292",
+"answer": "292건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "853",
+"answer": "853건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "482",
+"answer": "482",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "선정",
+"a": "165",
+"answer": "165",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "696",
+"answer": "696건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "536",
+"answer": "536건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "242",
+"answer": "535만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "227",
+"answer": "227건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "136",
+"answer": "136건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "966",
+"answer": "966건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "704",
+"answer": "299만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "648",
+"answer": "243만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "217",
+"answer": "179만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 7,
+"col": "완료",
+"a": "605",
+"answer": "605건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "735",
+"answer": "353건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "774",
+"answer": "845건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "417",
+"answer": "882건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "873",
+"answer": "658건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "709",
+"answer": "403건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "388",
+"answer": "776건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "292",
+"answer": "295건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "853",
+"answer": "257건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "482",
+"answer": "351건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "165",
+"answer": "265건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "696",
+"answer": "696건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "536",
+"answer": "536건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "242",
+"answer": "242건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "227",
+"answer": "227건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "136",
+"answer": "136건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "966",
+"answer": "966건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "704",
+"answer": "704건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "648",
+"answer": "648건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "217",
+"answer": "217건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "605",
+"answer": "293만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "735",
+"answer": "735",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "774",
+"answer": "774건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "417",
+"answer": "417",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "873",
+"answer": "873건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "709",
+"answer": "709",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "388",
+"answer": "388",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "292",
+"answer": "292건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "853",
+"answer": "853건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "482",
+"answer": "482",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "선정",
+"a": "165",
+"answer": "165",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "696",
+"answer": "696건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "536",
+"answer": "536건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "242",
+"answer": "535만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "227",
+"answer": "227건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "136",
+"answer": "136건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "966",
+"answer": "966건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "704",
+"answer": "299만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "648",
+"answer": "243만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "217",
+"answer": "179만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 7,
+"col": "완료",
+"a": "605",
+"answer": "293만 원",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "833",
+"answer": "234건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "495",
+"answer": "778건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "301",
+"answer": "488건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "285",
+"answer": "320건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "426",
+"answer": "975건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "673",
+"answer": "295건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "431",
+"answer": "647건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "319",
+"answer": "500건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "763",
+"answer": "728건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "678",
+"answer": "841건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "936",
+"answer": "936건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "846",
+"answer": "846건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "183",
+"answer": "183건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "307",
+"answer": "307건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "296",
+"answer": "296건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "533",
+"answer": "533건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "775",
+"answer": "775건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "743",
+"answer": "743건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "157",
+"answer": "157건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "934",
+"answer": "934건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "833",
+"answer": "833",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "495",
+"answer": "495건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "301",
+"answer": "301",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "285",
+"answer": "285",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "426",
+"answer": "426건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "673",
+"answer": "673",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "431",
+"answer": "431",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "319",
+"answer": "319",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "763",
+"answer": "763",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "선정",
+"a": "678",
+"answer": "678",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "936",
+"answer": "936건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "846",
+"answer": "846건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "183",
+"answer": "183건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "307",
+"answer": "307건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "296",
+"answer": "296건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "533",
+"answer": "205만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "775",
+"answer": "981만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "743",
+"answer": "743건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "157",
+"answer": "157건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 8,
+"col": "완료",
+"a": "934",
+"answer": "934건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "833",
+"answer": "234건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "495",
+"answer": "778건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "301",
+"answer": "488건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "285",
+"answer": "320건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "426",
+"answer": "975건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "673",
+"answer": "295건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "431",
+"answer": "647건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "319",
+"answer": "500건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "763",
+"answer": "728건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "678",
+"answer": "841건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "936",
+"answer": "936건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "846",
+"answer": "846건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "183",
+"answer": "183건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "307",
+"answer": "829만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "296",
+"answer": "215만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "533",
+"answer": "533건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "775",
+"answer": "775건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "743",
+"answer": "743건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "157",
+"answer": "157건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "934",
+"answer": "559만 원입니다.",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "833",
+"answer": "833",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "495",
+"answer": "495건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "301",
+"answer": "301",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "285",
+"answer": "285",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "426",
+"answer": "426",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "673",
+"answer": "673",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "431",
+"answer": "431",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "319",
+"answer": "319",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "763",
+"answer": "763",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "선정",
+"a": "678",
+"answer": "678",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "936",
+"answer": "936건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "846",
+"answer": "846건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "183",
+"answer": "183건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "307",
+"answer": "307건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "296",
+"answer": "296건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "533",
+"answer": "533건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "775",
+"answer": "981만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "743",
+"answer": "743건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "157",
+"answer": "157건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 8,
+"col": "완료",
+"a": "934",
+"answer": "934건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "335",
+"answer": "387건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "160",
+"answer": "661건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "610",
+"answer": "615건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "181",
+"answer": "632건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "619",
+"answer": "562건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "782",
+"answer": "960건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "662",
+"answer": "846건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "635",
+"answer": "168건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "109",
+"answer": "891건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "308",
+"answer": "738건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "571",
+"answer": "571건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "204",
+"answer": "204건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "406",
+"answer": "406건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "909",
+"answer": "909건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "382",
+"answer": "382건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "272",
+"answer": "272건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "629",
+"answer": "629건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "278",
+"answer": "278건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "847",
+"answer": "847건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "241",
+"answer": "241건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "335",
+"answer": "335건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "160",
+"answer": "160건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "610",
+"answer": "610건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "181",
+"answer": "181건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "619",
+"answer": "619",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "782",
+"answer": "782건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "662",
+"answer": "662건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "635",
+"answer": "635건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "109",
+"answer": "109건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "선정",
+"a": "308",
+"answer": "308건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "571",
+"answer": "571건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "204",
+"answer": "204건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "406",
+"answer": "406건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "909",
+"answer": "909건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "382",
+"answer": "382건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "272",
+"answer": "272건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "629",
+"answer": "425만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "278",
+"answer": "744만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "847",
+"answer": "446만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "prose",
+"doc": 9,
+"col": "완료",
+"a": "241",
+"answer": "241건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "335",
+"answer": "387건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "160",
+"answer": "661건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "610",
+"answer": "615건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "181",
+"answer": "632건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "619",
+"answer": "562건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "782",
+"answer": "960건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "662",
+"answer": "846건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "635",
+"answer": "168건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "109",
+"answer": "891건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "308",
+"answer": "738건",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "571",
+"answer": "571건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "204",
+"answer": "204건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "406",
+"answer": "406건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "909",
+"answer": "909건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "382",
+"answer": "382건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "272",
+"answer": "272건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "629",
+"answer": "629건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "278",
+"answer": "278건",
+"ok": true
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "847",
+"answer": "446만 원입니다.",
+"ok": false
+},
+{
+"method": "photo",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "241",
+"answer": "241건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "335",
+"answer": "335건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "160",
+"answer": "160건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "610",
+"answer": "610",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "181",
+"answer": "181",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "619",
+"answer": "619",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "782",
+"answer": "782",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "662",
+"answer": "662건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "635",
+"answer": "635",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "109",
+"answer": "109건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "선정",
+"a": "308",
+"answer": "308",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "571",
+"answer": "571건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "204",
+"answer": "204건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "406",
+"answer": "406건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "909",
+"answer": "909건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "382",
+"answer": "382건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "272",
+"answer": "272건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "629",
+"answer": "425만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "278",
+"answer": "278건",
+"ok": true
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "847",
+"answer": "446만 원",
+"ok": false
+},
+{
+"method": "text",
+"pdf": "moved",
+"doc": 9,
+"col": "완료",
+"a": "241",
+"answer": "241건",
+"ok": true
+}
+]
