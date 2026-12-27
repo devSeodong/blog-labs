@@ -1,0 +1,80 @@
+{
+  "host": {
+    "kernel": "6.18.44-fc-v5796",
+    "processes": 97,
+    "mem_total_mb": 16087
+  },
+  "answers": {
+    "shop": "쇼핑몰 · Java 17.0.21.1",
+    "admin": "관리자 · Java 1.8.0_514",
+    "batch": {
+      "name": "배치",
+      "python": "3.12.16",
+      "kernel": "6.18.44-fc-v5796",
+      "hostname": "b096def14a78",
+      "processes": 1,
+      "mem_total_mb": 16087
+    }
+  },
+  "kernel_in_container": {
+    "shop": "6.18.44-fc-v5796",
+    "admin": "6.18.44-fc-v5796",
+    "batch": "6.18.44-fc-v5796"
+  },
+  "os_in_container": {
+    "shop": "Ubuntu 26.04.1 LTS",
+    "admin": "Ubuntu 26.04.1 LTS",
+    "batch": "Debian GNU/Linux 13 (trixie)"
+  },
+  "memory": {
+    "shop": "23.44MiB / 300MiB",
+    "admin": "18.35MiB / 300MiB",
+    "batch": "14.98MiB / 300MiB"
+  },
+  "after_batch_kill": {
+    "shop": "쇼핑몰 · Java 17.0.21.1",
+    "admin": "관리자 · Java 1.8.0_514"
+  },
+  "start_seconds": {
+    "runs": [
+      0.404,
+      0.389,
+      0.359,
+      0.357,
+      0.396,
+      0.388,
+      0.387,
+      0.372,
+      0.393,
+      0.396
+    ],
+    "median": 0.389
+  },
+  "layers": {
+    "shop": 8,
+    "admin": 8,
+    "batch": 6
+  },
+  "shared_layers_shop_admin": 4,
+  "images": [
+    "lab-batch 178MB",
+    "lab-admin 390MB",
+    "lab-shop 427MB",
+    "python 180MB",
+    "nginx 103MB",
+    "eclipse-temurin 395MB",
+    "eclipse-temurin 433MB"
+  ],
+  "ten_copies_size": [
+    "copy9 1.99MB (virtual 136MB)",
+    "copy8 1.99MB (virtual 136MB)",
+    "copy7 1.99MB (virtual 136MB)",
+    "copy6 1.99MB (virtual 136MB)",
+    "copy5 1.99MB (virtual 136MB)",
+    "copy4 1.99MB (virtual 136MB)",
+    "copy3 1.99MB (virtual 136MB)",
+    "copy2 1.99MB (virtual 136MB)",
+    "copy1 1.99MB (virtual 136MB)",
+    "copy0 1.99MB (virtual 136MB)"
+  ]
+}

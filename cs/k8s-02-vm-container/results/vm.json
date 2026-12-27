@@ -1,0 +1,10 @@
+{
+  "guest": "Ubuntu 24.04 minimal cloud image, 2 vCPU, 2048MB, QEMU (하드웨어 가속 없음)",
+  "kernel": "6.8.0-155-generic",
+  "mem_total_mb": 1966,
+  "idle_used_mb": [267, 254],
+  "processes": [97, 98],
+  "running_services": [12, 12],
+  "disk_used_mb": [449, 449],
+  "three_containers_used_mb": 423
+}
