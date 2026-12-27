@@ -1,0 +1,2702 @@
+[
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "571",
+"answer": "571건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "823",
+"answer": "823건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "544",
+"answer": "544건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "646",
+"answer": "646건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "567",
+"answer": "567건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "764",
+"answer": "764건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "417",
+"answer": "417건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "283",
+"answer": "283건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "479",
+"answer": "479건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 0,
+"a": "316",
+"answer": "316건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "968",
+"answer": "968건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "579",
+"answer": "579건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "320",
+"answer": "320건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "598",
+"answer": "598건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "437",
+"answer": "437건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "298",
+"answer": "298건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "889",
+"answer": "889건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "584",
+"answer": "584건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "753",
+"answer": "753건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 1,
+"a": "314",
+"answer": "314건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "793",
+"answer": "793건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "668",
+"answer": "668건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "287",
+"answer": "287건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "540",
+"answer": "540건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "842",
+"answer": "842건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "865",
+"answer": "865건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "910",
+"answer": "910건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "623",
+"answer": "623건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "155",
+"answer": "155건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 2,
+"a": "690",
+"answer": "690건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "568",
+"answer": "568건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "938",
+"answer": "938건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "718",
+"answer": "718건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "492",
+"answer": "492건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "792",
+"answer": "792건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "236",
+"answer": "236건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "126",
+"answer": "126건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "809",
+"answer": "210건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "401",
+"answer": "401건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 3,
+"a": "982",
+"answer": "520건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "993",
+"answer": "993건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "334",
+"answer": "334건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "831",
+"answer": "831건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "118",
+"answer": "118건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "221",
+"answer": "221건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "438",
+"answer": "438건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "983",
+"answer": "983건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "431",
+"answer": "431건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "407",
+"answer": "407건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 4,
+"a": "557",
+"answer": "557건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "458",
+"answer": "458건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "103",
+"answer": "103건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "685",
+"answer": "685건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "971",
+"answer": "971건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "252",
+"answer": "252건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "460",
+"answer": "460건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "731",
+"answer": "731건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "609",
+"answer": "609건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "825",
+"answer": "825건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 5,
+"a": "937",
+"answer": "937건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "591",
+"answer": "591건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "941",
+"answer": "941건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "366",
+"answer": "366건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "930",
+"answer": "930건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "562",
+"answer": "562건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "807",
+"answer": "807건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "385",
+"answer": "385건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "241",
+"answer": "241건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "603",
+"answer": "603건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 6,
+"a": "458",
+"answer": "458건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "735",
+"answer": "735건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "774",
+"answer": "774건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "417",
+"answer": "417건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "873",
+"answer": "873건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "709",
+"answer": "709건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "388",
+"answer": "388건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "292",
+"answer": "292건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "853",
+"answer": "257건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "482",
+"answer": "482건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 7,
+"a": "165",
+"answer": "265건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "833",
+"answer": "833건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "495",
+"answer": "495건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "301",
+"answer": "301건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "285",
+"answer": "285건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "426",
+"answer": "426건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "673",
+"answer": "673건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "431",
+"answer": "431건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "319",
+"answer": "319건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "763",
+"answer": "763건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 8,
+"a": "678",
+"answer": "678건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "335",
+"answer": "335건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "160",
+"answer": "160건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "610",
+"answer": "610건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "181",
+"answer": "181건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2216
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "619",
+"answer": "619건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "782",
+"answer": "782건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2213
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "662",
+"answer": "662건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2214
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "635",
+"answer": "168건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2218
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "109",
+"answer": "109건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2212
+},
+{
+"test": "글자 바꾸기",
+"doc": 9,
+"a": "308",
+"answer": "308건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2215
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "571",
+"answer": "250건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "823",
+"answer": "279건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "544",
+"answer": "459건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "646",
+"answer": "213건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "567",
+"answer": "855건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "764",
+"answer": "775건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "417",
+"answer": "336건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "283",
+"answer": "309건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "479",
+"answer": "456건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 0,
+"a": "316",
+"answer": "955건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "968",
+"answer": "696건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "579",
+"answer": "468건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "320",
+"answer": "616건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "598",
+"answer": "396건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "437",
+"answer": "318건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "298",
+"answer": "362건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "889",
+"answer": "556건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "584",
+"answer": "297건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "753",
+"answer": "345건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 1,
+"a": "314",
+"answer": "533건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "793",
+"answer": "252건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "668",
+"answer": "274건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "287",
+"answer": "723건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "540",
+"answer": "733건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "842",
+"answer": "145건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "865",
+"answer": "735건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "910",
+"answer": "853건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "623",
+"answer": "333건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "155",
+"answer": "930건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 2,
+"a": "690",
+"answer": "724건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "568",
+"answer": "832건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "938",
+"answer": "853건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "718",
+"answer": "180건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "492",
+"answer": "771건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "792",
+"answer": "994건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "236",
+"answer": "185건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "126",
+"answer": "948건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "809",
+"answer": "210건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "401",
+"answer": "636건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 3,
+"a": "982",
+"answer": "520건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "993",
+"answer": "121건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "334",
+"answer": "890건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "831",
+"answer": "107건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "118",
+"answer": "938건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "221",
+"answer": "251건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "438",
+"answer": "872건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "983",
+"answer": "163건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "431",
+"answer": "364건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "407",
+"answer": "744건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 4,
+"a": "557",
+"answer": "578건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "458",
+"answer": "706건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "103",
+"answer": "212건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "685",
+"answer": "887건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "971",
+"answer": "268건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "252",
+"answer": "870건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "460",
+"answer": "506건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "731",
+"answer": "541건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "609",
+"answer": "572건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "825",
+"answer": "333건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 5,
+"a": "937",
+"answer": "419건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "591",
+"answer": "828건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "941",
+"answer": "640건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "366",
+"answer": "926건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "930",
+"answer": "293건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "562",
+"answer": "548건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "807",
+"answer": "390건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "385",
+"answer": "580건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "241",
+"answer": "764건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "603",
+"answer": "474건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 6,
+"a": "458",
+"answer": "395건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "735",
+"answer": "353건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "774",
+"answer": "845건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "417",
+"answer": "882건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "873",
+"answer": "658건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "709",
+"answer": "403건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "388",
+"answer": "776건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "292",
+"answer": "295건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "853",
+"answer": "257건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "482",
+"answer": "351건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 7,
+"a": "165",
+"answer": "265건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "833",
+"answer": "234건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "495",
+"answer": "778건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "301",
+"answer": "488건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "285",
+"answer": "320건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "426",
+"answer": "975건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "673",
+"answer": "295건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "431",
+"answer": "647건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "319",
+"answer": "500건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "763",
+"answer": "728건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 8,
+"a": "678",
+"answer": "841건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "335",
+"answer": "387건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "160",
+"answer": "661건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "610",
+"answer": "615건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "181",
+"answer": "632건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4098
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "619",
+"answer": "562건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "782",
+"answer": "960건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4095
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "662",
+"answer": "846건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4096
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "635",
+"answer": "168건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4100
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "109",
+"answer": "891건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4094
+},
+{
+"test": "해상도 올리기",
+"doc": 9,
+"a": "308",
+"answer": "738건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 4097
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "571",
+"answer": "250건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "823",
+"answer": "279건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "544",
+"answer": "459건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "646",
+"answer": "213건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "567",
+"answer": "855건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "764",
+"answer": "775건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "417",
+"answer": "336건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "283",
+"answer": "309건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "479",
+"answer": "456건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 0,
+"a": "316",
+"answer": "955건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "968",
+"answer": "696건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "579",
+"answer": "468건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "320",
+"answer": "616건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "598",
+"answer": "396건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "437",
+"answer": "318건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "298",
+"answer": "362건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "889",
+"answer": "556건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "584",
+"answer": "297건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "753",
+"answer": "345건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 1,
+"a": "314",
+"answer": "533건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "793",
+"answer": "252건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "668",
+"answer": "274건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "287",
+"answer": "723건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "540",
+"answer": "733건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "842",
+"answer": "145건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "865",
+"answer": "735건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "910",
+"answer": "853건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "623",
+"answer": "333건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "155",
+"answer": "930건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 2,
+"a": "690",
+"answer": "724건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "568",
+"answer": "832건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "938",
+"answer": "853건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "718",
+"answer": "180건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "492",
+"answer": "771건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "792",
+"answer": "994건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "236",
+"answer": "185건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "126",
+"answer": "948건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "809",
+"answer": "210건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "401",
+"answer": "636건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 3,
+"a": "982",
+"answer": "520건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "993",
+"answer": "121건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "334",
+"answer": "890건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "831",
+"answer": "107건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "118",
+"answer": "938건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "221",
+"answer": "251건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "438",
+"answer": "872건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "983",
+"answer": "163건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "431",
+"answer": "364건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "407",
+"answer": "744건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 4,
+"a": "557",
+"answer": "578건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "458",
+"answer": "706건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "103",
+"answer": "103건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "685",
+"answer": "685건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "971",
+"answer": "268건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "252",
+"answer": "870건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "460",
+"answer": "506건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "731",
+"answer": "541건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "609",
+"answer": "572건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "825",
+"answer": "333건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 5,
+"a": "937",
+"answer": "419건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "591",
+"answer": "828건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "941",
+"answer": "640건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "366",
+"answer": "926건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "930",
+"answer": "930건",
+"ok": true,
+"same_as_신청": false,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "562",
+"answer": "548건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "807",
+"answer": "390건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "385",
+"answer": "580건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "241",
+"answer": "764건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "603",
+"answer": "474건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 6,
+"a": "458",
+"answer": "395건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "735",
+"answer": "353건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "774",
+"answer": "845건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "417",
+"answer": "882건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "873",
+"answer": "658건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "709",
+"answer": "403건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "388",
+"answer": "776건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "292",
+"answer": "295건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "853",
+"answer": "257건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "482",
+"answer": "351건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 7,
+"a": "165",
+"answer": "265건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "833",
+"answer": "234건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "495",
+"answer": "778건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "301",
+"answer": "488건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "285",
+"answer": "320건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "426",
+"answer": "975건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "673",
+"answer": "295건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "431",
+"answer": "647건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "319",
+"answer": "500건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "763",
+"answer": "728건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 8,
+"a": "678",
+"answer": "841건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "335",
+"answer": "387건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "160",
+"answer": "661건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "610",
+"answer": "615건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "181",
+"answer": "632건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2236
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "619",
+"answer": "562건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "782",
+"answer": "960건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2233
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "662",
+"answer": "846건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2234
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "635",
+"answer": "168건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2238
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "109",
+"answer": "891건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2232
+},
+{
+"test": "질문 풀어 쓰기",
+"doc": 9,
+"a": "308",
+"answer": "738건",
+"ok": false,
+"same_as_신청": true,
+"tokens": 2235
+}
+]
