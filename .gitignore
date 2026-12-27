@@ -11,4 +11,11 @@ ai/subliminal-03/*.gz
 imagenet_class_index.json
 ai/text-watermark/textgrain/
 live-*.json
+
+# generative-01-diffusion
+cat.npy
+*.pt
+ai/generative-01-diffusion/out/
+doodle_images.npz
+others.npz
 online-retail-dataset.csv
