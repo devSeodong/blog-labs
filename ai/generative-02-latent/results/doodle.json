@@ -1,0 +1,48 @@
+{
+ "human": 82.5,
+ "size": {
+  "4": {
+   "ae": 93.0,
+   "ae_err": 64.5,
+   "small": 0.0,
+   "small_err": 86.8
+  },
+  "16": {
+   "ae": 89.0,
+   "ae_err": 52.3,
+   "small": 16.5,
+   "small_err": 75.5
+  },
+  "64": {
+   "ae": 84.5,
+   "ae_err": 37.4,
+   "small": 72.5,
+   "small_err": 63.7
+  }
+ },
+ "random_ae": 76.0,
+ "mid_ae": 92.0,
+ "rec_ae": 89.0,
+ "rec_ae_err": 52.3,
+ "random_vae": 83.0,
+ "mid_vae": 90.0,
+ "rec_vae": 87.5,
+ "rec_vae_err": 53.6,
+ "mid_px": 91.0,
+ "ldm_ae64": {
+  "cat%": 86.5,
+  "no_diffusion": 71.5,
+  "train_sec": 436,
+  "sample200_sec": 0.48,
+  "params": 2335808,
+  "ae_params": 567120
+ },
+ "ldm_vae32": {
+  "cat%": 90.0,
+  "no_diffusion": 88.5,
+  "train_sec": 422,
+  "sample200_sec": 0.38,
+  "params": 2303008,
+  "ae_params": 558928
+ }
+}

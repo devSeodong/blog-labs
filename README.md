@@ -23,6 +23,7 @@
 | [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
 | [Vision AI 뚜껑 열기 ④ - AI는 어떻게 사진과 단어가 같은 의미라는 것을 알까?](https://dongseodong.tistory.com/152) | [ai/vision-04-clip](ai/vision-04-clip) | CLIP 사진-글 유사도, 제로샷, 글로 사진 찾기, 개수·좌우·글자 한계 | CPU |
 | [생성형 AI 뚜껑 열기 ① - AI는 그림을 그리기 위해 먼저 그림을 망가뜨린다](https://dongseodong.tistory.com/175) | [ai/generative-01-diffusion](ai/generative-01-diffusion) | 낙서로 확산 모델 학습, 나눠 지우는 횟수, 망가뜨린 사진 되돌리기, 외운 그림 찾기 | CPU, 맥 미니 |
+| 생성형 AI 뚜껑 열기 ② - AI는 사실 픽셀에 그림을 그리지 않는다? (발행 예정) | [ai/generative-02-latent](ai/generative-02-latent) | 사진 압축·복원과 작은 한글, JPEG 비교, 잠재 숫자 섞기, 낙서 VAE와 잠재 확산 | CPU, Diffusers |
 | [AI 모델 성능 지표 정리 - 정확도 90%인데 쓸모없는 모델이 있습니다](https://dongseodong.tistory.com/158) | [ai/model-metrics](ai/model-metrics) | 정확도의 함정, ROC-AUC, 과적합, 데이터 누수, 과신과 보정, 검색 지표, 문항 수와 신뢰구간 | CPU |
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
