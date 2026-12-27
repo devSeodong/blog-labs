@@ -1,0 +1,171 @@
+{
+ "rows": [
+  {
+   "file": "01-exploration-code-approaches.html",
+   "html": 4124,
+   "markdown": 818,
+   "style": 1674,
+   "script": 0,
+   "svg": 0
+  },
+  {
+   "file": "02-exploration-visual-designs.html",
+   "html": 3979,
+   "markdown": 293,
+   "style": 2691,
+   "script": 69,
+   "svg": 252
+  },
+  {
+   "file": "03-code-review-pr.html",
+   "html": 7938,
+   "markdown": 1226,
+   "style": 3049,
+   "script": 132,
+   "svg": 0
+  },
+  {
+   "file": "04-code-understanding.html",
+   "html": 5421,
+   "markdown": 1103,
+   "style": 1884,
+   "script": 92,
+   "svg": 766
+  },
+  {
+   "file": "05-design-system.html",
+   "html": 5501,
+   "markdown": 466,
+   "style": 2728,
+   "script": 0,
+   "svg": 0
+  },
+  {
+   "file": "06-component-variants.html",
+   "html": 4887,
+   "markdown": 256,
+   "style": 2518,
+   "script": 377,
+   "svg": 0
+  },
+  {
+   "file": "07-prototype-animation.html",
+   "html": 4085,
+   "markdown": 422,
+   "style": 2848,
+   "script": 119,
+   "svg": 37
+  },
+  {
+   "file": "08-prototype-interaction.html",
+   "html": 3248,
+   "markdown": 339,
+   "style": 1698,
+   "script": 462,
+   "svg": 0
+  },
+  {
+   "file": "09-slide-deck.html",
+   "html": 4326,
+   "markdown": 440,
+   "style": 2206,
+   "script": 255,
+   "svg": 294
+  },
+  {
+   "file": "10-svg-illustrations.html",
+   "html": 5894,
+   "markdown": 292,
+   "style": 1329,
+   "script": 148,
+   "svg": 3281
+  },
+  {
+   "file": "11-status-report.html",
+   "html": 4997,
+   "markdown": 555,
+   "style": 2010,
+   "script": 0,
+   "svg": 1210
+  },
+  {
+   "file": "12-incident-report.html",
+   "html": 4627,
+   "markdown": 739,
+   "style": 2611,
+   "script": 0,
+   "svg": 0
+  },
+  {
+   "file": "13-flowchart-diagram.html",
+   "html": 4689,
+   "markdown": 135,
+   "style": 1508,
+   "script": 1231,
+   "svg": 1528
+  },
+  {
+   "file": "14-research-feature-explainer.html",
+   "html": 3690,
+   "markdown": 935,
+   "style": 1771,
+   "script": 110,
+   "svg": 0
+  },
+  {
+   "file": "15-research-concept-explainer.html",
+   "html": 4288,
+   "markdown": 542,
+   "style": 1680,
+   "script": 1326,
+   "svg": 23
+  },
+  {
+   "file": "16-implementation-plan.html",
+   "html": 8267,
+   "markdown": 1314,
+   "style": 3520,
+   "script": 0,
+   "svg": 1335
+  },
+  {
+   "file": "17-pr-writeup.html",
+   "html": 6867,
+   "markdown": 1453,
+   "style": 3274,
+   "script": 0,
+   "svg": 0
+  },
+  {
+   "file": "18-editor-triage-board.html",
+   "html": 5650,
+   "markdown": 74,
+   "style": 2398,
+   "script": 2962,
+   "svg": 0
+  },
+  {
+   "file": "19-editor-feature-flags.html",
+   "html": 5173,
+   "markdown": 74,
+   "style": 2336,
+   "script": 2471,
+   "svg": 0
+  },
+  {
+   "file": "20-editor-prompt-tuner.html",
+   "html": 5731,
+   "markdown": 120,
+   "style": 2244,
+   "script": 3019,
+   "svg": 0
+  }
+ ],
+ "total": {
+  "html": 103382,
+  "markdown": 11596,
+  "style": 45977,
+  "script": 12773,
+  "svg": 8726
+ }
+}

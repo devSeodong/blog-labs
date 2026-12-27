@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>동네책방 앱 예약 기능 개편 계획서</title>
+<style>
+:root { --ink: #1b1f27; --sub: #5b6474; --line: #e3e6eb; --blue: #2357d9; --orange: #e8890c; --red: #d64545; --bg: #f6f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", sans-serif; }
+main { max-width: 960px; margin: 0 auto; padding: 36px 24px 60px; }
+h1 { font-size: 30px; margin: 0 0 14px; }
+h2 { font-size: 21px; margin: 0 0 14px; }
+section { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px 26px; margin: 18px 0; }
+.sum { background: #0f1b33; color: #eef2fb; border: 0; }
+.bar { display: flex; height: 44px; border-radius: 8px; overflow: hidden; margin: 8px 0 12px; font-weight: 700; color: #fff; }
+.bar div { display: grid; place-items: center; }
+.key span { margin-right: 18px; font-size: 14px; color: var(--sub); }
+.key i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.card.pick { border: 2px solid var(--blue); background: #f3f6ff; }
+.card h3 { margin: 0 0 8px; font-size: 17px; }
+.card p { margin: 0 0 6px; font-size: 14.5px; }
+.card b { color: var(--sub); font-weight: 500; }
+.tag { background: var(--blue); color: #fff; font-size: 12px; border-radius: 99px; padding: 2px 10px; margin-left: 6px; white-space: nowrap; }
+.card .days { font-size: 24px; font-weight: 800; }
+.flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; text-align: center; font-size: 14.5px; }
+.flow div { background: var(--bg); border-radius: 10px; padding: 14px 8px; }
+.flow .new { background: #fff3e0; outline: 2px solid var(--orange); }
+.g { display: grid; grid-template-columns: 170px repeat(12, 1fr); gap: 6px 2px; font-size: 13px; align-items: center; }
+.g .d { text-align: center; color: var(--sub); }
+.g .t { height: 26px; border-radius: 6px; color: #fff; display: grid; place-items: center; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+td, th { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+.lv { border-radius: 99px; padding: 2px 11px; font-size: 13px; font-weight: 700; }
+.hi { background: #fde8e8; color: #b42318; } .mid { background: #fff3e0; color: #a15c00; } .lo { background: #e8f5ec; color: #1e7a42; }
+pre { background: #0f1b33; color: #e6edf7; padding: 16px 18px; border-radius: 10px; overflow-x: auto; font-size: 13.5px; }
+label { display: block; padding: 3px 0; }
+@media (max-width: 640px) { .grid, .flow { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>동네책방 앱 예약 기능 개편 계획서</h1>
+<section class="sum">예약한 책을 찾아가지 않아 자동 취소되는 비율(23%)을 줄이기 위해, 고객이 책을 받을 날짜를 직접 고르게 합니다. 개발은 2027년 1월 4일에 시작해 1월 15일에 한 매장에서 먼저 엽니다.</section>
+
+<section id="problem">
+<h2>1. 지금 무엇이 문제인가</h2>
+<p>지난 4주 동안 들어온 예약 1,200건의 결과입니다. 하루 평균 43건입니다.</p>
+<div class="bar"><div style="width:65%;background:#2357d9">65%</div><div style="width:23%;background:#d64545">23%</div><div style="width:8%;background:#8b95a1">8%</div><div style="width:4%;background:#c3c9d2"></div></div>
+<div class="key"><span><i style="background:#2357d9"></i>수령 완료 780건</span><span><i style="background:#d64545"></i>기한이 지나 자동 취소 276건</span><span><i style="background:#8b95a1"></i>고객이 직접 취소 96건</span><span><i style="background:#c3c9d2"></i>매장에 재고 없음 48건 (4%)</span></div>
+<ul>
+<li>예약한 책은 모두 <strong>2일</strong> 뒤에 자동으로 취소됩니다.</li>
+<li>금요일에 예약한 고객은 주말이 지나면 책을 받을 수 없습니다.</li>
+<li>자동 취소 전에 알려 주는 알림이 없습니다.</li>
+</ul>
+</section>
+
+<section id="options">
+<h2>2. 해결 방법 세 가지</h2>
+<div class="grid">
+<div class="card"><h3>A. 알림 추가</h3><p class="days">3일</p><p>취소 3시간 전에 알림</p><p><b>좋은 점</b> 가장 빨리 끝남</p><p><b>걱정되는 점</b> 기한은 그대로임</p></div>
+<div class="card pick"><h3>B. 받을 날짜 선택<span class="tag">추천</span></h3><p class="days">8일</p><p>1~7일 중 날짜를 고름</p><p><b>좋은 점</b> 고객 일정에 맞춤</p><p><b>걱정되는 점</b> 보관 공간이 더 필요함</p></div>
+<div class="card"><h3>C. 미리 결제</h3><p class="days">15일</p><p>예약할 때 돈을 냄</p><p><b>좋은 점</b> 안 찾아가는 일이 줄어듦</p><p><b>걱정되는 점</b> 환불 처리가 생김</p></div>
+</div>
+<p>주말이 끼는 예약 문제를 직접 해결하고, A의 알림도 함께 넣을 수 있어 B를 추천합니다.</p>
+</section>
+
+<section id="flow">
+<h2>3. 바뀌는 화면 흐름</h2>
+<div class="flow"><div>1<br>책 고르기</div><div>2<br>매장 고르기</div><div class="new">3 (새로 추가)<br>받을 날짜 고르기</div><div>4<br>예약 내용 확인</div><div class="new">5 (새로 추가)<br>하루 전 알림</div></div>
+</section>
+
+<section id="schedule">
+<h2>4. 일정</h2>
+<div class="g">
+<span></span><span class="d">4</span><span class="d">5</span><span class="d">6</span><span class="d">7</span><span class="d">8</span><span class="d">9</span><span class="d">10</span><span class="d">11</span><span class="d">12</span><span class="d">13</span><span class="d">14</span><span class="d">15일</span>
+<span style="grid-column:1">데이터베이스 변경</span><span class="t" style="grid-column:2/4;background:#2357d9">서버</span>
+<span style="grid-column:1">예약 API 수정</span><span class="t" style="grid-column:3/6;background:#2357d9">서버</span>
+<span style="grid-column:1">날짜 선택 화면</span><span class="t" style="grid-column:4/10;background:#e8890c">앱</span>
+<span style="grid-column:1">하루 전 알림</span><span class="t" style="grid-column:6/11;background:#2357d9">서버</span>
+<span style="grid-column:1">전체 테스트</span><span class="t" style="grid-column:10/12;background:#5b6474">모두</span>
+<span style="grid-column:1">한 매장 시범 운영</span><span class="t" style="grid-column:12/14;background:#1e7a42">매장</span>
+</div>
+<ul>
+<li>앱 화면은 API 수정이 끝나기 전에 가짜 데이터로 먼저 만듭니다.</li>
+<li>시범 운영에서 문제가 생기면 전체 공개를 미룹니다.</li>
+</ul>
+</section>
+
+<section id="risk">
+<h2>5. 위험과 대응</h2>
+<table>
+<tr><th>위험</th><th>정도</th><th>대응</th></tr>
+<tr><td>예약 책을 둘 공간이 모자람</td><td><span class="lv hi">높음</span></td><td>매장마다 하루 예약 수를 제한</td></tr>
+<tr><td>기존 예약의 날짜가 비어 있음</td><td><span class="lv hi">높음</span></td><td>예약일에 2일을 더해 채움</td></tr>
+<tr><td>알림이 두 번 감</td><td><span class="lv mid">중간</span></td><td>보낸 기록을 남기고 확인</td></tr>
+<tr><td>날짜를 고르다 나가는 고객</td><td><span class="lv lo">낮음</span></td><td>기본값을 2일 뒤로 설정</td></tr>
+</table>
+</section>
+
+<section id="db">
+<h2>6. 데이터베이스 변경</h2>
+<pre>ALTER TABLE reservation ADD COLUMN pickup_date DATE;
+ALTER TABLE reservation ADD COLUMN reminded_at TIMESTAMP;
+
+-- 기존 예약은 지금 규칙대로 2일 뒤로 채웁니다
+UPDATE reservation
+SET pickup_date = reserved_at::date + 2
+WHERE pickup_date IS NULL;</pre>
+</section>
+
+<section id="todo">
+<h2>7. 할 일</h2>
+<label><input type="checkbox"> 매장별 보관 칸 수 조사</label>
+<label><input type="checkbox"> 날짜 선택 화면 시안 확정</label>
+<label><input type="checkbox"> 기존 예약 데이터 백업</label>
+<label><input type="checkbox"> 알림 문구 확정</label>
+<label><input type="checkbox"> 시범 매장 섭외</label>
+<label><input type="checkbox"> 자동 취소 비율을 매일 기록</label>
+</section>
+
+<section id="decide">
+<h2>8. 결정이 필요한 것</h2>
+<ul>
+<li>가장 늦게 받을 수 있는 날을 며칠 뒤로 할지 정해야 합니다. 하루 43건이 들어오므로 3일이면 최대 129칸, 7일이면 최대 301칸이 필요합니다.</li>
+<li>시범 운영을 할 매장을 정해야 합니다.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>

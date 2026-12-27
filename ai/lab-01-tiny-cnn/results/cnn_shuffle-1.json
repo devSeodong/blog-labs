@@ -1,0 +1,1 @@
+{"cond": "cnn_shuffle", "seed": 1, "size": 5258, "acc": 0.7958, "train_acc": 0.8298666666666666, "curve": [[0, 0.1221]]}

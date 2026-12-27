@@ -1,0 +1,88 @@
+{
+ "tokenizer": "o200k_base",
+ "formats": [
+  {
+   "file": "plan.md",
+   "lines": 86,
+   "tokens": 1006,
+   "times": 1,
+   "style": 0,
+   "script": 0
+  },
+  {
+   "file": "plan-plain.html",
+   "lines": 188,
+   "tokens": 1632,
+   "times": 1.62,
+   "style": 0,
+   "script": 0
+  },
+  {
+   "file": "plan-styled.html",
+   "lines": 133,
+   "tokens": 2870,
+   "times": 2.85,
+   "style": 1008,
+   "script": 0
+  },
+  {
+   "file": "plan-interactive.html",
+   "lines": 166,
+   "tokens": 3467,
+   "times": 3.45,
+   "style": 1153,
+   "script": 267
+  }
+ ],
+ "heads": [
+  {
+   "text": "## 해결 방법",
+   "tokens": 3,
+   "pieces": [
+    "##",
+    " 해결",
+    " 방법"
+   ]
+  },
+  {
+   "text": "<h2>해결 방법</h2>",
+   "tokens": 10,
+   "pieces": [
+    "<h",
+    "2",
+    ">",
+    "해",
+    "결",
+    " 방법",
+    "</",
+    "h",
+    "2",
+    ">"
+   ]
+  },
+  {
+   "text": "<h2 class=\"section-title\" id=\"options\">해결 방법</h2>",
+   "tokens": 18,
+   "pieces": [
+    "<h",
+    "2",
+    " class",
+    "=\"",
+    "section",
+    "-title",
+    "\"",
+    " id",
+    "=\"",
+    "options",
+    "\">",
+    "해",
+    "결",
+    " 방법",
+    "</",
+    "h",
+    "2",
+    ">"
+   ]
+  }
+ ]
+}
