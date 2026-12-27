@@ -1,0 +1,82 @@
+{
+ "crash_at": 5.2,
+ "rows": [
+  {
+   "t": 0.0,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 1.0,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 2.1,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 3.2,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 4.2,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 5.2,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 6.3,
+   "shop": true,
+   "admin": true,
+   "batch": true,
+   "other": true
+  },
+  {
+   "t": 7.4,
+   "shop": false,
+   "admin": false,
+   "batch": false,
+   "other": true
+  },
+  {
+   "t": 11.4,
+   "shop": false,
+   "admin": false,
+   "batch": false,
+   "other": true
+  },
+  {
+   "t": 15.4,
+   "shop": false,
+   "admin": false,
+   "batch": false,
+   "other": true
+  },
+  {
+   "t": 19.4,
+   "shop": false,
+   "admin": false,
+   "batch": false,
+   "other": true
+  }
+ ]
+}

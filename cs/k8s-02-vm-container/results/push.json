@@ -1,0 +1,48 @@
+{
+  "first": {
+    "pushed": 10,
+    "already_exists": 0,
+    "log": [
+      "The push refers to repository [localhost:5055/shop]",
+      "577113374a4d: Pushed",
+      "05e27b141a33: Pushed",
+      "469d6a4aaa4e: Pushed",
+      "061e132f6062: Pushed",
+      "44136fa355b3: Pushed",
+      "4072d80f1a35: Pushed",
+      "269bfeac0233: Pushed",
+      "c2d34507a29a: Pushed",
+      "07873f573b71: Pushed",
+      "64ead124f30b: Pushed",
+      "v1: digest: sha256:8eda1e276479d1bb247120ee181eda2bf80e8ca0fd646e6ab840651ede4316b0 size: 856"
+    ]
+  },
+  "second": {
+    "pushed": 2,
+    "already_exists": 7,
+    "log": [
+      "The push refers to repository [localhost:5055/shop]",
+      "236d0b86bdf7: Pushed",
+      "061e132f6062: Layer already exists",
+      "07873f573b71: Layer already exists",
+      "c2d34507a29a: Layer already exists",
+      "64ead124f30b: Layer already exists",
+      "269bfeac0233: Layer already exists",
+      "47b47849acd5: Pushed",
+      "44136fa355b3: Already exists",
+      "469d6a4aaa4e: Layer already exists",
+      "4072d80f1a35: Layer already exists",
+      "v2: digest: sha256:91c2b944a45db63d44e74e06a201be1237b029cc27040c219db1fb6641f3f574 size: 856"
+    ]
+  },
+  "layer_sizes": [
+    "12.3kB COPY Server.class . # buildkit",
+    "8.19kB WORKDIR /app",
+    "12.3kB COPY --chmod=755 entrypoint.sh /__cacert_ent…",
+    "12.3kB RUN /bin/sh -c set -eux;     echo \"Verifying…",
+    "142MB RUN /bin/sh -c set -eux;     ARCH=\"$(dpkg --…",
+    "58.1MB RUN /bin/sh -c set -eux;     apt-get update;…",
+    "12.3kB umoci raw add-layer --image /home/buildd/roc…",
+    "117MB umoci raw add-layer --image /home/buildd/roc…"
+  ]
+}

@@ -6,8 +6,16 @@ log*.txt
 chelsea.png
 coffee.png
 ai/steering-02/vec.pt
+ai/subliminal-03/*.gz
 *.npz
 imagenet_class_index.json
 ai/text-watermark/textgrain/
 live-*.json
+
+# generative-01-diffusion
+cat.npy
+*.pt
+ai/generative-01-diffusion/out/
+doodle_images.npz
+others.npz
 online-retail-dataset.csv

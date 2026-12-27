@@ -22,12 +22,15 @@
 | [Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129) | [ai/vision-02-cnn](ai/vision-02-cnn) | 소벨 필터 직접 계산, VGG16 이동·뒤집기, MNIST 작은 CNN | CPU |
 | [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
 | [Vision AI 뚜껑 열기 ④ - AI는 어떻게 사진과 단어가 같은 의미라는 것을 알까?](https://dongseodong.tistory.com/152) | [ai/vision-04-clip](ai/vision-04-clip) | CLIP 사진-글 유사도, 제로샷, 글로 사진 찾기, 개수·좌우·글자 한계 | CPU |
+| [생성형 AI 뚜껑 열기 ① - AI는 그림을 그리기 위해 먼저 그림을 망가뜨린다](https://dongseodong.tistory.com/175) | [ai/generative-01-diffusion](ai/generative-01-diffusion) | 낙서로 확산 모델 학습, 나눠 지우는 횟수, 망가뜨린 사진 되돌리기, 외운 그림 찾기 | CPU, 맥 미니 |
+| 생성형 AI 뚜껑 열기 ② - AI는 사실 픽셀에 그림을 그리지 않는다? (발행 예정) | [ai/generative-02-latent](ai/generative-02-latent) | 사진 압축·복원과 작은 한글, JPEG 비교, 잠재 숫자 섞기, 낙서 VAE와 잠재 확산 | CPU, Diffusers |
 | [AI 모델 성능 지표 정리 - 정확도 90%인데 쓸모없는 모델이 있습니다](https://dongseodong.tistory.com/158) | [ai/model-metrics](ai/model-metrics) | 정확도의 함정, ROC-AUC, 과적합, 데이터 누수, 과신과 보정, 검색 지표, 문항 수와 신뢰구간 | CPU |
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
 | AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까? (발행 예정) | [ai/steering-02](ai/steering-02) | 활성화 스티어링으로 김치찌개·아첨 방향 더하기, 무작위 방향 비교, 말투까지 바뀌는 부작용 | CPU, Transformers |
-| 생성형 AI 뚜껑 열기 ② - AI는 사실 픽셀에 그림을 그리지 않는다? (발행 예정) | [ai/generative-02-latent](ai/generative-02-latent) | 사진 압축·복원과 작은 한글, JPEG 비교, 잠재 숫자 섞기, 낙서 VAE와 잠재 확산 | CPU, Diffusers |
+| AI의 뇌를 해부하다 ③ - 숫자만 가르쳤는데 다른 AI의 성격을 닮아버렸다 (발행 예정) | [ai/subliminal-03](ai/subliminal-03) | 노이즈만 보고 숫자 읽기 배우기, 틀린 버릇이 옮는지, 부엉이 취향이 옮는지 | CPU, Transformers |
 | AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI (발행 예정) | [ai/lab-01-tiny-cnn](ai/lab-01-tiny-cnn) | NumPy로 짠 CNN, 픽셀 섞기, 무작위 필터, 그림 옮기기, 학습 자료의 양 | CPU |
+| AI 실험실 ② - 같은 LLM인데 PDF 읽는 방식을 바꿨더니 정확도가 달라졌다 (발행 예정) | [ai/lab-02-pdf-benchmark](ai/lab-02-pdf-benchmark) | 글자 추출·간격 맞춤·마크다운·OCR·사진 비교, 빈칸과 합친 칸, 비슷한 낱말 혼동 | Ollama |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | AI Agent 뚜껑 열기 ② - AI는 어떻게 마우스를 움직일까? (발행 예정) | [ai/agent-02-click](ai/agent-02-click) | 버튼 크기별 클릭, 좌표·번호표·화면 구조, 예약 끝까지 하기, 늦게 뜬 공지 | Ollama, Playwright |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
@@ -43,6 +46,7 @@
 | [양자내성암호(PQC)란? 격자 암호 원리와 NIST 전환 일정](https://dongseodong.tistory.com/123) | [cs/post-quantum-crypto](cs/post-quantum-crypto) | LWE 장난감 암호, ML-KEM-768·ML-DSA-65 | CPU |
 | [카프카(Kafka)란? RabbitMQ·Redis와 직접 비교 - 분산 시스템 해부하기 0편](https://dongseodong.tistory.com/162) | [cs/kafka-flow](cs/kafka-flow) | 순서, 컨슈머 늘리기, 늦게 온 구독자, 컨슈머·브로커 강제 종료. [눌러 보는 화면](https://devseodong.github.io/blog-labs/cs/kafka-flow/) | Docker |
 | [쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까? (발행 예정) | [cs/k8s-01-memory](cs/k8s-01-memory) | 메모리 부족 때 종료되는 프로그램, ulimit·종료 점수·감시 프로그램·cgroup 비교 | 리눅스 가상 서버 |
+| [쿠버네티스 뚜껑 열기 02] 가상머신이 있는데 왜 Docker가 등장했을까? (발행 예정) | [cs/k8s-02-vm-container](cs/k8s-02-vm-container) | 가상머신과 컨테이너의 커널·메모리 비교, 이미지 층, 커널이 멈출 때 | Docker가 있는 리눅스 |
 
 ## 실행 환경
 
