@@ -26,6 +26,7 @@
 | [AI 텍스트 워터마크 - textGrain으로 본 원리와 한계](https://dongseodong.tistory.com/128) | [ai/text-watermark](ai/text-watermark) | 길이·엔트로피·편집에 따른 검출률, 키를 아는 사람 | CPU |
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
 | AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까? (발행 예정) | [ai/steering-02](ai/steering-02) | 활성화 스티어링으로 김치찌개·아첨 방향 더하기, 무작위 방향 비교, 말투까지 바뀌는 부작용 | CPU, Transformers |
+| 생성형 AI 뚜껑 열기 ② - AI는 사실 픽셀에 그림을 그리지 않는다? (발행 예정) | [ai/generative-02-latent](ai/generative-02-latent) | 사진 압축·복원과 작은 한글, JPEG 비교, 잠재 숫자 섞기, 낙서 VAE와 잠재 확산 | CPU, Diffusers |
 | AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI (발행 예정) | [ai/lab-01-tiny-cnn](ai/lab-01-tiny-cnn) | NumPy로 짠 CNN, 픽셀 섞기, 무작위 필터, 그림 옮기기, 학습 자료의 양 | CPU |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | AI Agent 뚜껑 열기 ② - AI는 어떻게 마우스를 움직일까? (발행 예정) | [ai/agent-02-click](ai/agent-02-click) | 버튼 크기별 클릭, 좌표·번호표·화면 구조, 예약 끝까지 하기, 늦게 뜬 공지 | Ollama, Playwright |

@@ -1,0 +1,7 @@
+cat.npy
+others.npz
+models/
+out/
+doodle.npz
+images/
+__pycache__/

@@ -1,0 +1,13 @@
+{
+ "threads": 4,
+ "pixel": {
+  "params": 2046497,
+  "train_ms": 398.3,
+  "draw100_sec": 9.32
+ },
+ "latent": {
+  "params": 2335808,
+  "train_ms": 13.7,
+  "draw100_sec": 0.23
+ }
+}
