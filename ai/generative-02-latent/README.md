@@ -42,7 +42,7 @@ python 04_sd_generate.py          # 처음 실행할 때 약 2GB를 내려받습
 - 낙서를 되돌렸을 때의 차이(0~255 기준 RMSE): 숫자 64개 37.4, 16개 52.3, 4개 64.5
 - 무작위 숫자 16개를 디코더에 넣어 고양이로 판정된 비율: 오토인코더 76%, VAE 83%
 - 숫자 64개 위의 확산: 확산 없이 71.5%, 50번 지운 뒤 86.5% (사람 낙서 82.5%)
-- 낙서 100장 그리기: 픽셀 모델 9.32초, 잠재 숫자 모델 0.23초. 두 모델은 구조가 다르므로 숫자 개수만의 효과는 아닙니다.
+- 낙서 100장 그리기(다섯 번 재서 가운데 값): 픽셀 모델 6.18초, 잠재 숫자 모델 0.087초. 두 모델은 구조가 다르므로 숫자 개수만의 효과는 아닙니다.
 - Stable Diffusion 1.5: 노이즈를 한 번 지우는 데 약 19초, 디코더 9초
 
 낙서는 [Quick, Draw!](https://github.com/googlecreativelab/quickdraw-dataset)(CC BY 4.0), 사진은 scikit-image 예제입니다. VAE는 [stabilityai/sd-vae-ft-mse](https://huggingface.co/stabilityai/sd-vae-ft-mse), 그림 생성은 [stable-diffusion-v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5)를 썼습니다.

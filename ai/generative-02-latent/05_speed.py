@@ -29,6 +29,13 @@ def draw_time(net, shape, dec=None):
 
 
 px, lt, ae = UNet(), Denoiser(64), AE(64)
-R["pixel"] = {"params": sum(p.numel() for p in px.parameters()), "train_ms": round(step_time(px, (64, 1, 32, 32)) * 1000, 1), "draw100_sec": round(draw_time(px, (100, 1, 32, 32)), 2)}
-R["latent"] = {"params": sum(p.numel() for p in lt.parameters()), "train_ms": round(step_time(lt, (64, 64)) * 1000, 1), "draw100_sec": round(draw_time(lt, (100, 64), ae.decode), 2)}
+R["pixel"] = {"params": sum(p.numel() for p in px.parameters()), "train_ms": [], "draw100_sec": []}
+R["latent"] = {"params": sum(p.numel() for p in lt.parameters()), "train_ms": [], "draw100_sec": []}
+for _ in range(5):                                # 잴 때마다 달라지므로 다섯 번 재고 가운데 값을 씁니다
+    R["pixel"]["train_ms"].append(round(step_time(px, (64, 1, 32, 32)) * 1000, 1))
+    R["latent"]["train_ms"].append(round(step_time(lt, (64, 64)) * 1000, 1))
+    R["pixel"]["draw100_sec"].append(round(draw_time(px, (100, 1, 32, 32)), 2))
+    R["latent"]["draw100_sec"].append(round(draw_time(lt, (100, 64), ae.decode), 3))
+for m in ("pixel", "latent"):
+    for k in ("train_ms", "draw100_sec"): R[m][k + "_median"] = sorted(R[m][k])[2]
 json.dump(R, open("results/speed.json", "w"), indent=1); print(R)

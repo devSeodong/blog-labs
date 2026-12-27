@@ -2,12 +2,40 @@
  "threads": 4,
  "pixel": {
   "params": 2046497,
-  "train_ms": 398.3,
-  "draw100_sec": 9.32
+  "train_ms": [
+   236.5,
+   254.6,
+   256.3,
+   269.5,
+   240.6
+  ],
+  "draw100_sec": [
+   6.88,
+   6.11,
+   7.11,
+   5.61,
+   6.18
+  ],
+  "train_ms_median": 254.6,
+  "draw100_sec_median": 6.18
  },
  "latent": {
   "params": 2335808,
-  "train_ms": 13.7,
-  "draw100_sec": 0.23
+  "train_ms": [
+   6.7,
+   6.9,
+   6.3,
+   6.4,
+   6.6
+  ],
+  "draw100_sec": [
+   0.1,
+   0.087,
+   0.096,
+   0.082,
+   0.086
+  ],
+  "train_ms_median": 6.6,
+  "draw100_sec_median": 0.087
  }
 }
