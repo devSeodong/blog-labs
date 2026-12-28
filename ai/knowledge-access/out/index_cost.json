@@ -1,0 +1,115 @@
+{
+ "vector": {
+  "sec": 4.72,
+  "llm": null,
+  "bytes": 352256
+ },
+ "sql": {
+  "sec": 0.01,
+  "llm": null
+ },
+ "raptor": {
+  "sec": 381.87,
+  "llm": {
+   "calls": 18,
+   "tok_in": 8049,
+   "tok_cached": 0,
+   "tok_out": 2215,
+   "first_s": 354.37,
+   "total_s": 376.25
+  },
+  "nodes": 18
+ },
+ "graph_extract_1": {
+  "sec": 617.28,
+  "llm": {
+   "calls": 56,
+   "tok_in": 10060,
+   "tok_cached": 0,
+   "tok_out": 3623,
+   "first_s": 608.89,
+   "total_s": 616.01
+  },
+  "triples": 59,
+  "supply_found": 10,
+  "supply_gold": 20,
+  "wrong": [
+   [
+    "타래배터리",
+    "변전소"
+   ],
+   [
+    "가람칩",
+    "마루장비"
+   ],
+   [
+    "도담모터스",
+    "타래배터리"
+   ],
+   [
+    "타래배터리",
+    "아라소재"
+   ],
+   [
+    "라온로직",
+    "바른정밀"
+   ],
+   [
+    "별하소프트",
+    "하늘클라우드"
+   ],
+   [
+    "미르모빌리티",
+    "다솔반도체"
+   ],
+   [
+    "다솔반도체",
+    "자온웨이퍼"
+   ],
+   [
+    "마루장비",
+    "아라소재"
+   ],
+   [
+    "하늘클라우드",
+    "누리메모리"
+   ]
+  ]
+ },
+ "graph_extract_2": {
+  "sec": 335.82,
+  "llm": {
+   "calls": 56,
+   "tok_in": 12076,
+   "tok_cached": 0,
+   "tok_out": 1542,
+   "first_s": 334.29,
+   "total_s": 335.57
+  },
+  "triples": 60,
+  "supply_found": 19,
+  "supply_gold": 20,
+  "wrong": [
+   [
+    "파란셀",
+    "파란셀"
+   ]
+  ]
+ },
+ "graph_summary": {
+  "sec": 107.74,
+  "llm": {
+   "calls": 7,
+   "tok_in": 1659,
+   "tok_cached": 0,
+   "tok_out": 756,
+   "first_s": 101.63,
+   "total_s": 106.76
+  },
+  "communities": 7
+ },
+ "cypher_load": {
+  "sec": 0.09,
+  "llm": null
+ }
+}
