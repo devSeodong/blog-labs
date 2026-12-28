@@ -19,3 +19,4 @@ ai/generative-01-diffusion/out/
 doodle_images.npz
 others.npz
 online-retail-dataset.csv
+ai/looped-transformer/shakespeare.txt
