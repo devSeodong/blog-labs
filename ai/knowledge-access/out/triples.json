@@ -1,0 +1,422 @@
+[
+ {
+  "source": "하람가스",
+  "type": "공장",
+  "target": "누리메모리",
+  "detail": "전용 저장 시설",
+  "doc": "N04"
+ },
+ {
+  "source": "온새미데이터",
+  "type": "제품",
+  "target": "가람칩",
+  "detail": "서버용 칩 교체",
+  "doc": "N13"
+ },
+ {
+  "source": "도담모터스",
+  "type": "연구협력",
+  "target": "타래배터리",
+  "detail": "배터리 상태 살피는 프로그램",
+  "doc": "N15"
+ },
+ {
+  "source": "아라소재",
+  "type": "공장",
+  "target": "배터리 소재 사업",
+  "detail": "사업 확대",
+  "doc": "N17"
+ },
+ {
+  "source": "새론테크",
+  "type": "공장",
+  "target": "증설 연기",
+  "detail": "숙련 기술자 채용 불가",
+  "doc": "N21"
+ },
+ {
+  "source": "가람칩",
+  "type": "어려움",
+  "target": "야간 라인 일부 정지",
+  "detail": "여름철 전력 사용 제한 조치",
+  "doc": "N22"
+ },
+ {
+  "source": "파란셀",
+  "type": "어려움",
+  "target": "배터리 선적",
+  "detail": "항만 붕괴로 인한 2 주 지연",
+  "doc": "N23"
+ },
+ {
+  "source": "자온웨이퍼",
+  "type": "어려움",
+  "target": "가뭄",
+  "detail": "공업용수 배정량 감소로 세정 공정 30% 축소",
+  "doc": "N24"
+ },
+ {
+  "source": "라온로직",
+  "type": "어려움",
+  "target": "설계 인력 이탈",
+  "detail": "설계 인력 40 여 명이 한꺼번에 회사를 옮김",
+  "doc": "N25"
+ },
+ {
+  "source": "라온로직",
+  "type": "어려움",
+  "target": "신제품 출시 일정",
+  "detail": "한 분기 뒤로 밀림",
+  "doc": "N25"
+ },
+ {
+  "source": "도담모터스",
+  "type": "어려움",
+  "target": "수출 차량",
+  "detail": "운송선 부족으로 항구에 대기",
+  "doc": "N27"
+ },
+ {
+  "source": "차오름화학",
+  "type": "어려움",
+  "target": "하천수 취수 제한",
+  "detail": "공업용수 사용 제한으로 인해 약품 생산 감소",
+  "doc": "N28"
+ },
+ {
+  "source": "누리메모리",
+  "type": "공장",
+  "target": "원주",
+  "detail": "메모리 공장",
+  "doc": "N29"
+ },
+ {
+  "source": "아라소재",
+  "type": "공장",
+  "target": "전북 군산",
+  "detail": "군산 공장 착공",
+  "doc": "N30"
+ },
+ {
+  "source": "마루장비",
+  "type": "공장",
+  "target": "김천",
+  "detail": "두 번째 공장 세움",
+  "doc": "N31"
+ },
+ {
+  "source": "도담모터스",
+  "type": "공장",
+  "target": "전남 나주",
+  "detail": "전기차 공장",
+  "doc": "N32"
+ },
+ {
+  "source": "별하소프트",
+  "type": "해외진출",
+  "target": "베트남 하노이",
+  "detail": "지사 설립",
+  "doc": "N33"
+ },
+ {
+  "source": "미르모빌리티",
+  "type": "해외진출",
+  "target": "인도",
+  "detail": "소형 전기차 판매",
+  "doc": "N34"
+ },
+ {
+  "source": "바른정밀",
+  "type": "해외진출",
+  "target": "멕시코",
+  "detail": "서비스 센터 설립",
+  "doc": "N35"
+ },
+ {
+  "source": "타래배터리",
+  "type": "해외진출",
+  "target": "폴란드",
+  "detail": "법인 설립",
+  "doc": "N36"
+ },
+ {
+  "source": "하늘클라우드",
+  "type": "인수",
+  "target": "모아보안",
+  "detail": "",
+  "doc": "N37"
+ },
+ {
+  "source": "누리메모리",
+  "type": "인수",
+  "target": "솔빛설계",
+  "detail": "지분 전부",
+  "doc": "N38"
+ },
+ {
+  "source": "차오름화학",
+  "type": "인수",
+  "target": "두레정제",
+  "detail": "합병 완료",
+  "doc": "N39"
+ },
+ {
+  "source": "라온로직",
+  "type": "연구협력",
+  "target": "새길대학교",
+  "detail": "차량용 칩 연구실",
+  "doc": "N40"
+ },
+ {
+  "source": "온새미데이터",
+  "type": "연구협력",
+  "target": "푸른과학기술원",
+  "detail": "데이터 압축 기술",
+  "doc": "N41"
+ },
+ {
+  "source": "하람가스",
+  "type": "연구협력",
+  "target": "해오름연구소",
+  "detail": "가스 재활용 연구",
+  "doc": "N42"
+ },
+ {
+  "source": "누리메모리",
+  "type": "제품",
+  "target": "NM-H301",
+  "detail": "양산 시작",
+  "doc": "N43"
+ },
+ {
+  "source": "누리메모리",
+  "type": "제품",
+  "target": "NM-H310",
+  "detail": "회수",
+  "doc": "N44"
+ },
+ {
+  "source": "가람칩",
+  "type": "제품",
+  "target": "GC-7070",
+  "detail": "보급형 서버 칩",
+  "doc": "N45"
+ },
+ {
+  "source": "가람칩",
+  "type": "제품",
+  "target": "GC-7700",
+  "detail": "고성능 서버 칩",
+  "doc": "N46"
+ },
+ {
+  "source": "파란셀",
+  "type": "제품",
+  "target": "PC-25X",
+  "detail": "배터리",
+  "doc": "N47"
+ },
+ {
+  "source": "파란셀",
+  "type": "제품",
+  "target": "PC-52X",
+  "detail": "배터리 결함으로 인한 회수",
+  "doc": "N48"
+ },
+ {
+  "source": "바른정밀",
+  "type": "제품",
+  "target": "BR-900",
+  "detail": "20나노미터 크기 결함 검사 장비",
+  "doc": "N49"
+ },
+ {
+  "source": "바른정밀",
+  "type": "제품",
+  "target": "BR-900S",
+  "detail": "7나노미터 크기 결함 검사 장비",
+  "doc": "N49"
+ },
+ {
+  "source": "미르모빌리티",
+  "type": "제품",
+  "target": "MR-5",
+  "detail": "문 잠금 장치 문제",
+  "doc": "N50"
+ },
+ {
+  "source": "별하소프트",
+  "type": "기타",
+  "target": "어린이집",
+  "detail": "사내 어린이집 개원 (본사 1 층, 정원 40 명)",
+  "doc": "N51"
+ },
+ {
+  "source": "온새미데이터",
+  "type": "제품",
+  "target": "업무 시간 외 메시지 금지",
+  "detail": "저녁 7시부터 아침 8시까지 업무 메시지 발송 불가 (급한 장애는 예외)",
+  "doc": "N52"
+ },
+ {
+  "source": "바른정밀",
+  "type": "공장",
+  "target": "바른정밀",
+  "detail": "퇴직한 직원들을 초대하는 장소",
+  "doc": "N55"
+ },
+ {
+  "source": "하람가스",
+  "type": "연구협력",
+  "target": "소방서",
+  "detail": "가스 누출 대비 훈련",
+  "doc": "N56"
+ },
+ {
+  "source": "자온웨이퍼",
+  "type": "공급",
+  "target": "가람칩",
+  "detail": "300mm 실리콘 웨이퍼",
+  "doc": "N01"
+ },
+ {
+  "source": "자온웨이퍼",
+  "type": "공급",
+  "target": "다솔반도체",
+  "detail": "실리콘 웨이퍼",
+  "doc": "N02"
+ },
+ {
+  "source": "차오름화학",
+  "type": "공급",
+  "target": "자온웨이퍼",
+  "detail": "연마액",
+  "doc": "N03"
+ },
+ {
+  "source": "하람가스",
+  "type": "공급",
+  "target": "누리메모리",
+  "detail": "특수가스",
+  "doc": "N04"
+ },
+ {
+  "source": "하람가스",
+  "type": "공급",
+  "target": "차오름화학",
+  "detail": "원료가스",
+  "doc": "N05"
+ },
+ {
+  "source": "아라소재",
+  "type": "공급",
+  "target": "마루장비",
+  "detail": "세라믹 부품",
+  "doc": "N06"
+ },
+ {
+  "source": "마루장비",
+  "type": "공급",
+  "target": "가람칩",
+  "detail": "식각 장비",
+  "doc": "N07"
+ },
+ {
+  "source": "마루장비",
+  "type": "공급",
+  "target": "누리메모리",
+  "detail": "식각 장비",
+  "doc": "N08"
+ },
+ {
+  "source": "바른정밀",
+  "type": "공급",
+  "target": "라온로직",
+  "detail": "검사 장비",
+  "doc": "N09"
+ },
+ {
+  "source": "새론테크",
+  "type": "공급",
+  "target": "누리메모리",
+  "detail": "본딩 장비",
+  "doc": "N10"
+ },
+ {
+  "source": "바른정밀",
+  "type": "공급",
+  "target": "새론테크",
+  "detail": "정밀 스테이지",
+  "doc": "N11"
+ },
+ {
+  "source": "누리메모리",
+  "type": "공급",
+  "target": "하늘클라우드",
+  "detail": "고대역폭 메모리",
+  "doc": "N12"
+ },
+ {
+  "source": "가람칩",
+  "type": "공급",
+  "target": "온새미데이터",
+  "detail": "서버용 칩",
+  "doc": "N13"
+ },
+ {
+  "source": "라온로직",
+  "type": "공급",
+  "target": "도담모터스",
+  "detail": "차량용 칩",
+  "doc": "N14"
+ },
+ {
+  "source": "타래배터리",
+  "type": "공급",
+  "target": "도담모터스",
+  "detail": "배터리",
+  "doc": "N15"
+ },
+ {
+  "source": "파란셀",
+  "type": "공급",
+  "target": "미르모빌리티",
+  "detail": "배터리",
+  "doc": "N16"
+ },
+ {
+  "source": "아라소재",
+  "type": "공급",
+  "target": "타래배터리",
+  "detail": "분리막",
+  "doc": "N17"
+ },
+ {
+  "source": "차오름화학",
+  "type": "공급",
+  "target": "파란셀",
+  "detail": "전해액",
+  "doc": "N18"
+ },
+ {
+  "source": "다솔반도체",
+  "type": "공급",
+  "target": "미르모빌리티",
+  "detail": "전력 반도체",
+  "doc": "N19"
+ },
+ {
+  "source": "파란셀",
+  "type": "공급",
+  "target": "파란셀",
+  "detail": "PC-25X 배터리",
+  "doc": "N47"
+ },
+ {
+  "source": "파란셀",
+  "type": "공급",
+  "target": "파란셀",
+  "detail": "PC-52X 배터리",
+  "doc": "N48"
+ }
+]

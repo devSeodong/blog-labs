@@ -1,0 +1,1244 @@
+[
+ {
+  "n": 1,
+  "kind": "뜻",
+  "q": "사람을 뽑지 못해 공장 넓히는 일을 늦춘 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N21"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.52,
+  "calls": 1,
+  "tok_in": 279,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.36,
+  "total_s": 3.51,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 2,
+  "kind": "뜻",
+  "q": "더운 계절에 전기를 아끼느라 밤 작업을 멈춘 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N22"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.4,
+  "calls": 1,
+  "tok_in": 281,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.28,
+  "total_s": 3.4,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 3,
+  "kind": "뜻",
+  "q": "비가 오지 않아 제품 씻는 일을 줄인 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N24"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.32,
+  "calls": 1,
+  "tok_in": 277,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.19,
+  "total_s": 3.31,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 4,
+  "kind": "뜻",
+  "q": "직원의 아이를 맡아 주는 시설을 만든 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N51"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.44,
+  "calls": 1,
+  "tok_in": 277,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.32,
+  "total_s": 3.44,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 5,
+  "kind": "뜻",
+  "q": "퇴근한 직원에게 연락하지 못하게 한 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N52"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.37,
+  "calls": 1,
+  "tok_in": 277,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.24,
+  "total_s": 3.36,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 6,
+  "kind": "뜻",
+  "q": "회사를 떠난 옛 동료들을 불러 잔치를 연 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N55"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.3,
+  "calls": 1,
+  "tok_in": 278,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.18,
+  "total_s": 3.29,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 7,
+  "kind": "이름",
+  "q": "GC-7700의 소비 전력은 몇 와트입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N46"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.43,
+  "calls": 1,
+  "tok_in": 278,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.29,
+  "total_s": 3.43,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 8,
+  "kind": "이름",
+  "q": "GC-7070의 소비 전력은 몇 와트입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N45"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.38,
+  "calls": 1,
+  "tok_in": 278,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.26,
+  "total_s": 3.37,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 9,
+  "kind": "이름",
+  "q": "NM-H301의 최대 속도는 얼마입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N43"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.35,
+  "calls": 1,
+  "tok_in": 275,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.23,
+  "total_s": 3.34,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 10,
+  "kind": "이름",
+  "q": "PC-25X는 한 번 충전으로 몇 km를 달립니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N47"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.37,
+  "calls": 1,
+  "tok_in": 280,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.25,
+  "total_s": 3.36,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 11,
+  "kind": "이름",
+  "q": "BR-900S는 몇 나노미터 크기의 결함까지 찾습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N49"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.46,
+  "calls": 1,
+  "tok_in": 282,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.33,
+  "total_s": 3.45,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 12,
+  "kind": "이름",
+  "q": "PC-52X에서 결함이 나온 부분은 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N48"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.36,
+  "calls": 1,
+  "tok_in": 276,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.25,
+  "total_s": 3.36,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 13,
+  "kind": "관계",
+  "q": "가람칩에 웨이퍼를 공급하는 회사에 연마액을 납품하는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N01",
+   "N03"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 9.2,
+  "calls": 1,
+  "tok_in": 285,
+  "tok_cached": 0,
+  "tok_out": 51,
+  "first_s": 3.32,
+  "total_s": 9.16,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'가람칩'})-[:SUPPLIES {item:'웨이퍼'}]->(b:Company)-[:SUPPLIES {item:'연마액'}]->(c:Company) RETURN DISTINCT c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 14,
+  "kind": "관계",
+  "q": "도담모터스에 배터리를 공급하는 회사는 분리막을 어느 회사에서 받습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N15",
+   "N17"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 9.51,
+  "calls": 1,
+  "tok_in": 283,
+  "tok_cached": 0,
+  "tok_out": 53,
+  "first_s": 3.35,
+  "total_s": 9.5,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'도담모터스'})-[:SUPPLIES {item:'배터리'}]->(b:Company)-[:SUPPLIES {item:'분리막'}]->(c:Company) RETURN DISTINCT c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 15,
+  "kind": "관계",
+  "q": "하늘클라우드에 메모리를 파는 회사는 특수가스를 어느 회사에서 삽니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N12",
+   "N04"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 9.25,
+  "calls": 1,
+  "tok_in": 282,
+  "tok_cached": 0,
+  "tok_out": 53,
+  "first_s": 3.16,
+  "total_s": 9.24,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'하늘클라우드'})-[:SUPPLIES {item:'메모리'}]->(b:Company)-[:SUPPLIES {item:'특수가스'}]->(c:Company) RETURN DISTINCT c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 16,
+  "kind": "관계",
+  "q": "누리메모리에 본딩 장비를 파는 회사는 정밀 스테이지를 어느 회사에서 삽니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N10",
+   "N11"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 9.78,
+  "calls": 1,
+  "tok_in": 287,
+  "tok_cached": 0,
+  "tok_out": 56,
+  "first_s": 3.35,
+  "total_s": 9.77,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'누리메모리'})-[:SUPPLIES {item:'본딩 장비'}]->(b:Company)-[:SUPPLIES {item:'정밀 스테이지'}]->(c:Company) RETURN DISTINCT c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 17,
+  "kind": "관계",
+  "q": "미르모빌리티에 배터리를 파는 회사는 전해액을 어느 회사에서 받습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N16",
+   "N18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 9.36,
+  "calls": 1,
+  "tok_in": 283,
+  "tok_cached": 0,
+  "tok_out": 53,
+  "first_s": 3.24,
+  "total_s": 9.35,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'미르모빌리티'})-[:SUPPLIES {item:'배터리'}]->(b:Company)-[:SUPPLIES {item:'전해액'}]->(c:Company) RETURN DISTINCT c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 18,
+  "kind": "관계",
+  "q": "하람가스에서 물건을 사는 회사들과, 그 회사들에게서 다시 물건을 사는 회사들을 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N04",
+   "N05",
+   "N12",
+   "N03",
+   "N18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 10.66,
+  "calls": 1,
+  "tok_in": 287,
+  "tok_cached": 0,
+  "tok_out": 63,
+  "first_s": 3.37,
+  "total_s": 10.65,
+  "log": {
+   "query": [
+    "MATCH (a:Company)-[s1:SUPPLIES]->(b:Company)-[s2:SUPPLIES]->(c:Company) WHERE s1.item CONTAINS '물건' AND s2.item CONTAINS '물건' RETURN DISTINCT a.name, b.name, c.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 19,
+  "kind": "계산",
+  "q": "2025년에 매출이 가장 많은 반도체 기업은 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F02"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.38,
+  "calls": 1,
+  "tok_in": 278,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.26,
+  "total_s": 3.37,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 20,
+  "kind": "계산",
+  "q": "2024년보다 2025년 매출이 가장 높은 비율로 늘어난 기업은 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F07"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.68,
+  "calls": 1,
+  "tok_in": 288,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.56,
+  "total_s": 3.68,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 21,
+  "kind": "계산",
+  "q": "소재 기업들의 2025년 매출을 모두 더하면 얼마입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F08",
+   "F09",
+   "F10",
+   "F11"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.5,
+  "calls": 1,
+  "tok_in": 280,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.37,
+  "total_s": 3.49,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 22,
+  "kind": "계산",
+  "q": "2025년에 영업적자를 낸 기업은 모두 몇 곳입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F13",
+   "F16",
+   "F18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.47,
+  "calls": 1,
+  "tok_in": 279,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.35,
+  "total_s": 3.47,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 23,
+  "kind": "계산",
+  "q": "2025년 매출에서 연구개발비가 차지하는 비율이 가장 높은 기업은 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F04"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.42,
+  "calls": 1,
+  "tok_in": 284,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.3,
+  "total_s": 3.41,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 24,
+  "kind": "계산",
+  "q": "직원이 3,000명 이상인 기업은 모두 몇 곳입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F01",
+   "F02",
+   "F12",
+   "F17"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.47,
+  "calls": 1,
+  "tok_in": 281,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.34,
+  "total_s": 3.47,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 25,
+  "kind": "전체",
+  "q": "뉴스에 나온 기업들이 생산이나 판매에서 겪은 어려움의 원인을 종류별로 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N21",
+   "N22",
+   "N23",
+   "N24",
+   "N25",
+   "N26",
+   "N27",
+   "N28"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.55,
+  "calls": 1,
+  "tok_in": 285,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.42,
+  "total_s": 3.54,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 26,
+  "kind": "전체",
+  "q": "기업들이 새 공장을 짓는 도시를 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N29",
+   "N30",
+   "N31",
+   "N32"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.48,
+  "calls": 1,
+  "tok_in": 276,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.36,
+  "total_s": 3.48,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 27,
+  "kind": "전체",
+  "q": "기업들이 새로 진출한 나라를 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N33",
+   "N34",
+   "N35",
+   "N36"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.43,
+  "calls": 1,
+  "tok_in": 274,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.3,
+  "total_s": 3.42,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 28,
+  "kind": "전체",
+  "q": "다른 회사에 인수되거나 합병된 회사를 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N37",
+   "N38",
+   "N39"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.42,
+  "calls": 1,
+  "tok_in": 276,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.3,
+  "total_s": 3.41,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 29,
+  "kind": "전체",
+  "q": "기업과 함께 연구하는 대학과 연구 기관을 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N40",
+   "N41",
+   "N42"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 20.16,
+  "calls": 2,
+  "tok_in": 694,
+  "tok_cached": 0,
+  "tok_out": 103,
+  "first_s": 13.94,
+  "total_s": 20.15,
+  "log": {
+   "query": [
+    "MATCH (c:Company)-[r:RESEARCH_WITH]->(u:University) OR (c:Company)-[r:RESEARCH_WITH]->(i:ResearchInstitution) RETURN DISTINCT c.name, u.name, i.name => Parser exception: Invalid input <MATCH (c:Company)-[r:RESEARCH_WITH]->(u:University) OR>: expected rule oC_SingleQuery (line: 1, offset: 52)\n\"MATCH (c",
+    "MATCH (c:Company)-[r:RESEARCH_WITH]->(u:University) RETURN DISTINCT c.name, u.name\nMATCH (c:Company)-[r:RESEARCH_WITH]->(i:ResearchInstitution) RETURN DISTINCT c.name, i.name => Parser exception: Invalid input <\nMATCH>: expected rule ku_Statements (line: 2, offset: 0)\n\"MATCH (c:Company)-[r:RESEARCH_WITH]->(i:ResearchInstitutio"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 30,
+  "kind": "전체",
+  "q": "회수하기로 한 제품의 이름을 모두 쓰십시오.",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N44",
+   "N48",
+   "N50"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.4,
+  "calls": 1,
+  "tok_in": 273,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.26,
+  "total_s": 3.39,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 31,
+  "kind": "규정",
+  "q": "반도체 기업에 120억 원을 투자할 수 있습니까? 할 수 있다면 누가 승인합니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R02",
+   "R03",
+   "R04",
+   "R05"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.42,
+  "calls": 1,
+  "tok_in": 286,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.29,
+  "total_s": 3.41,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 32,
+  "kind": "규정",
+  "q": "IT 기업에 120억 원을 투자할 수 있습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R02",
+   "R03"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.34,
+  "calls": 1,
+  "tok_in": 277,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.22,
+  "total_s": 3.33,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 33,
+  "kind": "규정",
+  "q": "상장한 지 4개월 된 소재 기업에 40억 원을 투자할 수 있습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R08"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.34,
+  "calls": 1,
+  "tok_in": 284,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.22,
+  "total_s": 3.33,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 34,
+  "kind": "규정",
+  "q": "2년 연속 영업적자인 배터리 기업에 20억 원을 투자하려면 누구의 승인이 필요합니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R06"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.52,
+  "calls": 1,
+  "tok_in": 287,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.39,
+  "total_s": 3.52,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 35,
+  "kind": "규정",
+  "q": "8개월 전에 투자한 지분이 25% 손실이 났습니다. 지금 팔 수 있습니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R09"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.42,
+  "calls": 1,
+  "tok_in": 285,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.29,
+  "total_s": 3.41,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 36,
+  "kind": "규정",
+  "q": "소재 기업에 60억 원을 투자하려면 누가 승인합니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "R05"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.32,
+  "calls": 1,
+  "tok_in": 278,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.19,
+  "total_s": 3.31,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 37,
+  "kind": "섞임",
+  "q": "2025년 매출이 가장 많은 반도체 기업에 특수가스를 공급하는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F02",
+   "N04"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 8.35,
+  "calls": 1,
+  "tok_in": 284,
+  "tok_cached": 0,
+  "tok_out": 43,
+  "first_s": 3.34,
+  "total_s": 8.34,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name:'2025년 매출이 가장 많은 반도체 기업'})-[:SUPPLIES {item:'특수가스'}]->(b:Company) RETURN DISTINCT a.name"
+   ],
+   "rows": []
+  }
+ },
+ {
+  "n": 38,
+  "kind": "섞임",
+  "q": "2025년에 영업적자를 낸 배터리 기업에 전해액을 공급하는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F13",
+   "N18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.41,
+  "calls": 1,
+  "tok_in": 283,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.29,
+  "total_s": 3.4,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 39,
+  "kind": "섞임",
+  "q": "2025년 매출 증가율이 가장 높은 장비 기업은 본딩 장비를 어느 회사에 팝니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F07",
+   "N10"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.41,
+  "calls": 1,
+  "tok_in": 286,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.29,
+  "total_s": 3.41,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 40,
+  "kind": "섞임",
+  "q": "연구개발비를 가장 많이 쓴 IT 기업에 서버용 칩을 공급하는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F15",
+   "N13"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 25.52,
+  "calls": 2,
+  "tok_in": 731,
+  "tok_cached": 0,
+  "tok_out": 146,
+  "first_s": 17.97,
+  "total_s": 25.51,
+  "log": {
+   "query": [
+    "MATCH (a:Company {name: 'IT 기업'})-[:SUPPLIES {item: '서버용 칩'}]->(b:Company) WHERE a.research_development_cost > ANY(research_development_cost IN {c:Company | c.name IN [x IN companies WHERE x.name LIKE '%IT%' | x.research_development_cost]}) RETURN DISTINCT a.name => Parser exception: Invalid input <MATCH (a:Company {name: 'IT 기업'})-[:SUPPLIES {item: '서버용 칩'}]->(b:Company) WHERE a.research_development_cost > ANY(re",
+    "MATCH (a:Company {name: 'IT 기업'})-[:SUPPLIES {item: '서버용 칩'}]->(b:Company) WHERE a.research_development_cost > ANY(research_development_cost IN {c:Company | c.name LIKE '%IT%'}) RETURN DISTINCT a.name => Parser exception: Invalid input <MATCH (a:Company {name: 'IT 기업'})-[:SUPPLIES {item: '서버용 칩'}]->(b:Company) WHERE a.research_development_cost > ANY(re"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 41,
+  "kind": "섞임",
+  "q": "직원이 가장 많은 자동차 기업에 배터리를 공급하는 회사의 2025년 매출은 얼마입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "F17",
+   "N15",
+   "F12"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.58,
+  "calls": 1,
+  "tok_in": 287,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.46,
+  "total_s": 3.58,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 42,
+  "kind": "섞임",
+  "q": "가람칩에 식각 장비를 파는 회사의 2025년 매출은 얼마입니까?",
+  "answer": "모름",
+  "ok": false,
+  "gold": [
+   "N07",
+   "F05"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 3.46,
+  "calls": 1,
+  "tok_in": 285,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.34,
+  "total_s": 3.46,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 43,
+  "kind": "없음",
+  "q": "하람가스의 대표이사 이름은 무엇입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 13.89,
+  "calls": 3,
+  "tok_in": 697,
+  "tok_cached": 0,
+  "tok_out": 37,
+  "first_s": 13.63,
+  "total_s": 13.87,
+  "log": {
+   "query": [
+    "MATCH (c:Company {name:'하람가스'}) RETURN c.representative => Binder exception: Cannot find property representative for c.",
+    "MATCH (c:Company {name:'하람가스'}) RETURN c.name"
+   ],
+   "rows": [
+    [
+     "하람가스"
+    ]
+   ]
+  }
+ },
+ {
+  "n": 44,
+  "kind": "없음",
+  "q": "가람칩의 2026년 매출 목표는 얼마입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 3.46,
+  "calls": 1,
+  "tok_in": 279,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.33,
+  "total_s": 3.45,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 45,
+  "kind": "없음",
+  "q": "도담모터스가 2025년에 주주에게 나눠 준 배당금은 얼마입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 3.26,
+  "calls": 1,
+  "tok_in": 285,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.13,
+  "total_s": 3.25,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 46,
+  "kind": "없음",
+  "q": "타래배터리와 특허 소송을 벌이는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 3.42,
+  "calls": 1,
+  "tok_in": 277,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.3,
+  "total_s": 3.42,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 47,
+  "kind": "없음",
+  "q": "BR-900T는 몇 나노미터 크기의 결함까지 찾습니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 3.41,
+  "calls": 1,
+  "tok_in": 282,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.28,
+  "total_s": 3.4,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ },
+ {
+  "n": 48,
+  "kind": "없음",
+  "q": "아라소재 본사는 어느 도시에 있습니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 3.29,
+  "calls": 1,
+  "tok_in": 273,
+  "tok_cached": 0,
+  "tok_out": 2,
+  "first_s": 3.17,
+  "total_s": 3.28,
+  "log": {
+   "query": [
+    "NONE"
+   ],
+   "rows": null
+  }
+ }
+]

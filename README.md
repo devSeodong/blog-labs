@@ -39,6 +39,7 @@
 | [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다](https://dongseodong.tistory.com/172) | [ai/markdown-vs-html](ai/markdown-vs-html) | 같은 계획서의 형식별 토큰 수, 공식 예시 20개, 템플릿 입히기 | Node.js |
 | [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169) | [ai/phone-listening](ai/phone-listening) | 비슷한 고객의 구매 기록으로 추천하기, 추적 픽셀, 우연히 겹칠 확률 | CPU, Playwright |
 | [AI는 내 욕구를 맞힐까, 만들까? - 광고가 없어도 샀을 사람 찾기](https://dongseodong.tistory.com/177) | [ai/phone-listening-02-uplift](ai/phone-listening-02-uplift) | 메일이 없어도 샀을 사람 세기, 맞히는 AI와 바꾸는 AI의 상위 20% 비교, 부트스트랩 | CPU |
+| LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리 (발행 예정) | [ai/knowledge-access](ai/knowledge-access) | 같은 자료와 모델로 질문 48개를 열한 가지 방식으로 풀기: 유형별 정답 수, 시간, 준비 비용 | llama.cpp, numpy, networkx, kuzu |
 
 ### Computer Science
 

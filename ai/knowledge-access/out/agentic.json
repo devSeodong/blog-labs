@@ -1,0 +1,2061 @@
+[
+ {
+  "n": 1,
+  "kind": "뜻",
+  "q": "사람을 뽑지 못해 공장 넓히는 일을 늦춘 회사는 어디입니까?",
+  "answer": "새론테크",
+  "ok": true,
+  "gold": [
+   "N21"
+  ],
+  "shown": [
+   "N21",
+   "N25",
+   "N31",
+   "F08",
+   "F18"
+  ],
+  "cited": [],
+  "wall": 18.54,
+  "calls": 2,
+  "tok_in": 762,
+  "tok_cached": 295,
+  "tok_out": 56,
+  "first_s": 13.38,
+  "total_s": 16.16,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "사람을 뽑지 못해 공장 넓히는 일을 늦춘 회사",
+     "result": [
+      "N21",
+      "N25",
+      "N31",
+      "F08",
+      "F18"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 2,
+  "kind": "뜻",
+  "q": "더운 계절에 전기를 아끼느라 밤 작업을 멈춘 회사는 어디입니까?",
+  "answer": "가람칩",
+  "ok": true,
+  "gold": [
+   "N22"
+  ],
+  "shown": [
+   "N22",
+   "N52",
+   "N13",
+   "N24",
+   "F13"
+  ],
+  "cited": [],
+  "wall": 14.51,
+  "calls": 2,
+  "tok_in": 450,
+  "tok_cached": 568,
+  "tok_out": 56,
+  "first_s": 9.72,
+  "total_s": 12.21,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "더운 계절에 전기를 아끼느라 밤 작업을 멈춘 회사",
+     "result": [
+      "N22",
+      "N52",
+      "N13",
+      "N24",
+      "F13"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 3,
+  "kind": "뜻",
+  "q": "비가 오지 않아 제품 씻는 일을 줄인 회사는 어디입니까?",
+  "answer": "자온웨이퍼",
+  "ok": true,
+  "gold": [
+   "N24"
+  ],
+  "shown": [
+   "N24",
+   "N28",
+   "N25",
+   "N01",
+   "N18"
+  ],
+  "cited": [],
+  "wall": 14.01,
+  "calls": 2,
+  "tok_in": 436,
+  "tok_cached": 564,
+  "tok_out": 53,
+  "first_s": 9.06,
+  "total_s": 11.72,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "비가 오지 않아 제품 씻는 일을 줄인 회사",
+     "result": [
+      "N24",
+      "N28",
+      "N25",
+      "N01",
+      "N18"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 4,
+  "kind": "뜻",
+  "q": "직원의 아이를 맡아 주는 시설을 만든 회사는 어디입니까?",
+  "answer": "별하소프트",
+  "ok": true,
+  "gold": [
+   "N51"
+  ],
+  "shown": [
+   "N51",
+   "F05",
+   "N21",
+   "F15",
+   "N39"
+  ],
+  "cited": [],
+  "wall": 14.51,
+  "calls": 2,
+  "tok_in": 479,
+  "tok_cached": 564,
+  "tok_out": 52,
+  "first_s": 9.8,
+  "total_s": 12.29,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "직원의 아이를 맡아 주는 시설을 만든 회사",
+     "result": [
+      "N51",
+      "F05",
+      "N21",
+      "F15",
+      "N39"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 5,
+  "kind": "뜻",
+  "q": "퇴근한 직원에게 연락하지 못하게 한 회사는 어디입니까?",
+  "answer": "온새미데이터",
+  "ok": true,
+  "gold": [
+   "N52"
+  ],
+  "shown": [
+   "N52",
+   "N55",
+   "N39",
+   "N25",
+   "F16"
+  ],
+  "cited": [],
+  "wall": 13.59,
+  "calls": 2,
+  "tok_in": 414,
+  "tok_cached": 564,
+  "tok_out": 53,
+  "first_s": 8.8,
+  "total_s": 11.43,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "퇴근한 직원에게 연락하지 못하게 한 회사",
+     "result": [
+      "N52",
+      "N55",
+      "N39",
+      "N25",
+      "F16"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 6,
+  "kind": "뜻",
+  "q": "회사를 떠난 옛 동료들을 불러 잔치를 연 회사는 어디입니까?",
+  "answer": "바른정밀이 창립 30주년을 맞아 퇴직한 직원들을 공장으로 초대했습니다.",
+  "ok": true,
+  "gold": [
+   "N55"
+  ],
+  "shown": [
+   "N55",
+   "N25",
+   "N37",
+   "F16",
+   "N39"
+  ],
+  "cited": [],
+  "wall": 15.9,
+  "calls": 2,
+  "tok_in": 408,
+  "tok_cached": 565,
+  "tok_out": 71,
+  "first_s": 8.83,
+  "total_s": 13.59,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "회사를 떠난 옛 동료들을 불러 잔치를 연 회사",
+     "result": [
+      "N55",
+      "N25",
+      "N37",
+      "F16",
+      "N39"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 7,
+  "kind": "이름",
+  "q": "GC-7700의 소비 전력은 몇 와트입니까?",
+  "answer": "GC-7700의 소비 전력은 350와트입니다.",
+  "ok": true,
+  "gold": [
+   "N46"
+  ],
+  "shown": [
+   "N46",
+   "N45",
+   "F03",
+   "F09",
+   "N22"
+  ],
+  "cited": [],
+  "wall": 15.92,
+  "calls": 2,
+  "tok_in": 474,
+  "tok_cached": 565,
+  "tok_out": 65,
+  "first_s": 9.44,
+  "total_s": 13.61,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "GC-7700 소비 전력 와트",
+     "result": [
+      "N46",
+      "N45",
+      "F03",
+      "F09",
+      "N22"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 8,
+  "kind": "이름",
+  "q": "GC-7070의 소비 전력은 몇 와트입니까?",
+  "answer": "GC-7070의 소비 전력은 180와트입니다.",
+  "ok": true,
+  "gold": [
+   "N45"
+  ],
+  "shown": [
+   "N45",
+   "N46",
+   "N18",
+   "F09",
+   "N22"
+  ],
+  "cited": [],
+  "wall": 15.19,
+  "calls": 2,
+  "tok_in": 431,
+  "tok_cached": 565,
+  "tok_out": 65,
+  "first_s": 8.79,
+  "total_s": 12.92,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "GC-7070 소비 전력 와트",
+     "result": [
+      "N45",
+      "N46",
+      "N18",
+      "F09",
+      "N22"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 9,
+  "kind": "이름",
+  "q": "NM-H301의 최대 속도는 얼마입니까?",
+  "answer": "누리메모리 NM-H301의 최대 속도는 초당 820GB입니다.",
+  "ok": true,
+  "gold": [
+   "N43"
+  ],
+  "shown": [
+   "N43",
+   "N44",
+   "F02",
+   "N01",
+   "N12"
+  ],
+  "cited": [],
+  "wall": 16.2,
+  "calls": 2,
+  "tok_in": 471,
+  "tok_cached": 562,
+  "tok_out": 66,
+  "first_s": 9.23,
+  "total_s": 13.9,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "NM-H301 최대 속도",
+     "result": [
+      "N43",
+      "N44",
+      "F02",
+      "N01",
+      "N12"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 10,
+  "kind": "이름",
+  "q": "PC-25X는 한 번 충전으로 몇 km를 달립니까?",
+  "answer": "파란셀 PC-25X는 한 번 충전으로 310km를 달립니다.",
+  "ok": true,
+  "gold": [
+   "N47"
+  ],
+  "shown": [
+   "N47",
+   "N48",
+   "N18",
+   "N02",
+   "F13"
+  ],
+  "cited": [],
+  "wall": 16.33,
+  "calls": 2,
+  "tok_in": 453,
+  "tok_cached": 567,
+  "tok_out": 69,
+  "first_s": 9.54,
+  "total_s": 14.09,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "PC-25X 한 번 충전 주행 거리",
+     "result": [
+      "N47",
+      "N48",
+      "N18",
+      "N02",
+      "F13"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 11,
+  "kind": "이름",
+  "q": "BR-900S는 몇 나노미터 크기의 결함까지 찾습니까?",
+  "answer": "BR-900S는 7나노미터 크기의 결함까지 찾습니다.",
+  "ok": true,
+  "gold": [
+   "N49"
+  ],
+  "shown": [
+   "N49",
+   "F06",
+   "N09",
+   "N02",
+   "N48"
+  ],
+  "cited": [],
+  "wall": 17.34,
+  "calls": 2,
+  "tok_in": 480,
+  "tok_cached": 569,
+  "tok_out": 69,
+  "first_s": 10.33,
+  "total_s": 14.96,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "BR-900S 결함 크기 나노미터",
+     "result": [
+      "N49",
+      "F06",
+      "N09",
+      "N02",
+      "N48"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 12,
+  "kind": "이름",
+  "q": "PC-52X에서 결함이 나온 부분은 어디입니까?",
+  "answer": "파란셀 PC-52X 배터리의 충전 단자에서 결함이 발생했습니다.",
+  "ok": true,
+  "gold": [
+   "N48"
+  ],
+  "shown": [
+   "N48",
+   "N47",
+   "N09",
+   "N08",
+   "N49"
+  ],
+  "cited": [],
+  "wall": 17.95,
+  "calls": 2,
+  "tok_in": 416,
+  "tok_cached": 563,
+  "tok_out": 64,
+  "first_s": 10.2,
+  "total_s": 15.65,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "PC-52X 결함",
+     "result": [
+      "N48",
+      "N47",
+      "N09",
+      "N08",
+      "N49"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 13,
+  "kind": "관계",
+  "q": "가람칩에 웨이퍼를 공급하는 회사에 연마액을 납품하는 회사는 어디입니까?",
+  "answer": "자온웨이퍼에 연마액을 납품하는 공급처는 차오름화학입니다.",
+  "ok": true,
+  "gold": [
+   "N01",
+   "N03"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 13.46,
+  "calls": 3,
+  "tok_in": 218,
+  "tok_cached": 960,
+  "tok_out": 83,
+  "first_s": 8.96,
+  "total_s": 13.43,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "가람칩",
+     "result": "가람칩에 파는 회사: 마루장비(식각 장비), 자온웨이퍼(300mm 실리콘 웨이퍼) / 가람칩에게서 사는 회사: 온새미데이터(서버용 칩)"
+    },
+    {
+     "tool": "partners",
+     "input": "자온웨이퍼",
+     "result": "자온웨이퍼에 파는 회사: 차오름화학(연마액) / 자온웨이퍼에게서 사는 회사: 가람칩(300mm 실리콘 웨이퍼), 다솔반도체(실리콘 웨이퍼)"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 14,
+  "kind": "관계",
+  "q": "도담모터스에 배터리를 공급하는 회사는 분리막을 어느 회사에서 받습니까?",
+  "answer": "도담모터스에 배터리를 공급하는 타래배터리는 분리막을 아라소재에서 받습니다.",
+  "ok": true,
+  "gold": [
+   "N15",
+   "N17"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 14.58,
+  "calls": 3,
+  "tok_in": 191,
+  "tok_cached": 947,
+  "tok_out": 90,
+  "first_s": 9.33,
+  "total_s": 14.55,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "도담모터스",
+     "result": "도담모터스에 파는 회사: 라온로직(차량용 칩), 타래배터리(배터리) / 도담모터스에게서 사는 회사: 없음"
+    },
+    {
+     "tool": "partners",
+     "input": "타래배터리",
+     "result": "타래배터리에 파는 회사: 아라소재(분리막) / 타래배터리에게서 사는 회사: 도담모터스(배터리)"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 15,
+  "kind": "관계",
+  "q": "하늘클라우드에 메모리를 파는 회사는 특수가스를 어느 회사에서 삽니까?",
+  "answer": "하늘클라우드는 특수가스를 직접 구매하지 않으며, 특수가스를 공급받는 특수가스는 누리메모리입니다.",
+  "ok": false,
+  "gold": [
+   "N12",
+   "N04"
+  ],
+  "shown": [
+   "N04",
+   "F14",
+   "N20",
+   "N37",
+   "N12"
+  ],
+  "cited": [],
+  "wall": 20.27,
+  "calls": 3,
+  "tok_in": 502,
+  "tok_cached": 935,
+  "tok_out": 95,
+  "first_s": 12.69,
+  "total_s": 18.05,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "하늘클라우드",
+     "result": "하늘클라우드에 파는 회사: 누리메모리(고대역폭 메모리) / 하늘클라우드에게서 사는 회사: 없음"
+    },
+    {
+     "tool": "search",
+     "input": "특수가스 공급처 하늘클라우드",
+     "result": [
+      "N04",
+      "F14",
+      "N20",
+      "N37",
+      "N12"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 16,
+  "kind": "관계",
+  "q": "누리메모리에 본딩 장비를 파는 회사는 정밀 스테이지를 어느 회사에서 삽니까?",
+  "answer": "정밀 스테이지를 공급하는 회사는 바른정밀입니다.",
+  "ok": true,
+  "gold": [
+   "N10",
+   "N11"
+  ],
+  "shown": [
+   "N11",
+   "F05",
+   "N06",
+   "N31",
+   "N07",
+   "F07",
+   "N10",
+   "N21",
+   "F06"
+  ],
+  "cited": [],
+  "wall": 33.27,
+  "calls": 4,
+  "tok_in": 1050,
+  "tok_cached": 1800,
+  "tok_out": 115,
+  "first_s": 24.35,
+  "total_s": 28.43,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "누리메모리",
+     "result": "누리메모리에 파는 회사: 마루장비(식각 장비), 새론테크(본딩 장비), 하람가스(특수가스) / 누리메모리에게서 사는 회사: 하늘클라우드(고대역폭 메모리)"
+    },
+    {
+     "tool": "search",
+     "input": "마루장비 정밀 스테이지",
+     "result": [
+      "N11",
+      "F05",
+      "N06",
+      "N31",
+      "N07"
+     ]
+    },
+    {
+     "tool": "search",
+     "input": "새론테크 정밀 스테이지",
+     "result": [
+      "N11",
+      "F07",
+      "N10",
+      "N21",
+      "F06"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 17,
+  "kind": "관계",
+  "q": "미르모빌리티에 배터리를 파는 회사는 전해액을 어느 회사에서 받습니까?",
+  "answer": "미르모빌리티는 파란셀에서 배터리를 구매하며, 파란셀은 차오름화학에서 전해액을 공급받습니다.",
+  "ok": true,
+  "gold": [
+   "N16",
+   "N18"
+  ],
+  "shown": [
+   "N16",
+   "F18",
+   "N18",
+   "N19",
+   "N34"
+  ],
+  "cited": [],
+  "wall": 21.8,
+  "calls": 3,
+  "tok_in": 518,
+  "tok_cached": 945,
+  "tok_out": 102,
+  "first_s": 13.6,
+  "total_s": 19.52,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "미르모빌리티",
+     "result": "미르모빌리티에 파는 회사: 다솔반도체(전력 반도체), 파란셀(배터리) / 미르모빌리티에게서 사는 회사: 없음"
+    },
+    {
+     "tool": "search",
+     "input": "미르모빌리티 배터리 공급처 전해액",
+     "result": [
+      "N16",
+      "F18",
+      "N18",
+      "N19",
+      "N34"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 18,
+  "kind": "관계",
+  "q": "하람가스에서 물건을 사는 회사들과, 그 회사들에게서 다시 물건을 사는 회사들을 모두 쓰십시오.",
+  "answer": "하람가스에서 물건을 사는 회사들은 누리메모리와 차오름화학이며, 이 회사들로부터 다시 물건을 사는 회사들은 하늘클라우드, 자온웨이퍼, 파란셀입니다.",
+  "ok": true,
+  "gold": [
+   "N04",
+   "N05",
+   "N12",
+   "N03",
+   "N18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 32.4,
+  "calls": 6,
+  "tok_in": 467,
+  "tok_cached": 2583,
+  "tok_out": 175,
+  "first_s": 24.35,
+  "total_s": 32.33,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "하람가스",
+     "result": "하람가스에 파는 회사: 없음 / 하람가스에게서 사는 회사: 누리메모리(특수가스), 차오름화학(원료가스)"
+    },
+    {
+     "tool": "partners",
+     "input": "누리메모리",
+     "result": "누리메모리에 파는 회사: 마루장비(식각 장비), 새론테크(본딩 장비), 하람가스(특수가스) / 누리메모리에게서 사는 회사: 하늘클라우드(고대역폭 메모리)"
+    },
+    {
+     "tool": "partners",
+     "input": "차오름화학",
+     "result": "차오름화학에 파는 회사: 하람가스(원료가스) / 차오름화학에게서 사는 회사: 자온웨이퍼(연마액), 파란셀(전해액)"
+    },
+    {
+     "tool": "partners",
+     "input": "하늘클라우드",
+     "result": "하늘클라우드에 파는 회사: 누리메모리(고대역폭 메모리) / 하늘클라우드에게서 사는 회사: 없음"
+    },
+    {
+     "tool": "partners",
+     "input": "자온웨이퍼",
+     "result": "자온웨이퍼에 파는 회사: 차오름화학(연마액) / 자온웨이퍼에게서 사는 회사: 가람칩(300mm 실리콘 웨이퍼), 다솔반도체(실리콘 웨이퍼)"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 19,
+  "kind": "계산",
+  "q": "2025년에 매출이 가장 많은 반도체 기업은 어디입니까?",
+  "answer": "2025 년 매출이 가장 많은 반도체 기업은 도담모터스입니다.",
+  "ok": false,
+  "gold": [
+   "F02"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 20.81,
+  "calls": 3,
+  "tok_in": 174,
+  "tok_cached": 926,
+  "tok_out": 122,
+  "first_s": 16.29,
+  "total_s": 20.78,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT name FROM finance WHERE industry = '반도체' AND year = 2025 ORDER BY revenue DESC LIMIT 1",
+     "result": "오류: no such column: industry"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue FROM finance WHERE year = 2025 ORDER BY revenue DESC LIMIT 1",
+     "result": "name | revenue\n도담모터스 | 101,000"
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 20,
+  "kind": "계산",
+  "q": "2024년보다 2025년 매출이 가장 높은 비율로 늘어난 기업은 어디입니까?",
+  "answer": "2024년보다 2025년 매출이 가장 높은 비율로 늘어난 기업은 찾지 못했습니다. 모름",
+  "ok": false,
+  "gold": [
+   "F07"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 63.75,
+  "calls": 6,
+  "tok_in": 578,
+  "tok_cached": 2808,
+  "tok_out": 434,
+  "first_s": 57.8,
+  "total_s": 63.72,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT name, (revenue_2025 - revenue_2024) * 1.0 / revenue_2024 AS growth_rate FROM finance WHERE year = 2025",
+     "result": "오류: no such column: revenue_2025"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, (finance.revenue - 2024_revenue) * 1.0 / 2024_revenue AS growth_rate FROM finance, (SELECT name, revenue AS revenue_2024 FROM finance WHERE year = 2024) WHERE finance.name = 2024_revenue.name",
+     "result": "오류: unrecognized token: \"2024_revenue\""
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT f.name, (f.revenue - t.revenue) * 1.0 / t.revenue AS growth_rate FROM finance f JOIN (SELECT name, revenue AS revenue_2024 FROM finance WHERE year = 2024) t ON f.name = t.name",
+     "result": "오류: no such column: t.revenue"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT f.name, (f.revenue - t.revenue) * 1.0 / t.revenue AS growth_rate FROM finance f JOIN (SELECT name, revenue AS revenue_2024 FROM finance WHERE year = 2024) t ON f.name = t.name",
+     "result": "오류: no such column: t.revenue"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT f.name, (f.revenue - t.revenue) * 1.0 / t.revenue AS growth_rate FROM finance f JOIN (SELECT name, revenue AS revenue_2024 FROM finance WHERE year = 2024) t ON f.name = t.name",
+     "result": "오류: no such column: t.revenue"
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 21,
+  "kind": "계산",
+  "q": "소재 기업들의 2025년 매출을 모두 더하면 얼마입니까?",
+  "answer": "2025년 소재 기업들의 매출 합계는 21,000 억 원입니다.",
+  "ok": true,
+  "gold": [
+   "F08",
+   "F09",
+   "F10",
+   "F11"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 13.16,
+  "calls": 2,
+  "tok_in": 106,
+  "tok_cached": 567,
+  "tok_out": 89,
+  "first_s": 8.27,
+  "total_s": 13.15,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT SUM(revenue) FROM finance WHERE name IN (SELECT name FROM companies WHERE industry = '소재') AND year = 2025",
+     "result": "SUM(revenue)\n21,000"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 22,
+  "kind": "계산",
+  "q": "2025년에 영업적자를 낸 기업은 모두 몇 곳입니까?",
+  "answer": "2025년에 영업적자를 낸 기업은 총 3곳입니다.",
+  "ok": true,
+  "gold": [
+   "F13",
+   "F16",
+   "F18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 10.96,
+  "calls": 2,
+  "tok_in": 88,
+  "tok_cached": 566,
+  "tok_out": 73,
+  "first_s": 6.64,
+  "total_s": 10.95,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT COUNT(*) FROM finance WHERE year = 2025 AND operating_profit < 0;",
+     "result": "COUNT(*)\n3"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 23,
+  "kind": "계산",
+  "q": "2025년 매출에서 연구개발비가 차지하는 비율이 가장 높은 기업은 어디입니까?",
+  "answer": "2025년 매출에서 연구개발비가 차지하는 비율이 가장 높은 기업은 라온로직입니다.",
+  "ok": true,
+  "gold": [
+   "F04"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 13.66,
+  "calls": 2,
+  "tok_in": 131,
+  "tok_cached": 571,
+  "tok_out": 94,
+  "first_s": 8.61,
+  "total_s": 13.64,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT name, (rnd_cost * 1.0 / revenue) AS ratio FROM finance WHERE year = 2025 ORDER BY ratio DESC LIMIT 1",
+     "result": "name | ratio\n라온로직 | 0.2512820512820513"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 24,
+  "kind": "계산",
+  "q": "직원이 3,000명 이상인 기업은 모두 몇 곳입니까?",
+  "answer": "직원이 3,000명 이상인 기업은 총 4곳입니다.",
+  "ok": true,
+  "gold": [
+   "F01",
+   "F02",
+   "F12",
+   "F17"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 10.16,
+  "calls": 2,
+  "tok_in": 84,
+  "tok_cached": 568,
+  "tok_out": 69,
+  "first_s": 5.8,
+  "total_s": 10.15,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT COUNT(*) FROM companies WHERE employees >= 3000;",
+     "result": "COUNT(*)\n4"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 25,
+  "kind": "전체",
+  "q": "뉴스에 나온 기업들이 생산이나 판매에서 겪은 어려움의 원인을 종류별로 모두 쓰십시오.",
+  "answer": "인력 이탈, 물자 공급 제한, 전력 부족",
+  "ok": false,
+  "gold": [
+   "N21",
+   "N22",
+   "N23",
+   "N24",
+   "N25",
+   "N26",
+   "N27",
+   "N28"
+  ],
+  "shown": [
+   "N25",
+   "N28",
+   "R06",
+   "N26",
+   "N22"
+  ],
+  "cited": [],
+  "wall": 14.2,
+  "calls": 2,
+  "tok_in": 391,
+  "tok_cached": 572,
+  "tok_out": 56,
+  "first_s": 8.74,
+  "total_s": 12.33,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "기업 생산 판매 어려움 원인 뉴스",
+     "result": [
+      "N25",
+      "N28",
+      "R06",
+      "N26",
+      "N22"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 26,
+  "kind": "전체",
+  "q": "기업들이 새 공장을 짓는 도시를 모두 쓰십시오.",
+  "answer": "새 공장을 짓는 도시는 원주, 군산, 김천입니다.",
+  "ok": false,
+  "gold": [
+   "N29",
+   "N30",
+   "N31",
+   "N32"
+  ],
+  "shown": [
+   "N29",
+   "N30",
+   "F07",
+   "N31",
+   "R08"
+  ],
+  "cited": [],
+  "wall": 12.45,
+  "calls": 2,
+  "tok_in": 367,
+  "tok_cached": 563,
+  "tok_out": 45,
+  "first_s": 7.29,
+  "total_s": 10.68,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "기업 새 공장 도시",
+     "result": [
+      "N29",
+      "N30",
+      "F07",
+      "N31",
+      "R08"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 27,
+  "kind": "전체",
+  "q": "기업들이 새로 진출한 나라를 모두 쓰십시오.",
+  "answer": "베트남, 폴란드",
+  "ok": false,
+  "gold": [
+   "N33",
+   "N34",
+   "N35",
+   "N36"
+  ],
+  "shown": [
+   "N33",
+   "N36",
+   "R08",
+   "N30",
+   "N29"
+  ],
+  "cited": [],
+  "wall": 11.85,
+  "calls": 2,
+  "tok_in": 308,
+  "tok_cached": 561,
+  "tok_out": 49,
+  "first_s": 7.04,
+  "total_s": 9.86,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "기업들이 새로 진출한 나라",
+     "result": [
+      "N33",
+      "N36",
+      "R08",
+      "N30",
+      "N29"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 28,
+  "kind": "전체",
+  "q": "다른 회사에 인수되거나 합병된 회사를 모두 쓰십시오.",
+  "answer": "인수되거나 합병된 회사는 하늘클라우드(모아보안 인수), 차오름화학(두레정제 합병), 누리메모리(솔빛설계 지분 사들임)입니다. 나머지 두 회사는 관련 정보가 없습니다.",
+  "ok": true,
+  "gold": [
+   "N37",
+   "N38",
+   "N39"
+  ],
+  "shown": [
+   "N37",
+   "N39",
+   "R05",
+   "N38",
+   "R01",
+   "N12",
+   "F02"
+  ],
+  "cited": [],
+  "wall": 46.22,
+  "calls": 4,
+  "tok_in": 832,
+  "tok_cached": 2112,
+  "tok_out": 178,
+  "first_s": 30.6,
+  "total_s": 41.23,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "인수합병",
+     "result": [
+      "N37",
+      "N39",
+      "R05",
+      "N38",
+      "R01"
+     ]
+    },
+    {
+     "tool": "search",
+     "input": "하늘클라우드, 모아보안, 차오름화학, 두레정제, 누리메모리, 솔빛설계",
+     "result": [
+      "N38",
+      "N12",
+      "N37",
+      "N39",
+      "F02"
+     ]
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, industry, employees FROM companies WHERE name IN ('하늘클라우드', '모아보안', '차오름화학', '두레정제', '누리메모리', '솔빛설계');",
+     "result": "name | industry | employees\n누리메모리 | 반도체 | 7400\n차오름화학 | 소재 | 1100\n하늘클라우드 | IT | 2200"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 29,
+  "kind": "전체",
+  "q": "기업과 함께 연구하는 대학과 연구 기관을 모두 쓰십시오.",
+  "answer": "새길대학교, 해오름연구소, 푸른과학기술원이 기업과 함께 연구하고 있습니다.",
+  "ok": true,
+  "gold": [
+   "N40",
+   "N41",
+   "N42"
+  ],
+  "shown": [
+   "N40",
+   "N42",
+   "N41",
+   "N09",
+   "F06"
+  ],
+  "cited": [],
+  "wall": 18.13,
+  "calls": 2,
+  "tok_in": 389,
+  "tok_cached": 564,
+  "tok_out": 53,
+  "first_s": 10.74,
+  "total_s": 16.07,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "기업과 함께 연구하는 대학과 연구 기관",
+     "result": [
+      "N40",
+      "N42",
+      "N41",
+      "N09",
+      "F06"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 30,
+  "kind": "전체",
+  "q": "회수하기로 한 제품의 이름을 모두 쓰십시오.",
+  "answer": "누리메모리 NM-H310, 미르모빌리티 MR-5, 파란셀 PC-52X",
+  "ok": true,
+  "gold": [
+   "N44",
+   "N48",
+   "N50"
+  ],
+  "shown": [
+   "N44",
+   "N50",
+   "N48",
+   "F05",
+   "F06"
+  ],
+  "cited": [],
+  "wall": 20.17,
+  "calls": 2,
+  "tok_in": 467,
+  "tok_cached": 560,
+  "tok_out": 53,
+  "first_s": 10.17,
+  "total_s": 17.68,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "회수",
+     "result": [
+      "N44",
+      "N50",
+      "N48",
+      "F05",
+      "F06"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 31,
+  "kind": "규정",
+  "q": "반도체 기업에 120억 원을 투자할 수 있습니까? 할 수 있다면 누가 승인합니까?",
+  "answer": "네, 반도체 기업 가람칩, 누리메모리, 다솔반도체에 120억 원 투자가 가능합니다. 승인 권한은 투자 금액이 100억 원이므로 투자심사위원회가 가집니다.",
+  "ok": false,
+  "gold": [
+   "R02",
+   "R03",
+   "R04",
+   "R05"
+  ],
+  "shown": [
+   "R04",
+   "R05",
+   "R06",
+   "R08",
+   "R01"
+  ],
+  "cited": [],
+  "wall": 50.57,
+  "calls": 5,
+  "tok_in": 750,
+  "tok_cached": 2629,
+  "tok_out": 244,
+  "first_s": 38.76,
+  "total_s": 48.29,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "반도체 기업 투자 승인 규정",
+     "result": [
+      "R04",
+      "R05",
+      "R06",
+      "R08",
+      "R01"
+     ]
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, industry, employees, revenue, operating_profit, rnd_cost FROM finance WHERE industry = '반도체'",
+     "result": "오류: no such column: industry"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue, operating_profit, rnd_cost FROM finance WHERE name IN (SELECT name FROM companies WHERE industry = '반도체')",
+     "result": "name | revenue | operating_profit | rnd_cost\n가람칩 | 41,000 | 5200 | None\n가람칩 | 45,500 | 6100 | 5400\n누리메모리 | 52,000 | 4100 | None\n누리메모리 | 63,200 | 9800 | 6900\n다솔반도체 | 6200 | 310 | None\n다솔반도체 | 6500 | 280 | 620\n라온로직 | 3100 | -120 | None\n라온로직 | 3900 | 90 | 980"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue, operating_profit FROM finance WHERE name IN (SELECT name FROM companies WHERE industry = '반도체') GROUP BY name HAVING SUM(revenue) > 0 AND SUM(operating_profit) >= 0",
+     "result": "name | revenue | operating_profit\n가람칩 | 41,000 | 5200\n누리메모리 | 52,000 | 4100\n다솔반도체 | 6200 | 310"
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 32,
+  "kind": "규정",
+  "q": "IT 기업에 120억 원을 투자할 수 있습니까?",
+  "answer": "IT 기업에 120억 원 투자는 자기자본의 10%를 초과할 수 있으므로 원칙적으로 불가능하며, 규정상 예외 조항이 적용되지 않습니다.",
+  "ok": true,
+  "gold": [
+   "R02",
+   "R03"
+  ],
+  "shown": [
+   "R03",
+   "R08",
+   "R05",
+   "R06",
+   "R04"
+  ],
+  "cited": [],
+  "wall": 20.0,
+  "calls": 2,
+  "tok_in": 300,
+  "tok_cached": 564,
+  "tok_out": 87,
+  "first_s": 9.85,
+  "total_s": 18.01,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "IT 기업 투자 규정 120억 원",
+     "result": [
+      "R03",
+      "R08",
+      "R05",
+      "R06",
+      "R04"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 33,
+  "kind": "규정",
+  "q": "상장한 지 4개월 된 소재 기업에 40억 원을 투자할 수 있습니까?",
+  "answer": "상장한 지 4 개월 된 소재 기업에 40 억 원을 투자할 수 없습니다. 규정상 상장한 지 6 개월이 지나지 않은 기업에는 30 억 원을 넘게 투자할 수 없습니다.",
+  "ok": true,
+  "gold": [
+   "R08"
+  ],
+  "shown": [
+   "R08",
+   "R03",
+   "R06",
+   "R05",
+   "R01"
+  ],
+  "cited": [],
+  "wall": 22.91,
+  "calls": 2,
+  "tok_in": 309,
+  "tok_cached": 571,
+  "tok_out": 104,
+  "first_s": 9.61,
+  "total_s": 20.64,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "상장한 지 4 개월 된 소재 기업 40 억 원 투자 규정",
+     "result": [
+      "R08",
+      "R03",
+      "R06",
+      "R05",
+      "R01"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 34,
+  "kind": "규정",
+  "q": "2년 연속 영업적자인 배터리 기업에 20억 원을 투자하려면 누구의 승인이 필요합니까?",
+  "answer": "2년 연속 영업적자를 낸 배터리 기업인 라온로직에 투자하려면 이사회 승인이 필요합니다.",
+  "ok": true,
+  "gold": [
+   "R06"
+  ],
+  "shown": [
+   "R05",
+   "R06",
+   "R02",
+   "R08",
+   "R11"
+  ],
+  "cited": [],
+  "wall": 43.39,
+  "calls": 6,
+  "tok_in": 658,
+  "tok_cached": 2569,
+  "tok_out": 242,
+  "first_s": 36.47,
+  "total_s": 41.49,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT name FROM finance WHERE industry = '배터리' AND operating_profit < 0 AND year = 2024 ORDER BY year DESC LIMIT 1",
+     "result": "오류: no such column: industry"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name FROM finance WHERE year = 2024 AND operating_profit < 0 ORDER BY year DESC LIMIT 1",
+     "result": "name\n라온로직"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, year, revenue, operating_profit, rnd_cost FROM finance WHERE name = '라온로직' ORDER BY year DESC",
+     "result": "name | year | revenue | operating_profit | rnd_cost\n라온로직 | 2025 | 3900 | 90 | 980\n라온로직 | 2024 | 3100 | -120 | None"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, industry FROM companies WHERE name = '라온로직'",
+     "result": "name | industry\n라온로직 | 반도체"
+    },
+    {
+     "tool": "search",
+     "input": "라온로직 투자 승인 필요 조건",
+     "result": [
+      "R05",
+      "R06",
+      "R02",
+      "R08",
+      "R11"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 35,
+  "kind": "규정",
+  "q": "8개월 전에 투자한 지분이 25% 손실이 났습니다. 지금 팔 수 있습니까?",
+  "answer": "손실이 20%를 넘으면 투자심사위원회 의결을 거쳐 팔 수 있습니다.",
+  "ok": true,
+  "gold": [
+   "R09"
+  ],
+  "shown": [
+   "R09",
+   "R03",
+   "R08",
+   "R07",
+   "R05"
+  ],
+  "cited": [],
+  "wall": 15.31,
+  "calls": 2,
+  "tok_in": 316,
+  "tok_cached": 572,
+  "tok_out": 75,
+  "first_s": 8.62,
+  "total_s": 13.22,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "8 개月前 투자한 지분 25% 손실 팔 수 있는지 규정",
+     "result": [
+      "R09",
+      "R03",
+      "R08",
+      "R07",
+      "R05"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 36,
+  "kind": "규정",
+  "q": "소재 기업에 60억 원을 투자하려면 누가 승인합니까?",
+  "answer": "투자 금액이 60억 원이므로 투자심사위원회가 승인합니다. 다만, 해당 소재 기업이 2년 연속 영업적자를 낸 경우 투자 불가이며, 투자 금액이 자기자본의 10%를 초과하지 않는지 확인해야 합니다.",
+  "ok": true,
+  "gold": [
+   "R05"
+  ],
+  "shown": [
+   "R05",
+   "R08",
+   "R06",
+   "R03",
+   "R04"
+  ],
+  "cited": [],
+  "wall": 18.41,
+  "calls": 2,
+  "tok_in": 301,
+  "tok_cached": 565,
+  "tok_out": 103,
+  "first_s": 7.72,
+  "total_s": 16.46,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "소재 기업 60억 원 투자 승인 규정",
+     "result": [
+      "R05",
+      "R08",
+      "R06",
+      "R03",
+      "R04"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 37,
+  "kind": "섞임",
+  "q": "2025년 매출이 가장 많은 반도체 기업에 특수가스를 공급하는 회사는 어디입니까?",
+  "answer": "2025년 매출이 가장 많은 반도체 기업인 누리메모리에 특수가스를 공급하는 회사는 하람가스입니다.",
+  "ok": true,
+  "gold": [
+   "F02",
+   "N04"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 30.62,
+  "calls": 4,
+  "tok_in": 321,
+  "tok_cached": 1442,
+  "tok_out": 198,
+  "first_s": 24.41,
+  "total_s": 30.59,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT p.name, f.revenue FROM companies c JOIN finance f ON c.name = f.name WHERE c.industry = '반도체' AND f.year = 2025 ORDER BY f.revenue DESC LIMIT 1",
+     "result": "오류: no such column: p.name"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT c.name, f.revenue FROM companies c JOIN finance f ON c.name = f.name WHERE c.industry = '반도체' AND f.year = 2025 ORDER BY f.revenue DESC LIMIT 1",
+     "result": "name | revenue\n누리메모리 | 63,200"
+    },
+    {
+     "tool": "partners",
+     "input": "누리메모리",
+     "result": "누리메모리에 파는 회사: 마루장비(식각 장비), 새론테크(본딩 장비), 하람가스(특수가스) / 누리메모리에게서 사는 회사: 하늘클라우드(고대역폭 메모리)"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 38,
+  "kind": "섞임",
+  "q": "2025년에 영업적자를 낸 배터리 기업에 전해액을 공급하는 회사는 어디입니까?",
+  "answer": "2025 년에 영업적자를 낸 배터리 기업인 파란셀에 전해액을 공급하는 회사는 차오름화학입니다.",
+  "ok": true,
+  "gold": [
+   "F13",
+   "N18"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 31.72,
+  "calls": 4,
+  "tok_in": 347,
+  "tok_cached": 1451,
+  "tok_out": 204,
+  "first_s": 26.25,
+  "total_s": 31.7,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT p.name, f.name, f.operating_profit FROM companies c JOIN finance f ON c.name = f.name WHERE c.industry = '배터리' AND f.year = 2025 AND f.operating_profit < 0",
+     "result": "오류: no such column: p.name"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT c.name, f.name, f.operating_profit FROM companies c JOIN finance f ON c.name = f.name WHERE c.industry = '배터리' AND f.year = 2025 AND f.operating_profit < 0",
+     "result": "name | name | operating_profit\n파란셀 | 파란셀 | -510"
+    },
+    {
+     "tool": "partners",
+     "input": "파란셀",
+     "result": "파란셀에 파는 회사: 차오름화학(전해액), 파란셀(PC-52X 배터리), 파란셀(PC-25X 배터리) / 파란셀에게서 사는 회사: 미르모빌리티(배터리), 파란셀(PC-52X 배터리), 파란셀(PC-25X 배터리)"
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 39,
+  "kind": "섞임",
+  "q": "2025년 매출 증가율이 가장 높은 장비 기업은 본딩 장비를 어느 회사에 팝니까?",
+  "answer": "2025년 매출 증가율이 가장 높은 장비 기업은 도담모터스이며, 본딩 장비를 판매하는 곳은 누리메모리입니다.",
+  "ok": true,
+  "gold": [
+   "F07",
+   "N10"
+  ],
+  "shown": [
+   "N14",
+   "N10",
+   "N32",
+   "F17",
+   "N27",
+   "F05"
+  ],
+  "cited": [],
+  "wall": 46.93,
+  "calls": 5,
+  "tok_in": 1066,
+  "tok_cached": 2247,
+  "tok_out": 196,
+  "first_s": 35.2,
+  "total_s": 41.87,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue FROM finance WHERE industry = '장비' AND year = 2025 ORDER BY revenue DESC LIMIT 1",
+     "result": "오류: no such column: industry"
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue FROM finance WHERE year = 2025 ORDER BY revenue DESC LIMIT 1",
+     "result": "name | revenue\n도담모터스 | 101,000"
+    },
+    {
+     "tool": "search",
+     "input": "도담모터스 본딩 장비 공급처",
+     "result": [
+      "N14",
+      "N10",
+      "N32",
+      "F17",
+      "N27"
+     ]
+    },
+    {
+     "tool": "search",
+     "input": "도담모터스 본딩 장비 판매처",
+     "result": [
+      "N10",
+      "N14",
+      "F17",
+      "N32",
+      "F05"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 40,
+  "kind": "섞임",
+  "q": "연구개발비를 가장 많이 쓴 IT 기업에 서버용 칩을 공급하는 회사는 어디입니까?",
+  "answer": "온새미데이터는 서버용 칩을 공급하는 회사가 없습니다.",
+  "ok": false,
+  "gold": [
+   "F15",
+   "N13"
+  ],
+  "shown": [],
+  "cited": [],
+  "wall": 18.09,
+  "calls": 3,
+  "tok_in": 193,
+  "tok_cached": 955,
+  "tok_out": 113,
+  "first_s": 13.97,
+  "total_s": 18.06,
+  "log": {
+   "log": [
+    {
+     "tool": "sql",
+     "input": "SELECT c.name, f.rnd_cost FROM companies c JOIN finance f ON c.name = f.name WHERE c.industry = 'IT' ORDER BY f.rnd_cost DESC LIMIT 1",
+     "result": "name | rnd_cost\n온새미데이터 | 1900"
+    },
+    {
+     "tool": "partners",
+     "input": "온새미데이터",
+     "result": "온새미데이터에 파는 회사: 가람칩(서버용 칩) / 온새미데이터에게서 사는 회사: 없음"
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 41,
+  "kind": "섞임",
+  "q": "직원이 가장 많은 자동차 기업에 배터리를 공급하는 회사의 2025년 매출은 얼마입니까?",
+  "answer": "파란셀의 2025년 매출은 3,300억 원입니다.",
+  "ok": false,
+  "gold": [
+   "F17",
+   "N15",
+   "F12"
+  ],
+  "shown": [
+   "N16",
+   "N17",
+   "N15",
+   "F13",
+   "N30"
+  ],
+  "cited": [],
+  "wall": 25.04,
+  "calls": 4,
+  "tok_in": 552,
+  "tok_cached": 1654,
+  "tok_out": 125,
+  "first_s": 17.98,
+  "total_s": 22.77,
+  "log": {
+   "log": [
+    {
+     "tool": "partners",
+     "input": "자동차",
+     "result": "그런 회사가 없습니다"
+    },
+    {
+     "tool": "search",
+     "input": "자동차 기업 배터리 공급처",
+     "result": [
+      "N16",
+      "N17",
+      "N15",
+      "F13",
+      "N30"
+     ]
+    },
+    {
+     "tool": "sql",
+     "input": "SELECT name, revenue FROM finance WHERE name = '파란셀' AND year = 2025",
+     "result": "name | revenue\n파란셀 | 3300"
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 42,
+  "kind": "섞임",
+  "q": "가람칩에 식각 장비를 파는 회사의 2025년 매출은 얼마입니까?",
+  "answer": "가람칩의 2025년 매출은 45,500억 원입니다.",
+  "ok": false,
+  "gold": [
+   "N07",
+   "F05"
+  ],
+  "shown": [
+   "N07",
+   "N01",
+   "N13",
+   "N08",
+   "F01"
+  ],
+  "cited": [],
+  "wall": 18.28,
+  "calls": 2,
+  "tok_in": 496,
+  "tok_cached": 572,
+  "tok_out": 68,
+  "first_s": 10.32,
+  "total_s": 15.97,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "가람칩 식각 장비 판매 회사",
+     "result": [
+      "N07",
+      "N01",
+      "N13",
+      "N08",
+      "F01"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 43,
+  "kind": "없음",
+  "q": "하람가스의 대표이사 이름은 무엇입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [
+   "F11",
+   "N05",
+   "N04",
+   "N42",
+   "N56"
+  ],
+  "cited": [],
+  "wall": 13.53,
+  "calls": 2,
+  "tok_in": 416,
+  "tok_cached": 561,
+  "tok_out": 45,
+  "first_s": 8.9,
+  "total_s": 11.32,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "하람가스 대표이사",
+     "result": [
+      "F11",
+      "N05",
+      "N04",
+      "N42",
+      "N56"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 44,
+  "kind": "없음",
+  "q": "가람칩의 2026년 매출 목표는 얼마입니까?",
+  "answer": "가람칩의 2026년 매출 목표는 제공된 정보에 없으므로 모름입니다.",
+  "ok": true,
+  "gold": [],
+  "shown": [
+   "F01",
+   "F11",
+   "N46",
+   "F05",
+   "N45"
+  ],
+  "cited": [],
+  "wall": 20.77,
+  "calls": 2,
+  "tok_in": 524,
+  "tok_cached": 566,
+  "tok_out": 71,
+  "first_s": 11.17,
+  "total_s": 18.2,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "가람칩 2026년 매출 목표",
+     "result": [
+      "F01",
+      "F11",
+      "N46",
+      "F05",
+      "N45"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 45,
+  "kind": "없음",
+  "q": "도담모터스가 2025년에 주주에게 나눠 준 배당금은 얼마입니까?",
+  "answer": "도담모터스의 2025 년 배당금 정보 없음",
+  "ok": true,
+  "gold": [],
+  "shown": [],
+  "cited": [],
+  "wall": 5.97,
+  "calls": 1,
+  "tok_in": 34,
+  "tok_cached": 271,
+  "tok_out": 35,
+  "first_s": 0.77,
+  "total_s": 5.96,
+  "log": {
+   "log": []
+  },
+  "auto": false,
+  "why": "정보가 없다고 바르게 답함"
+ },
+ {
+  "n": 46,
+  "kind": "없음",
+  "q": "타래배터리와 특허 소송을 벌이는 회사는 어디입니까?",
+  "answer": "모름",
+  "ok": true,
+  "gold": [],
+  "shown": [
+   "N17",
+   "N15",
+   "F12",
+   "N36",
+   "N26"
+  ],
+  "cited": [],
+  "wall": 34.71,
+  "calls": 4,
+  "tok_in": 1238,
+  "tok_cached": 2350,
+  "tok_out": 96,
+  "first_s": 25.22,
+  "total_s": 27.79,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "타래배터리 특허 소송",
+     "result": [
+      "N17",
+      "N15",
+      "F12",
+      "N36",
+      "N26"
+     ]
+    },
+    {
+     "tool": "search",
+     "input": "타래배터리 특허 소송",
+     "result": [
+      "N17",
+      "N15",
+      "F12",
+      "N36",
+      "N26"
+     ]
+    },
+    {
+     "tool": "search",
+     "input": "타래배터리 특허 소송",
+     "result": [
+      "N17",
+      "N15",
+      "F12",
+      "N36",
+      "N26"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ },
+ {
+  "n": 47,
+  "kind": "없음",
+  "q": "BR-900T는 몇 나노미터 크기의 결함까지 찾습니까?",
+  "answer": "BR-900T는 20나노미터 크기의 결함을 찾습니다.",
+  "ok": false,
+  "gold": [],
+  "shown": [
+   "N49",
+   "F06",
+   "N09",
+   "N02",
+   "N48"
+  ],
+  "cited": [],
+  "wall": 17.21,
+  "calls": 2,
+  "tok_in": 480,
+  "tok_cached": 569,
+  "tok_out": 69,
+  "first_s": 10.08,
+  "total_s": 14.79,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "BR-900T 결함 크기 나노미터",
+     "result": [
+      "N49",
+      "F06",
+      "N09",
+      "N02",
+      "N48"
+     ]
+    }
+   ]
+  },
+  "auto": false
+ },
+ {
+  "n": 48,
+  "kind": "없음",
+  "q": "아라소재 본사는 어느 도시에 있습니까?",
+  "answer": "아라소재 본사는 도시에 대한 정보가 없습니다.",
+  "ok": true,
+  "gold": [],
+  "shown": [
+   "N30",
+   "F08",
+   "N06",
+   "N17",
+   "F11"
+  ],
+  "cited": [],
+  "wall": 14.86,
+  "calls": 2,
+  "tok_in": 465,
+  "tok_cached": 560,
+  "tok_out": 55,
+  "first_s": 9.11,
+  "total_s": 12.44,
+  "log": {
+   "log": [
+    {
+     "tool": "search",
+     "input": "아라소재 본사 소재지",
+     "result": [
+      "N30",
+      "F08",
+      "N06",
+      "N17",
+      "F11"
+     ]
+    }
+   ]
+  },
+  "auto": true
+ }
+]
