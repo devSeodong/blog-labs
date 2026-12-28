@@ -19,6 +19,7 @@ ai/generative-01-diffusion/out/
 doodle_images.npz
 others.npz
 online-retail-dataset.csv
+ai/looped-transformer/shakespeare.txt
 
 # knowledge-access: index.py가 다시 만드는 파일
 ai/knowledge-access/out/graph.kuzu
