@@ -37,6 +37,7 @@
 | [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
 | [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다](https://dongseodong.tistory.com/172) | [ai/markdown-vs-html](ai/markdown-vs-html) | 같은 계획서의 형식별 토큰 수, 공식 예시 20개, 템플릿 입히기 | Node.js |
 | [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169) | [ai/phone-listening](ai/phone-listening) | 비슷한 고객의 구매 기록으로 추천하기, 추적 픽셀, 우연히 겹칠 확률 | CPU, Playwright |
+| [AI는 내 욕구를 맞힐까, 만들까? - 광고가 없어도 샀을 사람 찾기](https://dongseodong.tistory.com/177) | [ai/phone-listening-02-uplift](ai/phone-listening-02-uplift) | 메일이 없어도 샀을 사람 세기, 맞히는 AI와 바꾸는 AI의 상위 20% 비교, 부트스트랩 | CPU |
 
 ### Computer Science
 
