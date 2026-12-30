@@ -1,6 +1,6 @@
 # LLM이 외부 지식을 가져오는 방식 비교: 검색, 그래프, SQL, 캐시, 에이전트
 
-원 글: LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리 (발행 예정)
+원 글: [LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리](https://dongseodong.tistory.com/188)
 
 같은 자료와 같은 모델로 질문 48개를 열한 가지 방식으로 풀게 했습니다. 순위를 매기려는 것이 아니라, 질문의 종류에 따라 어떤 방식이 맞고 틀리는지 보려는 실험입니다.
 
