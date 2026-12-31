@@ -16,8 +16,8 @@
 | [LLM 뚜껑 열기 ⑥ - 왜 어제 한 말을 기억 못할까?](https://dongseodong.tistory.com/131) | [ai/llm-06-memory](ai/llm-06-memory) | 무상태, 컨텍스트 창 넘침, 요약 메모 | Ollama |
 | [LLM 뚜껑 열기 ⑦ - AI에게 책 한 권을 읽히면 새로운 지식을 얻을까?](https://dongseodong.tistory.com/151) | [ai/llm-07-rag](ai/llm-07-rag) | 키워드 vs 임베딩 검색, RAG 전후, 청크 크기, 리랭킹, 틀린 자료 | Ollama |
 | [LLM 뚜껑 열기 ⑧ - 말만 하던 AI는 어떻게 행동하게 됐을까?](https://dongseodong.tistory.com/160) | [ai/llm-08-tools](ai/llm-08-tools) | 도구 호출 전후, 도구 이름·설명·개수, 오류 문구, 숨은 지시, MCP 서버와 호스트 | Ollama |
-| LLM 뚜껑 열기 ⑨ - AI는 어떻게 스스로 계획하고 수행할까? (발행 예정) | [ai/llm-09-agent](ai/llm-09-agent) | 심부름 길이별 성공, 계획과 생각 쓰기, 예상 밖의 오류, 멈추기, 돌아보기 | Ollama |
-| LLM 뚜껑 열기 ⑩ - 여러 AI에게 시키면 더 잘할까? (발행 예정) | [ai/llm-10-multi-agent](ai/llm-10-multi-agent) | 다수결과 토론, 나눠 맡기기, 말 전달, 틀린 답 따라가기, 팀 심부름 | Ollama |
+| [LLM 뚜껑 열기 ⑨ - AI는 어떻게 스스로 계획하고 수행할까?](https://dongseodong.tistory.com/185) | [ai/llm-09-agent](ai/llm-09-agent) | 심부름 길이별 성공, 계획과 생각 쓰기, 예상 밖의 오류, 멈추기, 돌아보기 | Ollama |
+| [LLM 뚜껑 열기 ⑩ - 여러 AI에게 시키면 더 잘할까?](https://dongseodong.tistory.com/186) | [ai/llm-10-multi-agent](ai/llm-10-multi-agent) | 다수결과 토론, 나눠 맡기기, 말 전달, 틀린 답 따라가기, 팀 심부름 | Ollama |
 | [Vision AI 뚜껑 열기 ① - AI에게 고양이는 고양이로 보이지 않는다](https://dongseodong.tistory.com/124) | [ai/vision-01-pixels](ai/vision-01-pixels) | 사진 = 숫자 배열, 텐서 변환, 1픽셀 이동의 숫자 차이 | CPU |
 | [Vision AI 뚜껑 열기 ② - 숫자끼리 빼봤더니 그림의 윤곽선이 나타났다](https://dongseodong.tistory.com/129) | [ai/vision-02-cnn](ai/vision-02-cnn) | 소벨 필터 직접 계산, VGG16 이동·뒤집기, MNIST 작은 CNN | CPU |
 | [Vision AI 뚜껑 열기 ③ - 그림도 문장처럼 토큰으로 쪼갤 수 있을까?](https://dongseodong.tistory.com/133) | [ai/vision-03-vit](ai/vision-03-vit) | NumPy로 짠 ViT-B/16, 어텐션, 조각 섞기와 위치 임베딩 | CPU |
@@ -35,11 +35,11 @@
 | AI Agent 뚜껑 열기 ② - AI는 어떻게 마우스를 움직일까? (발행 예정) | [ai/agent-02-click](ai/agent-02-click) | 버튼 크기별 클릭, 좌표·번호표·화면 구조, 예약 끝까지 하기, 늦게 뜬 공지 | Ollama, Playwright |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
 | [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
-| Looped Transformer 원리 - 같은 층을 세 번 돌리면 AI가 더 똑똑해질까? (발행 예정) | [ai/looped-transformer](ai/looped-transformer) | 한 바퀴에 한 단계씩 풀기, 배운 것보다 긴 문제, 외우는 양, 바퀴 수를 바꾼 언어모델 | CPU |
+| [Looped Transformer 원리 - 같은 층을 세 번 돌리면 AI가 더 똑똑해질까?](https://dongseodong.tistory.com/187) | [ai/looped-transformer](ai/looped-transformer) | 한 바퀴에 한 단계씩 풀기, 배운 것보다 긴 문제, 외우는 양, 바퀴 수를 바꾼 언어모델 | CPU |
 | [마크다운 시대는 정말 끝났을까? AI 결과물을 HTML로 받아 비교해 봤습니다](https://dongseodong.tistory.com/172) | [ai/markdown-vs-html](ai/markdown-vs-html) | 같은 계획서의 형식별 토큰 수, 공식 예시 20개, 템플릿 입히기 | Node.js |
 | [말만 했는데 광고가 뜨는 이유 - 스마트폰은 정말 듣고 있을까?](https://dongseodong.tistory.com/169) | [ai/phone-listening](ai/phone-listening) | 비슷한 고객의 구매 기록으로 추천하기, 추적 픽셀, 우연히 겹칠 확률 | CPU, Playwright |
 | [AI는 내 욕구를 맞힐까, 만들까? - 광고가 없어도 샀을 사람 찾기](https://dongseodong.tistory.com/177) | [ai/phone-listening-02-uplift](ai/phone-listening-02-uplift) | 메일이 없어도 샀을 사람 세기, 맞히는 AI와 바꾸는 AI의 상위 20% 비교, 부트스트랩 | CPU |
-| LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리 (발행 예정) | [ai/knowledge-access](ai/knowledge-access) | 같은 자료와 모델로 질문 48개를 열한 가지 방식으로 풀기: 유형별 정답 수, 시간, 준비 비용 | llama.cpp, numpy, networkx, kuzu |
+| [LLM은 외부 지식을 어떻게 가져올까 - RAG부터 GraphRAG, Text-to-SQL, CAG, Agentic RAG까지 총정리](https://dongseodong.tistory.com/188) | [ai/knowledge-access](ai/knowledge-access) | 같은 자료와 모델로 질문 48개를 열한 가지 방식으로 풀기: 유형별 정답 수, 시간, 준비 비용 | llama.cpp, numpy, networkx, kuzu |
 
 ### Computer Science
 
