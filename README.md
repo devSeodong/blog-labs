@@ -49,6 +49,7 @@
 | [양자내성암호(PQC)란? 격자 암호 원리와 NIST 전환 일정](https://dongseodong.tistory.com/123) | [cs/post-quantum-crypto](cs/post-quantum-crypto) | LWE 장난감 암호, ML-KEM-768·ML-DSA-65 | CPU |
 | [카프카(Kafka)란? RabbitMQ·Redis와 직접 비교 - 분산 시스템 해부하기 0편](https://dongseodong.tistory.com/162) | [cs/kafka-flow](cs/kafka-flow) | 순서, 컨슈머 늘리기, 늦게 온 구독자, 컨슈머·브로커 강제 종료. [눌러 보는 화면](https://devseodong.github.io/blog-labs/cs/kafka-flow/) | Docker |
 | [분산 시스템이란? 서버를 여러 대로 나누는 이유 \| 분산 시스템 해부하기 1편](https://dongseodong.tistory.com/182) | [cs/why-distributed](cs/why-distributed) | 서버 1~6대의 처리량, 같은 재고 한 줄의 병목, 주문 도중에 서버 끄기, 장바구니와 재고가 어긋나는 이유 | Docker |
+| 멱등성이란? 응답이 없을 때 두 번 결제하지 않는 법 \| 분산 시스템 해부하기 2편 (발행 예정) | [cs/retry-idempotency](cs/retry-idempotency) | 결제의 답만 끊기, 타임아웃별 이중 결제, 멱등 키의 동시 요청과 서버 종료, 재시도 폭주와 지터 | Docker |
 | [[쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까?](https://dongseodong.tistory.com/174) | [cs/k8s-01-memory](cs/k8s-01-memory) | 메모리 부족 때 종료되는 프로그램, ulimit·종료 점수·감시 프로그램·cgroup 비교 | 리눅스 가상 서버 |
 | [[쿠버네티스 뚜껑 열기 02] 가상머신이 있는데 왜 Docker가 등장했을까?](https://dongseodong.tistory.com/180) | [cs/k8s-02-vm-container](cs/k8s-02-vm-container) | 가상머신과 컨테이너의 커널·메모리 비교, 이미지 층, 커널이 멈출 때 | Docker가 있는 리눅스 |
 | [[CS 심화 B01] 컴퓨터가 만드는 무작위 숫자는 정말 무작위일까?](https://dongseodong.tistory.com/179) | [cs/b01-randomness](cs/b01-randomness) | 값 두 개로 java.util.Random 예측, 시각 씨앗 인증번호 좁히기, 메르센 트위스터 복원, 통계 검사 | JDK 21, 파이썬 |

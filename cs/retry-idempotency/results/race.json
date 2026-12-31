@@ -1,0 +1,35 @@
+{
+ "none": {
+  "orders": 200,
+  "double": 200,
+  "unpaid": 0,
+  "codes": {
+   "200": 400
+  }
+ },
+ "check": {
+  "orders": 200,
+  "double": 200,
+  "unpaid": 0,
+  "codes": {
+   "200": 400
+  }
+ },
+ "key_first": {
+  "orders": 200,
+  "double": 0,
+  "unpaid": 0,
+  "codes": {
+   "200": 200,
+   "409": 200
+  }
+ },
+ "tx": {
+  "orders": 200,
+  "double": 0,
+  "unpaid": 0,
+  "codes": {
+   "200": 400
+  }
+ }
+}

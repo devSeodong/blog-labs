@@ -1,0 +1,90 @@
+{
+ "base": {
+  "50": 47,
+  "90": 151,
+  "99": 355,
+  "99.9": 629
+ },
+ "runs": [
+  {
+   "how": "none",
+   "timeout_ms": 100,
+   "early": 381,
+   "lost": 20,
+   "double": 401,
+   "unpaid": 0,
+   "gave_up": 14,
+   "lost_wait_ms": 146
+  },
+  {
+   "how": "none",
+   "timeout_ms": 355,
+   "early": 20,
+   "lost": 20,
+   "double": 40,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 394
+  },
+  {
+   "how": "none",
+   "timeout_ms": 629,
+   "early": 3,
+   "lost": 20,
+   "double": 23,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 670
+  },
+  {
+   "how": "none",
+   "timeout_ms": 3000,
+   "early": 0,
+   "lost": 20,
+   "double": 20,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 3044
+  },
+  {
+   "how": "tx",
+   "timeout_ms": 100,
+   "early": 513,
+   "lost": 20,
+   "double": 0,
+   "unpaid": 0,
+   "gave_up": 46,
+   "lost_wait_ms": 119
+  },
+  {
+   "how": "tx",
+   "timeout_ms": 355,
+   "early": 21,
+   "lost": 20,
+   "double": 0,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 367
+  },
+  {
+   "how": "tx",
+   "timeout_ms": 629,
+   "early": 3,
+   "lost": 20,
+   "double": 0,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 643
+  },
+  {
+   "how": "tx",
+   "timeout_ms": 3000,
+   "early": 0,
+   "lost": 20,
+   "double": 0,
+   "unpaid": 0,
+   "gave_up": 0,
+   "lost_wait_ms": 3009
+  }
+ ]
+}

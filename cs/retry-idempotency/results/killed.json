@@ -1,0 +1,56 @@
+{
+ "기본 설정": [
+  {
+   "failed": 10,
+   "failed_but_paid": 5,
+   "double": 0
+  },
+  {
+   "failed": 9,
+   "failed_but_paid": 4,
+   "double": 0
+  },
+  {
+   "failed": 10,
+   "failed_but_paid": 4,
+   "double": 0
+  },
+  {
+   "failed": 10,
+   "failed_but_paid": 5,
+   "double": 0
+  },
+  {
+   "failed": 11,
+   "failed_but_paid": 5,
+   "double": 0
+  }
+ ],
+ "non_idempotent 추가": [
+  {
+   "failed": 0,
+   "failed_but_paid": 0,
+   "double": 5
+  },
+  {
+   "failed": 0,
+   "failed_but_paid": 0,
+   "double": 4
+  },
+  {
+   "failed": 0,
+   "failed_but_paid": 0,
+   "double": 6
+  },
+  {
+   "failed": 0,
+   "failed_but_paid": 0,
+   "double": 3
+  },
+  {
+   "failed": 0,
+   "failed_but_paid": 0,
+   "double": 3
+  }
+ ]
+}
