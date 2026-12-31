@@ -51,6 +51,7 @@
 | [분산 시스템이란? 서버를 여러 대로 나누는 이유 \| 분산 시스템 해부하기 1편](https://dongseodong.tistory.com/182) | [cs/why-distributed](cs/why-distributed) | 서버 1~6대의 처리량, 같은 재고 한 줄의 병목, 주문 도중에 서버 끄기, 장바구니와 재고가 어긋나는 이유 | Docker |
 | [[쿠버네티스 뚜껑 열기 01] 서버 한 대에 프로그램 여러 개를 실행하면 안 될까?](https://dongseodong.tistory.com/174) | [cs/k8s-01-memory](cs/k8s-01-memory) | 메모리 부족 때 종료되는 프로그램, ulimit·종료 점수·감시 프로그램·cgroup 비교 | 리눅스 가상 서버 |
 | [[쿠버네티스 뚜껑 열기 02] 가상머신이 있는데 왜 Docker가 등장했을까?](https://dongseodong.tistory.com/180) | [cs/k8s-02-vm-container](cs/k8s-02-vm-container) | 가상머신과 컨테이너의 커널·메모리 비교, 이미지 층, 커널이 멈출 때 | Docker가 있는 리눅스 |
+| [쿠버네티스 뚜껑 열기 03] Docker만으로는 무엇이 부족했을까? (발행 예정) | [cs/k8s-03-docker-limits](cs/k8s-03-docker-limits) | 재시작 정책의 한계, 컨테이너 늘리기, 롤링 배포, 서버 고장과 관리 스크립트 | Docker가 있는 리눅스 |
 | [[CS 심화 B01] 컴퓨터가 만드는 무작위 숫자는 정말 무작위일까?](https://dongseodong.tistory.com/179) | [cs/b01-randomness](cs/b01-randomness) | 값 두 개로 java.util.Random 예측, 시각 씨앗 인증번호 좁히기, 메르센 트위스터 복원, 통계 검사 | JDK 21, 파이썬 |
 
 ### 산업별 IT 해부하기
