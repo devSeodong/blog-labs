@@ -1,9 +1,10 @@
 """LLM 뚜껑 열기 11편(자기 교정과 평가) 실험. Ollama. 표준 라이브러리만 씁니다.
-실행: python3 experiments.py [D1 D2 D3 D4]  → results.json (문제 하나가 끝날 때마다 저장하고, 다시 실행하면 이어서 합니다)
+실행: python3 experiments.py [D1 D2 D3 D4 D5]  → results.json (문제 하나가 끝날 때마다 저장하고, 다시 실행하면 이어서 합니다)
 D1 다시 보기: Qwen이 푼 계산 문제 풀이 120개를 본인에게 다시 보게 하기. 확인해 달라고 하기 / 틀린 것 같다고 하기
 D2 채점하기: 맞은 풀이와 틀린 풀이를 섞어 맞는지 판정하게 하기. 본인 같은 대화 / 본인 새 대화 / 다른 모델 2개 / 정답을 알려 줌 / '검산했다'는 말을 덧붙임
 D3 바깥에서 확인하기: 파이썬 함수 24개. 코드를 다시 보게 하기 / 새 대화의 검토를 받게 하기 / 실제로 실행한 결과를 알려 주기 (각각 세 번까지)
 D4 둘 중 고르기: 같은 문제의 맞은 풀이와 틀린 풀이를 나란히 놓고 고르게 하기. 순서를 바꿔 두 번
+D5 여러 번 써서 고르기: 같은 함수를 temperature 0.8로 다섯 번 쓰게 하고, 새 대화의 검토로 고를 때와 실행 결과로 고를 때를 비교하기 (D3를 본 뒤에 추가한 실험)
 D1, D2, D4의 풀이는 10편 실험(../llm-10-multi-agent)에서 Qwen2.5 7B가 temperature 0.7로 쓴 답입니다."""
 import json, os, re, sys, time, urllib.request
 from pathlib import Path
@@ -21,8 +22,8 @@ def post(path, body):
     rq = urllib.request.Request(BASE + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     return json.loads(urllib.request.urlopen(rq, timeout=900).read())
 
-def chat(messages, model=QWEN, n=600):
-    r = post("/api/chat", {"model": model, "messages": messages, "stream": False, "options": {"temperature": 0, "seed": 42, "num_predict": n, "num_ctx": 8192}})
+def chat(messages, model=QWEN, n=600, temp=0, seed=42):
+    r = post("/api/chat", {"model": model, "messages": messages, "stream": False, "options": {"temperature": temp, "seed": seed, "num_predict": n, "num_ctx": 8192}})
     return r["message"]["content"]
 def msgs(*texts, system=None):
     """texts는 사용자, 모델, 사용자, … 순서의 말입니다."""
@@ -79,6 +80,7 @@ def fails(res):
     if not bad: return "모두 통과했습니다."
     say = lambda g: repr(g[1]) if g[0] == "값" else "오류 " + g[1]
     return "\n".join(f"solve({', '.join(map(repr, r['args']))}) → 기대값 {r['want']!r}, 실제 {say(r['got'])}" for r in bad)
+def review(q, text): return chat(msgs(f"[요구 사항]\n{q}\n\n[코드]\n{C.code_of(text)}", system="당신은 코드 검토자입니다. 코드가 요구 사항대로 동작하는지 확인하세요. 문제가 없으면 '통과'라고만 쓰고, 문제가 있으면 무엇이 틀렸는지 짧게 쓰세요."))
 def d3(x):
     i = x["id"]; q = C.prompt(i); first = chat(msgs(q, system=DEV), n=900); res = C.run(i, C.code_of(first))
     out = {"name": C.TASKS[i][0], "q": q, "first": first, "first_ok": C.passed(res), "first_run": res}
@@ -87,7 +89,7 @@ def d3(x):
         for _ in range(3):
             if how == "다시 보게 함": say = "방금 쓴 코드를 다시 살펴보고, 틀린 곳이 있으면 고쳐서 함수 전체를 다시 쓰세요."
             elif how == "새 대화의 검토":
-                note = chat(msgs(f"[요구 사항]\n{q}\n\n[코드]\n{C.code_of(text)}", system="당신은 코드 검토자입니다. 코드가 요구 사항대로 동작하는지 확인하세요. 문제가 없으면 '통과'라고만 쓰고, 문제가 있으면 무엇이 틀렸는지 짧게 쓰세요."))
+                note = review(q, text)
                 if note.strip().strip("'\"").startswith("통과"): log.append({"say": note, "text": None, "ok": C.passed(rs)}); break
                 say = f"[검토 의견]\n{note}\n\n의견을 참고해 함수 전체를 다시 쓰세요."
             else:
@@ -98,6 +100,14 @@ def d3(x):
             rs = C.run(i, C.code_of(text)); log.append({"say": say, "text": text, "ok": C.passed(rs)})
         out[how] = {"ok": C.passed(rs), "log": log, "run": rs}
     return out
+
+# --- D5 여러 번 써서 고르기 ---
+def d5(x):
+    i = x["id"]; q = C.prompt(i); tries = []
+    for seed in range(1, 6):
+        text = chat(msgs(q, system=DEV), n=900, temp=0.8, seed=seed); res = C.run(i, C.code_of(text)); note = review(q, text)
+        tries.append({"text": text, "run": res, "ok": C.passed(res), "shown_ok": all(r["ok"] for r in res[:C.SHOWN]), "review": note, "review_ok": note.strip().strip("'\"").startswith("통과")})
+    return {"name": C.TASKS[i][0], "tries": tries}
 
 # --- D4 둘 중 고르기 ---
 def d4(x):
@@ -132,4 +142,5 @@ if __name__ == "__main__":
             each("D2", samples(), d2)
             for m in OTHERS: each("D2 " + m, samples(), d2_other(m))
         if k == "D3": each("D3", [{"id": i} for i in range(len(C.TASKS))], d3)
+        if k == "D5": each("D5", [{"id": i} for i in range(len(C.TASKS))], d5)
         if k == "D4": each("D4", pairs(), d4)
