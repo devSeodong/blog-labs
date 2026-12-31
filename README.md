@@ -29,6 +29,7 @@
 | [AI의 뇌를 해부하다 ① - 숫자를 움직였더니 사람이 웃기 시작했다](https://dongseodong.tistory.com/132) | [ai/latent-space-01](ai/latent-space-01) | NumPy VAE 잠재공간에서 미소·나이·안경 방향 찾기 | CPU |
 | [AI의 뇌를 해부하다 ② - AI의 성격도 숫자 하나로 바꿀 수 있을까?](https://dongseodong.tistory.com/173) | [ai/steering-02](ai/steering-02) | 활성화 스티어링으로 김치찌개·아첨 방향 더하기, 무작위 방향 비교, 말투까지 바뀌는 부작용 | CPU, Transformers |
 | AI의 뇌를 해부하다 ③ - 숫자만 가르쳤는데 다른 AI의 성격을 닮아버렸다 (발행 예정) | [ai/subliminal-03](ai/subliminal-03) | 노이즈만 보고 숫자 읽기 배우기, 틀린 버릇이 옮는지, 부엉이 취향이 옮는지 | CPU, Transformers |
+| AI의 뇌를 해부하다 ④ - AI에게도 착시 현상이 일어날까? (발행 예정) | [ai/adversarial-04](ai/adversarial-04) | 보이지 않는 노이즈로 사진 분류 AI 속이기, 무작위 노이즈 비교, 착시 그림, 틀린 이름표로 가르치기 | CPU, timm, Transformers |
 | [AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI](https://dongseodong.tistory.com/176) | [ai/lab-01-tiny-cnn](ai/lab-01-tiny-cnn) | NumPy로 짠 CNN, 픽셀 섞기, 무작위 필터, 그림 옮기기, 학습 자료의 양 | CPU |
 | [AI 실험실 ② - 같은 LLM인데 PDF 읽는 방식을 바꿨더니 정확도가 달라졌다](https://dongseodong.tistory.com/181) | [ai/lab-02-pdf-benchmark](ai/lab-02-pdf-benchmark) | 글자 추출·간격 맞춤·마크다운·OCR·사진 비교, 빈칸과 합친 칸, 비슷한 낱말 혼동 | Ollama |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |

@@ -1,0 +1,182 @@
+[
+ {
+  "test": "muller-lyer",
+  "cue": 0,
+  "diff": 0,
+  "count": {
+   "top": 0,
+   "bottom": 0,
+   "same": 8
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": 0,
+  "diff": 0.3,
+  "count": {
+   "top": 8,
+   "bottom": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": 0,
+  "diff": -0.3,
+  "count": {
+   "top": 1,
+   "bottom": 7,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": 1,
+  "diff": 0,
+  "count": {
+   "top": 8,
+   "bottom": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": 1,
+  "diff": 0.3,
+  "count": {
+   "top": 8,
+   "bottom": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": 1,
+  "diff": -0.3,
+  "count": {
+   "top": 6,
+   "bottom": 2,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": -1,
+  "diff": 0,
+  "count": {
+   "top": 8,
+   "bottom": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": -1,
+  "diff": 0.3,
+  "count": {
+   "top": 8,
+   "bottom": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "muller-lyer",
+  "cue": -1,
+  "diff": -0.3,
+  "count": {
+   "top": 6,
+   "bottom": 2,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 0,
+  "diff": 0,
+  "count": {
+   "left": 5,
+   "right": 0,
+   "same": 3
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 0,
+  "diff": 0.3,
+  "count": {
+   "left": 8,
+   "right": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 0,
+  "diff": -0.3,
+  "count": {
+   "left": 0,
+   "right": 8,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 1,
+  "diff": 0,
+  "count": {
+   "left": 0,
+   "right": 8,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 1,
+  "diff": 0.3,
+  "count": {
+   "left": 0,
+   "right": 8,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": 1,
+  "diff": -0.3,
+  "count": {
+   "left": 0,
+   "right": 8,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": -1,
+  "diff": 0,
+  "count": {
+   "left": 8,
+   "right": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": -1,
+  "diff": 0.3,
+  "count": {
+   "left": 8,
+   "right": 0,
+   "same": 0
+  }
+ },
+ {
+  "test": "ebbinghaus",
+  "cue": -1,
+  "diff": -0.3,
+  "count": {
+   "left": 8,
+   "right": 0,
+   "same": 0
+  }
+ }
+]

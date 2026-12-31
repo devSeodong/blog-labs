@@ -1,0 +1,162 @@
+{
+ "original": {
+  "r50": [
+   "giant panda",
+   0.9974
+  ],
+  "vit": [
+   "giant panda",
+   0.9919
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "random 2": {
+  "r50": [
+   "giant panda",
+   0.9984
+  ],
+  "vit": [
+   "giant panda",
+   0.994
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "random 8": {
+  "r50": [
+   "giant panda",
+   0.9987
+  ],
+  "vit": [
+   "giant panda",
+   0.9935
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "random 16": {
+  "r50": [
+   "giant panda",
+   0.9992
+  ],
+  "vit": [
+   "giant panda",
+   0.9858
+  ],
+  "robust": [
+   "giant panda",
+   0.9998
+  ]
+ },
+ "gibbon": {
+  "r50": [
+   "gibbon",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.993
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "ostrich": {
+  "r50": [
+   "ostrich",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.9923
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "pizza": {
+  "r50": [
+   "pizza",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.9906
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "violin": {
+  "r50": [
+   "violin",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.9917
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "school bus": {
+  "r50": [
+   "school bus",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.9922
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "goldfish": {
+  "r50": [
+   "goldfish",
+   0.9999
+  ],
+  "vit": [
+   "giant panda",
+   0.9921
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "ice cream": {
+  "r50": [
+   "ice cream",
+   1.0
+  ],
+  "vit": [
+   "giant panda",
+   0.9945
+  ],
+  "robust": [
+   "giant panda",
+   0.9999
+  ]
+ },
+ "score_gap": {
+  "original": 9.54,
+  "numbers": 150528,
+  "random_step": 0.078,
+  "computed_step": 27.0
+ }
+}
