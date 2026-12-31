@@ -1,0 +1,8 @@
+# 데이터베이스 세 개를 따로 띄웁니다. 계정계와 정보계는 CPU를 1개씩만 씁니다.
+x-pg: &pg
+  image: postgres:17-alpine
+  environment: {POSTGRES_PASSWORD: lab, POSTGRES_DB: bank}
+services:
+  core-db: {<<: *pg, cpus: 1, ports: ["127.0.0.1:55431:5432"]}
+  channel-db: {<<: *pg, cpus: 1, ports: ["127.0.0.1:55432:5432"]}
+  info-db: {<<: *pg, cpus: 1, ports: ["127.0.0.1:55433:5432"]}

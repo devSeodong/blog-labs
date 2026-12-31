@@ -58,6 +58,7 @@
 | 글 | 폴더 | 무엇을 실험했나 | 실행 환경 |
 | --- | --- | --- | --- |
 | [10만 원 송금과 10만 원 주문은 무엇이 다를까? \| 산업별 IT 해부하기 0편](https://dongseodong.tistory.com/178) | [service-anatomy/transfer-vs-order](service-anatomy/transfer-vs-order) | 답이 오지 않는 송금과 주문을 되돌리기·조회·재시도·취소로 처리했을 때 어긋나는 건수 | 표준 라이브러리 |
+| 친구에게 10만 원을 송금하면? 은행의 채널계·계정계·정보계 \| 산업별 IT 해부하기 1편 (발행 예정) | [service-anatomy/transfer-flow](service-anatomy/transfer-flow) | 세 시스템을 나눈 작은 은행에서 하나씩 껐을 때 되는 일과, 통계를 돌리는 곳에 따른 송금 시간 | Docker, PostgreSQL |
 
 ## 실행 환경
 
