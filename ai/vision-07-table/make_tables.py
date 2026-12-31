@@ -1,4 +1,4 @@
-"""시험용 표 만들기. 문화센터 시간표 10장(합친 칸과 빈칸이 있음)과 긴 재고표 5개, 그리고 문제를 만듭니다.
+"""시험용 표 만들기. 문화센터 시간표 10장(합친 칸과 빈칸이 있음), 비교용으로 꽉 찬 시간표 10장, 긴 재고표 5개와 문제를 만듭니다.
 실행: python make_tables.py <일반 굵기 ttf> <굵은 ttf>  → pdf/, docs.json   (글에서는 Noto Sans KR을 썼습니다)"""
 import json
 import os
@@ -12,6 +12,18 @@ CLASSES = ["요가", "수영", "서예", "도예", "기타", "합창", "탁구",
 SHOPS = ["서울점", "부산점", "대전점", "광주점", "제주점"]
 ITEMS = ["머그컵", "유리컵", "텀블러", "접시", "대접", "수저", "냄비", "주전자", "도마", "국자", "쟁반", "물병", "수건", "비누", "칫솔", "치약", "빗자루", "걸레", "바구니", "우산",
          "양말", "장갑", "모자", "목도리", "가방", "지갑", "공책", "연필", "지우개", "가위", "풀", "달력"]
+
+
+def full_timetable(k):
+    """비교용: 빈칸도 합친 칸도 없는 시간표"""
+    r = random.Random(800 + k)
+    grid = [[None] * 5 for _ in HOURS]
+    for i in range(7):
+        for j in range(5):
+            near = {grid[i][x] for x in range(j)} | {grid[y][j] for y in range(max(0, i - 1), i)}      # 한 줄에 같은 수업이 두 번 나오지 않습니다
+            grid[i][j] = r.choice([n for n in CLASSES if n not in near])
+    qa = [{"type": "꽉 찬 표", "q": f"{DAYS[j]}요일 {HOURS[i]}에 하는 수업은 무엇인가요?", "a": grid[i][j]} for i, j in r.sample([(i, j) for i in range(7) for j in range(5)], 8)]
+    return {"id": k, "cells": [[i, j, 1, 1, grid[i][j]] for i in range(7) for j in range(5)], "grid": grid, "qa": qa}
 
 
 def timetable(k):
@@ -87,8 +99,9 @@ if __name__ == "__main__":
     from reportlab.pdfbase.ttfonts import TTFont
     pdfmetrics.registerFont(TTFont("R", sys.argv[1])); pdfmetrics.registerFont(TTFont("B", sys.argv[2]))
     os.makedirs("pdf", exist_ok=True)
-    data = {"time": [timetable(k) for k in range(10)], "stock": [stock(k) for k in range(5)]}
+    data = {"time": [timetable(k) for k in range(10)], "stock": [stock(k) for k in range(5)], "full": [full_timetable(k) for k in range(10)]}
     for d in data["time"]: draw_timetable(f"pdf/time{d['id']}.pdf", d)
+    for d in data["full"]: draw_timetable(f"pdf/full{d['id']}.pdf", d)
     for d in data["stock"]: draw_stock(f"pdf/stock{d['id']}.pdf", d)
     json.dump(data, open("docs.json", "w", encoding="utf-8"), ensure_ascii=False)
-    print("시간표", len(data["time"]), "재고표", len(data["stock"]), "문제", sum(len(d["qa"]) for v in data.values() for d in v))
+    print("시간표", len(data["time"]), "꽉 찬 시간표", len(data["full"]), "재고표", len(data["stock"]), "문제", sum(len(d["qa"]) for v in data.values() for d in v))

@@ -128,18 +128,18 @@ def read_stock(d):
 
 if __name__ == "__main__":
     data = json.load(open("docs.json", encoding="utf-8"))
-    ctx, right, total, same = {"time": [], "stock": [read_stock(d) for d in data["stock"]]}, 0, 0, 0
-    for d in data["time"]:
-        out, words, grid = read_timetable(f"pdf/time{d['id']}.pdf")
+    ctx, right, total, same = {"time": [], "full": [], "stock": [read_stock(d) for d in data["stock"]]}, 0, 0, 0
+    for kind, d in [(k, d) for k in ("time", "full") for d in data[k]]:
+        out, words, grid = read_timetable(f"pdf/{kind}{d['id']}.pdf")
         truth = sorted(["동이문화센터", f"{d['id'] + 1}월", "시간표", "시간", "월", "화", "수", "목", "금", "9시", "10시", "11시", "13시", "14시", "15시", "16시"] + [c[4] for c in d["cells"] if c[4]])
         left = list(words)
         for s in truth:
             total += 1
             if s in left: left.remove(s); right += 1
-            else: print("틀리게 읽음:", d["id"], s, left[:0])
+            else: print("틀리게 읽음:", kind, d["id"], s)
         if left: print("  남은 것:", left)
         ok = [[c or "빈칸" for c in r] for r in d["grid"]] == [r[1:] for r in grid[1:]]
-        same += ok; ctx["time"].append(out)
-    print(f"낱말 {total}개 중 {right}개를 바르게 읽음, 표 {len(data['time'])}개 중 {same}개의 칸을 모두 바르게 복원")
+        same += ok; ctx[kind].append(out)
+    print(f"낱말 {total}개 중 {right}개를 바르게 읽음, 시간표 {len(data['time'] + data['full'])}장 중 {same}개의 칸을 모두 바르게 복원")
     print("숫자가 잘리지 않은 조각:", sum(v["cut_ok"] for s in ctx["stock"] for v in s["by_item"].values()), "/ 50", [s["parts"] for s in ctx["stock"]])
     json.dump(ctx, open("contexts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
