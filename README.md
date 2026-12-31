@@ -31,6 +31,7 @@
 | AI의 뇌를 해부하다 ③ - 숫자만 가르쳤는데 다른 AI의 성격을 닮아버렸다 (발행 예정) | [ai/subliminal-03](ai/subliminal-03) | 노이즈만 보고 숫자 읽기 배우기, 틀린 버릇이 옮는지, 부엉이 취향이 옮는지 | CPU, Transformers |
 | [AI 실험실 ① - 밑바닥부터 만들어보는 나만의 이미지 AI](https://dongseodong.tistory.com/176) | [ai/lab-01-tiny-cnn](ai/lab-01-tiny-cnn) | NumPy로 짠 CNN, 픽셀 섞기, 무작위 필터, 그림 옮기기, 학습 자료의 양 | CPU |
 | [AI 실험실 ② - 같은 LLM인데 PDF 읽는 방식을 바꿨더니 정확도가 달라졌다](https://dongseodong.tistory.com/181) | [ai/lab-02-pdf-benchmark](ai/lab-02-pdf-benchmark) | 글자 추출·간격 맞춤·마크다운·OCR·사진 비교, 빈칸과 합친 칸, 비슷한 낱말 혼동 | Ollama |
+| AI 실험실 ③ - AI의 잠재공간에 직접 들어가 보았다 (발행 예정) | [ai/lab-03-latent-walk](ai/lab-03-latent-walk) | StyleGAN2 얼굴에서 미소·나이·안경 방향 찾기, 딸려 온 안경 떼기, 층 고르기, 보간 | CPU |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | AI Agent 뚜껑 열기 ② - AI는 어떻게 마우스를 움직일까? (발행 예정) | [ai/agent-02-click](ai/agent-02-click) | 버튼 크기별 클릭, 좌표·번호표·화면 구조, 예약 끝까지 하기, 늦게 뜬 공지 | Ollama, Playwright |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |

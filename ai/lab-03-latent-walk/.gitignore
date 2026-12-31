@@ -1,0 +1,10 @@
+faces.npz
+faces_part.npy
+scores.npz
+demo.npz
+img/
+__pycache__/
+*.h5
+*.pt
+!directions.npz
+!glasses_judge.npz
