@@ -136,7 +136,7 @@ def pairs():
 
 if __name__ == "__main__":
     R["ollama"] = json.loads(urllib.request.urlopen(BASE + "/api/version").read())["version"]; R["model"] = QWEN
-    for k in (sys.argv[1:] or ["D3", "D4", "D2", "D1"]):
+    for k in (sys.argv[1:] or ["D3", "D4", "D2", "D1", "D5"]):
         if k == "D1": each("D1", starts(), d1)
         if k == "D2":
             each("D2", samples(), d2)
