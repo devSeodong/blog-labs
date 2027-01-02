@@ -33,6 +33,7 @@
 | [AI 실험실 ② - 같은 LLM인데 PDF 읽는 방식을 바꿨더니 정확도가 달라졌다](https://dongseodong.tistory.com/181) | [ai/lab-02-pdf-benchmark](ai/lab-02-pdf-benchmark) | 글자 추출·간격 맞춤·마크다운·OCR·사진 비교, 빈칸과 합친 칸, 비슷한 낱말 혼동 | Ollama |
 | [AI Agent 뚜껑 열기 ① - AI는 이제 질문을 기다리지 않는다](https://dongseodong.tistory.com/159) | [ai/agent-01-api-vs-gui](ai/agent-01-api-vs-gui) | API 요청 vs 화면 클릭, 화면이 바뀌었을 때의 실패 | CPU, Playwright |
 | AI Agent 뚜껑 열기 ② - AI는 어떻게 마우스를 움직일까? (발행 예정) | [ai/agent-02-click](ai/agent-02-click) | 버튼 크기별 클릭, 좌표·번호표·화면 구조, 예약 끝까지 하기, 늦게 뜬 공지 | Ollama, Playwright |
+| AI Agent 뚜껑 열기 ③ - 내가 잠든 사이에도 AI는 어떻게 일할까? (발행 예정) | [ai/agent-03-night](ai/agent-03-night) | 작업자 강제 종료 후 이어하기, 중복 알림 막기, 어제 알린 글 기억하기 | CPU, llama.cpp |
 | [OpenAI 에이전트 결혼식 사건, AI에게 자아가 생긴 걸까? (EIM1 보고서 정리)](https://dongseodong.tistory.com/164) | [ai/goal-drift-tiny-lm](ai/goal-drift-tiny-lm) | 파라미터 60만 개짜리 언어모델 학습, 권한 알림 규칙 비교 | CPU |
 | [에이전트 결혼식 후속편, 공개된 노래와 아팠던 딸 (OpenAI EIM1 후속 보고서)](https://dongseodong.tistory.com/168) | [ai/agent-timing-notes](ai/agent-timing-notes) | 두 프로그램이 기다린 시간만으로 음 전하기, 시간 차이별 정답률 | 표준 라이브러리 |
 | [Looped Transformer 원리 - 같은 층을 세 번 돌리면 AI가 더 똑똑해질까?](https://dongseodong.tistory.com/187) | [ai/looped-transformer](ai/looped-transformer) | 한 바퀴에 한 단계씩 풀기, 배운 것보다 긴 문제, 외우는 양, 바퀴 수를 바꾼 언어모델 | CPU |
