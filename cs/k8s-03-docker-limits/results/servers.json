@@ -1,0 +1,32 @@
+{
+ "alone": {
+  "broke_at": 3.03,
+  "moved_at": null,
+  "order_alive_on": {
+   "server-1": false,
+   "server-2": false
+  },
+  "old_address_failed": 244,
+  "old_address_orders": 306
+ },
+ "watcher": {
+  "broke_at": 3.02,
+  "moved_at": 8.22,
+  "order_alive_on": {
+   "server-1": false,
+   "server-2": true
+  },
+  "old_address_failed": 244,
+  "old_address_orders": 306
+ },
+ "split": {
+  "broke_at": 3.02,
+  "moved_at": 8.23,
+  "order_alive_on": {
+   "server-1": true,
+   "server-2": true
+  },
+  "old_address_failed": 0,
+  "old_address_orders": 302
+ }
+}

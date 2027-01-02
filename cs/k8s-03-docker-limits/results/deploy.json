@@ -1,0 +1,130 @@
+{
+ "swap": {
+  "orders": 215,
+  "failed": 72,
+  "first_fail": 3.05,
+  "last_fail": 6.6,
+  "per_second_failed": [
+   0,
+   0,
+   0,
+   19,
+   20,
+   20,
+   13,
+   0,
+   0,
+   0,
+   0
+  ],
+  "began": 3.0,
+  "ended": 6.74,
+  "answered_by_version": {
+   "v1": 61,
+   "v2": 82
+  }
+ },
+ "rolling": {
+  "orders": 433,
+  "failed": 0,
+  "first_fail": null,
+  "last_fail": null,
+  "per_second_failed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "began": 3.0,
+  "ended": 17.64,
+  "answered_by_version": {
+   "v1": 205,
+   "v2": 228
+  }
+ },
+ "guarded": {
+  "orders": 330,
+  "failed": 0,
+  "first_fail": null,
+  "last_fail": null,
+  "per_second_failed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "began": 3.0,
+  "ended": 12.49,
+  "answered_by_version": {
+   "v1": 330
+  }
+ },
+ "blind": {
+  "orders": 473,
+  "failed": 247,
+  "first_fail": 8.65,
+  "last_fail": 23.6,
+  "per_second_failed": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   6,
+   10,
+   10,
+   10,
+   10,
+   10,
+   18,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   13
+  ],
+  "began": 3.0,
+  "ended": 19.64,
+  "answered_by_version": {
+   "v1": 226
+  }
+ }
+}
