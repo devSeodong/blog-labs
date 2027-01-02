@@ -1,0 +1,6 @@
+imagenette2-320/
+mnist/
+*.pt
+fooled.png
+digit.json
+__pycache__/

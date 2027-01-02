@@ -1,0 +1,18 @@
+{
+ "teacher_test": 0.8754,
+ "teacher_fooled": 0.989,
+ "right_labels": 0,
+ "mean_change": 3.34,
+ "noise": {
+  "test": 0.2673,
+  "learned_own_labels": 1.0
+ },
+ "noise_again": {
+  "test": 0.2934,
+  "learned_own_labels": 1.0
+ },
+ "no_noise": {
+  "test": 0.0267,
+  "learned_own_labels": 0.2723
+ }
+}
