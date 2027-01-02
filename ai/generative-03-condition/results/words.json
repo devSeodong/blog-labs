@@ -1,0 +1,436 @@
+{
+ "prompt": "a photo of a {} hoodie hanging on a wall",
+ "steps": 20,
+ "grid_blue_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "blue": 18.6,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 49.4
+ },
+ "grid_red_s1": {
+  "text": "a photo of a red hoodie hanging on a wall",
+  "seed": 1,
+  "blue": 0.7,
+  "red": 27.3,
+  "yellow": 0.7,
+  "green": 0.0,
+  "sec": 52.0
+ },
+ "grid_yellow_s1": {
+  "text": "a photo of a yellow hoodie hanging on a wall",
+  "seed": 1,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 10.1,
+  "green": 0.0,
+  "sec": 48.4
+ },
+ "grid_green_s1": {
+  "text": "a photo of a green hoodie hanging on a wall",
+  "seed": 1,
+  "blue": 1.4,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 11.0,
+  "sec": 47.2
+ },
+ "grid_blue_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "blue": 31.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 47.1
+ },
+ "grid_red_s2": {
+  "text": "a photo of a red hoodie hanging on a wall",
+  "seed": 2,
+  "blue": 2.1,
+  "red": 21.6,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 41.1
+ },
+ "grid_yellow_s2": {
+  "text": "a photo of a yellow hoodie hanging on a wall",
+  "seed": 2,
+  "blue": 0.0,
+  "red": 0.1,
+  "yellow": 22.5,
+  "green": 0.0,
+  "sec": 30.9
+ },
+ "grid_green_s2": {
+  "text": "a photo of a green hoodie hanging on a wall",
+  "seed": 2,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.2,
+  "green": 8.4,
+  "sec": 32.1
+ },
+ "grid_blue_s3": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 3,
+  "blue": 9.4,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 33.3
+ },
+ "grid_red_s3": {
+  "text": "a photo of a red hoodie hanging on a wall",
+  "seed": 3,
+  "blue": 0.0,
+  "red": 20.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 30.2
+ },
+ "grid_yellow_s3": {
+  "text": "a photo of a yellow hoodie hanging on a wall",
+  "seed": 3,
+  "blue": 0.0,
+  "red": 0.2,
+  "yellow": 23.6,
+  "green": 0.0,
+  "sec": 26.3
+ },
+ "grid_green_s3": {
+  "text": "a photo of a green hoodie hanging on a wall",
+  "seed": 3,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 23.5,
+  "sec": 49.8
+ },
+ "grid_blue_s4": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 4,
+  "blue": 23.2,
+  "red": 0.1,
+  "yellow": 0.4,
+  "green": 0.0,
+  "sec": 24.6
+ },
+ "grid_red_s4": {
+  "text": "a photo of a red hoodie hanging on a wall",
+  "seed": 4,
+  "blue": 4.0,
+  "red": 24.8,
+  "yellow": 24.3,
+  "green": 0.0,
+  "sec": 23.7
+ },
+ "grid_yellow_s4": {
+  "text": "a photo of a yellow hoodie hanging on a wall",
+  "seed": 4,
+  "blue": 3.6,
+  "red": 0.0,
+  "yellow": 18.0,
+  "green": 0.0,
+  "sec": 22.3
+ },
+ "grid_green_s4": {
+  "text": "a photo of a green hoodie hanging on a wall",
+  "seed": 4,
+  "blue": 0.0,
+  "red": 0.4,
+  "yellow": 0.5,
+  "green": 16.5,
+  "sec": 22.8
+ },
+ "cfg_0_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 0,
+  "blue": 0.4,
+  "red": 0.9,
+  "yellow": 0.3,
+  "green": 0.0,
+  "sec": 14.6
+ },
+ "cfg_1_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 1,
+  "blue": 4.6,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 13.9
+ },
+ "cfg_2_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 2,
+  "blue": 5.8,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 23.3
+ },
+ "cfg_4_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 4,
+  "blue": 16.9,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 24.4
+ },
+ "cfg_7.5_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 7.5,
+  "blue": 18.6,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 24.2
+ },
+ "cfg_15_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 15,
+  "blue": 18.4,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 25.1
+ },
+ "cfg_30_s1": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 1,
+  "w": 30,
+  "blue": 19.1,
+  "red": 0.0,
+  "yellow": 0.2,
+  "green": 0.0,
+  "sec": 26.9
+ },
+ "cfg_0_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 0,
+  "blue": 1.6,
+  "red": 0.3,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 14.8
+ },
+ "cfg_1_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 1,
+  "blue": 15.9,
+  "red": 0.5,
+  "yellow": 0.1,
+  "green": 0.0,
+  "sec": 16.6
+ },
+ "cfg_2_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 2,
+  "blue": 23.5,
+  "red": 2.3,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 24.7
+ },
+ "cfg_4_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 4,
+  "blue": 30.5,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 24.2
+ },
+ "cfg_7.5_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 7.5,
+  "blue": 31.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 23.8
+ },
+ "cfg_15_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 15,
+  "blue": 29.6,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 23.6
+ },
+ "cfg_30_s2": {
+  "text": "a photo of a blue hoodie hanging on a wall",
+  "seed": 2,
+  "w": 30,
+  "blue": 31.5,
+  "red": 0.0,
+  "yellow": 23.9,
+  "green": 0.0,
+  "sec": 23.6
+ },
+ "ko_s1": {
+  "text": "벽에 걸린 파란 후드티 사진",
+  "seed": 1,
+  "blue": 3.6,
+  "red": 6.8,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 26.8
+ },
+ "none_s1": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 1,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 25.4
+ },
+ "notblue_s1": {
+  "text": "a photo of a hoodie hanging on a wall, not blue",
+  "seed": 1,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 30.6
+ },
+ "neg_s1": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 1,
+  "neg": "blue",
+  "blue": 0.0,
+  "red": 5.6,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 25.8
+ },
+ "ko_s2": {
+  "text": "벽에 걸린 파란 후드티 사진",
+  "seed": 2,
+  "blue": 4.3,
+  "red": 1.9,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 27.1
+ },
+ "none_s2": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 2,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 23.8
+ },
+ "notblue_s2": {
+  "text": "a photo of a hoodie hanging on a wall, not blue",
+  "seed": 2,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 23.4
+ },
+ "neg_s2": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 2,
+  "neg": "blue",
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 44.9
+ },
+ "ko_s3": {
+  "text": "벽에 걸린 파란 후드티 사진",
+  "seed": 3,
+  "blue": 5.3,
+  "red": 4.4,
+  "yellow": 1.2,
+  "green": 0.0,
+  "sec": 45.7
+ },
+ "none_s3": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 3,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 5.3,
+  "green": 0.0,
+  "sec": 43.6
+ },
+ "notblue_s3": {
+  "text": "a photo of a hoodie hanging on a wall, not blue",
+  "seed": 3,
+  "blue": 0.0,
+  "red": 0.0,
+  "yellow": 4.3,
+  "green": 0.0,
+  "sec": 27.7
+ },
+ "neg_s3": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 3,
+  "neg": "blue",
+  "blue": 0.0,
+  "red": 0.1,
+  "yellow": 1.7,
+  "green": 0.0,
+  "sec": 24.8
+ },
+ "ko_s4": {
+  "text": "벽에 걸린 파란 후드티 사진",
+  "seed": 4,
+  "blue": 2.2,
+  "red": 5.8,
+  "yellow": 0.2,
+  "green": 0.0,
+  "sec": 26.6
+ },
+ "none_s4": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 4,
+  "blue": 0.0,
+  "red": 0.1,
+  "yellow": 0.2,
+  "green": 0.0,
+  "sec": 25.4
+ },
+ "notblue_s4": {
+  "text": "a photo of a hoodie hanging on a wall, not blue",
+  "seed": 4,
+  "blue": 0.0,
+  "red": 0.1,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 25.4
+ },
+ "neg_s4": {
+  "text": "a photo of a hoodie hanging on a wall",
+  "seed": 4,
+  "neg": "blue",
+  "blue": 0.0,
+  "red": 19.8,
+  "yellow": 0.0,
+  "green": 0.0,
+  "sec": 40.7
+ }
+}
